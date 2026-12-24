@@ -1,377 +1,299 @@
-<!DOCTYPE html>
-<html lang="sw">
-<head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Wasafwa - Makabila ya Tanzania</title>
-
-<style>
 
 /* RESET */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
-body{
-    background:#f4f4f4;
-    line-height:1.8;
-    color:#333;
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f4f4;
+    line-height: 1.8;
+    color: #333;
+    overflow-x: hidden;
 }
 
 /* HEADER */
-header{
-    background:#006400;
-    color:white;
-    text-align:center;
-    padding:25px;
+header {
+    background: #006400;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
 }
 
-header h1{
-    font-size:38px;
-    margin-bottom:10px;
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
 }
 
 /* MENU YA JUU */
-nav{
-    background:#222;
-    text-align:center;
+nav {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    display:inline-block;
-    padding:15px 20px;
-    font-weight:bold;
-    transition:.3s;
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 15px 20px;
+    font-weight: bold;
+    transition: .3s;
 }
 
-nav a:hover{
-    background:#006400;
+nav a:hover {
+    background: #006400;
 }
 
 /* CONTAINER */
-.container{
-    width:90%;
-    max-width:1250px;
-    margin:30px auto;
-    display:flex;
-    gap:20px;
-    align-items:flex-start;
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
 }
 
 /* SIDEBAR */
-.sidebar{
-    width:260px;
+.sidebar {
+    flex: 0 0 260px;
+    width: 260px;
     background: green;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    position:sticky;
-    top:20px;
-}
-
-.sidebar h2{
-    color: white;
-    text-align:center;
-    margin-bottom:15px;
-}
-
-.sidebar ul{
-    list-style:none;
-}
-
-.sidebar ul li{
-    margin:8px 0;
-}
-
-.sidebar ul li a{
-    display:block;
-    padding:10px;
-    text-decoration:none;
-    color: white;
-    border-radius:5px;
-    transition:.3s;
-}
-
-.sidebar ul li a:hover{
-    background:#006400;
-    color:white;
-}
-
-/* MAIN CONTENT */
-.main-content{
-    flex:1;
-    background:#fff;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-}
-
-.main-content h2{
-    color:#006400;
-    text-align:center;
-    margin-top:20px;
-}
-
-.main-content p{
-    text-align:justify;
-    margin-top:10px;
-}
-
-.main-content ul{
-    margin-top:10px;
-    margin-left:25px;
-}
-
-.main-content img{
-    width:70%;
-    max-width:500px;
-    height:280px;
-    object-fit:cover;
-    border-radius:10px;
-    display:block;
-    margin:20px auto;
-    box-shadow:0 4px 8px rgba(0,0,0,.3);
-    transition:.4s;
-}
-
-.main-content img:hover{
-    transform:scale(1.05);
-}
-
-.buttons{
-    text-align:center;
-    margin:30px 0;
-}
-
-.btn{
-    display:inline-block;
-    background:#006400;
-    color:white;
-    text-decoration:none;
-    padding:12px 25px;
-    margin:10px;
-    border-radius:5px;
-    font-weight:bold;
-}
-
-.btn:hover{
-    background:#004d00;
-}
-
-footer{
-    background:#006400;
-    color:white;
-    text-align:center;
-    padding:20px;
-    margin-top:30px;
-}
-
-@media(max-width:900px){
-
-.container{
-    flex-direction:column;
-}
-
-.sidebar{
-    width:100%;
-    position:static;
-}
-.sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
-
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
     position: sticky;
     top: 20px;
 }
 
-.main-content img{
-    width:100%;
-    height:auto;
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 23px;
 }
 
+.sidebar ul {
+    list-style: none;
 }
 
-</style>
+.sidebar ul li {
+    margin: 8px 0;
+}
 
-</head>
+.sidebar ul li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    transition: .3s;
+}
 
-<body>
+.sidebar ul li a:hover {
+    background: #006400;
+    color: white;
+    padding-left: 16px;
+}
 
-<header>
-<h1>KABILA LA WASAFWA</h1>
-<p>Mila na Desturi za Wasafwa</p>
-</header>
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+}
 
-<nav>
-    <a href="index.html">HOME</a>
-<a href="makabila.html">MAKABILA</a>
-<a href="contact.html">CONTACT</a>
- <a href="historia.html">OTHER</a>
-</nav>
+.main-content h2 {
+    color: #006400;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
 
-<div class="container">
+.main-content p {
+    text-align: justify;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    overflow-wrap: break-word;
+}
 
-<!-- MENU YA KUSHOTO -->
-<aside class="sidebar">
+.main-content ul {
+    margin-top: 10px;
+    margin-left: 25px;
+}
 
-<h2><u>MAKABILA</u></h2>
+/* PICHA */
+.main-content img {
+    width: 70%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,.3);
+    transition: .4s;
+}
 
-<ul>
-<li><a href="wachaga.html">Wachaga</a></li>
-<li><a href="wahaya.html">Wahaya</a></li>
-<li><a href="wahehe.html">Wahehe</a></li>
-<li><a href="wangoni.html">Wangoni</a></li>
-<li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-<li><a href="wamaasai.html">Wamaasai</a></li>
-<li><a href="wamakonde.html">Wamakonde</a></li>
-<li><a href="wandali.html">Wandali</a></li>
-<li><a href="wakinga.html">Wakinga</a></li>
-<li><a href="wazaramo.html">Wazaramo</a></li>
-<li><a href="wasukuma.html">Wasukuma</a></li>
- <li><a href="wazaramo.html">Wazaramo</a></li>
-</ul>
+.main-content img:hover {
+    transform: scale(1.03);
+}
 
-</aside>
+/* BUTTONS */
+.buttons {
+    text-align: center;
+    margin: 30px 0;
+}
 
-<!-- MAIN CONTENT -->
-<div class="main-content">
-    <h2>Historia ya Wasafwa</h2>
+.btn {
+    display: inline-block;
+    background: #006400;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: .3s;
+}
 
-<p>
-Wasafwa ni moja ya makabila ya asili ya jamii za Kibantu yanayoishi kusini-magharibi mwa Tanzania. Makazi yao yanapatikana zaidi katika Mkoa wa Mbeya, hasa Wilaya za Mbeya Vijijini, Chunya na Mbarali, pamoja na baadhi ya maeneo ya Mkoa wa Songwe. Eneo lao lina ardhi yenye rutuba, mito mingi na hali ya hewa inayofaa kwa kilimo na ufugaji.
-</p>
+.btn:hover {
+    background: #004d00;
+    transform: translateY(-2px);
+}
 
-<p>
-Kwa mujibu wa historia simulizi, mababu wa Wasafwa walihamia maeneo ya Nyanda za Juu Kusini mamia ya miaka iliyopita wakitokea sehemu nyingine za Afrika ya Mashariki. Walivutiwa na mazingira yenye rutuba, vyanzo vya maji na usalama wa makazi. Walijenga vijiji vyao karibu na mashamba na mito ili kurahisisha shughuli za uzalishaji wa chakula.
-</p>
+/* FOOTER */
+footer {
+    background: #006400;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
 
-<p>
-Jamii ya Wasafwa ilikuwa na mfumo wa uongozi uliokuwa chini ya machifu na wazee wa koo. Machifu walisimamia ugawaji wa ardhi, usalama wa jamii, utatuzi wa migogoro na kusimamia mila na desturi. Wazee walikuwa washauri wakuu waliokuwa na heshima kubwa katika jamii kutokana na hekima na uzoefu wao.
-</p>
-<img src="wasafwa1.jpg" alt="Historia ya Wasafwa">
-<p>
-Kwa karne nyingi Wasafwa waliishi kwa kutegemea kilimo, ufugaji na biashara ndogo ndogo. Walibadilishana mazao na bidhaa mbalimbali na makabila jirani kama Wanyakyusa, Wakinga, Wandali, Wabena na Wasangu. Ushirikiano huo uliimarisha uhusiano wa kijamii na kiuchumi kati ya jamii mbalimbali za Nyanda za Juu Kusini.
-</p>
+/* TABLET */
+@media (max-width: 900px) {
+    .container {
+        width: 94%;
+        flex-direction: column;
+        gap: 20px;
+    }
 
-<p>
-Baada ya kuwasili kwa wakoloni wa Kijerumani na baadaye Waingereza pamoja na wamisionari, shule, hospitali na makanisa vilianzishwa katika maeneo ya Wasafwa. Elimu ilianza kuenea na watu wengi walipata fursa za kusoma huku shughuli za kilimo cha biashara zikiongezeka. Pamoja na mabadiliko hayo, Wasafwa waliendelea kuhifadhi sehemu kubwa ya mila na desturi zao.
-</p>
+    .sidebar {
+        width: 100%;
+        flex: none;
+        position: static;
+    }
 
-<p>
-Leo hii Wasafwa ni miongoni mwa jamii zinazochangia maendeleo ya Tanzania kupitia kilimo, biashara, elimu na shughuli mbalimbali za kiuchumi. Lugha yao ya Kisafwa, mila, ngoma na desturi bado ni sehemu muhimu ya utambulisho wao wa kitamaduni.
-</p>
+    .main-content {
+        width: 100%;
+        padding: 25px;
+    }
 
-<!-- MILA NA DESTURI -->
+    .main-content img {
+        width: 80%;
+        height: 280px;
+    }
+}
 
-<h2>Mila na Desturi</h2>
+/* SIMU */
+@media (max-width: 600px) {
+    header {
+        padding: 20px 10px;
+    }
 
-<img src="wasafwa2.jpg" alt="Mila na Desturi za Wasafwa">
+    header h1 {
+        font-size: 25px;
+    }
 
-<p>
-Jamii ya Wasafwa huheshimu sana wazee na viongozi wa kimila. Wazee walikuwa walinzi wa mila na desturi na waliongoza shughuli muhimu za kijamii kama utatuzi wa migogoro, utoaji wa ushauri na maamuzi ya ukoo.
-</p>
+    header p {
+        font-size: 14px;
+    }
 
-<p>
-Ndoa ilikuwa taasisi muhimu katika jamii. Mahari ilitolewa kwa makubaliano ya familia zote mbili, mara nyingi ikiwa ni ng'ombe, mbuzi au mali nyingine. Harusi zilifanyika kwa sherehe kubwa zilizoambatana na nyimbo, ngoma za asili na vyakula vya jadi.
-</p>
+    nav a {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
 
-<p>
-Watoto walifundishwa maadili, kuheshimu wazazi, kufanya kazi za kilimo, ufugaji na kushirikiana katika shughuli za maendeleo ya familia. Ushirikiano na umoja vilikuwa msingi wa maisha ya Wasafwa.
-</p>
+    .container {
+        width: 95%;
+        margin: 15px auto;
+        gap: 15px;
+    }
 
-<!-- MAKAZI -->
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
 
-<h2>Makazi ya Jadi</h2>
+    .sidebar h2 {
+        font-size: 20px;
+    }
 
-<img src="wasaf3.jpg" alt="Makazi ya Wasafwa">
+    .sidebar ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+    }
 
-<p>
-Wasafwa waliishi katika nyumba za jadi zilizojengwa kwa miti, fito, udongo na kuezekwa kwa nyasi. Nyumba hizo zilijengwa karibu na mashamba na vyanzo vya maji ili kurahisisha shughuli za kila siku.
-</p>
+    .sidebar ul li {
+        margin: 3px 0;
+    }
 
-<p>
-Siku hizi nyumba nyingi zimejengwa kwa matofali ya kuchoma au saruji na kuezekwa kwa mabati. Hata hivyo, katika baadhi ya vijiji bado kuna nyumba za jadi zinazohifadhi urithi wa utamaduni wa Wasafwa.
-</p>
+    .sidebar ul li a {
+        padding: 9px 7px;
+        font-size: 13px;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
 
-<h2>Mavazi ya Jadi</h2>
+    .main-content {
+        width: 100%;
+        padding: 16px;
+    }
 
-<img src="wasaf2.jpg" alt="Mavazi ya Wasafwa">
+    .main-content h2 {
+        font-size: 21px;
+    }
 
-<p>
-Hapo zamani wanaume wa Kisafwa walivaa ngozi za wanyama na baadaye vitambaa vya pamba. Wanawake walivaa mavazi ya kitamaduni yaliyopambwa kwa shanga, vikuku na hereni. Katika sherehe za kijadi walivaa mavazi maalumu yanayoonyesha utambulisho wa jamii yao.
-</p>
+    .main-content p {
+        font-size: 15px;
+        text-align: left;
+    }
 
-<h2>Shughuli za Kiuchumi</h2>
+    .main-content img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+    }
 
-<img src="wasafwa3.jpg" alt="Shughuli za Kiuchumi">
-<h2>Vyakula vya Wasafwa</h2>
-<p><img src="wasafwa5.jpg" alt="Shughuli za Kiuchumi">Chakula cha Wasafwa hutokana zaidi na mazao ya shambani yanayolimwa katika maeneo yao ya milimani. Chakula kikuu ni ugali wa mahindi, ambao huandaliwa kila siku na kuliwa pamoja na mboga mbalimbali.
+    .buttons {
+        margin: 20px 0;
+    }
 
-Pia hutumia sana mtama na uwele, hasa kutengeneza uji na baadhi ya vyakula vya asili. Maharage ni sehemu muhimu ya lishe yao, yakipikwa kama mchuzi au kuchanganywa na mahindi.
+    .btn {
+        padding: 11px 18px;
+        margin: 5px;
+        font-size: 13px;
+    }
 
-Kwa sababu ya mazingira yao, Wasafwa pia hupata mboga za majani kama kunde, matembele na spinachi za asili. Wakati mwingine, nyama ya mbuzi, kuku na ng’ombe hutumika katika sherehe au siku maalum, lakini si chakula cha kila siku kwa watu wengi.
-
-Katika maeneo ya vijijini, uji wa mtama au ulezi hutumika sana kama chakula cha asubuhi au jioni, hasa kwa watoto na wazee.</p>
-<p>
-Wasafwa hujishughulisha zaidi na:
-</p>
-
-<h2>Ngoma za Wasafwa</h2>
-<p><img src="wasafwa6.jpg" alt="Shughuli za Kiuchumi">Ngoma za Wasafwa ni sehemu muhimu ya utambulisho wao wa kitamaduni na hutumika katika sherehe mbalimbali kama harusi, mavuno, na matukio ya kijamii.
-
-Ngoma zao huchezwa kwa kutumia ngoma za ngozi, filimbi na nyimbo za jadi zinazoimbwa kwa sauti za pamoja. Mdundo wa ngoma huambatana na miondoko ya haraka ya miguu na mikono, ikionyesha furaha na mshikamano wa jamii.
-
-Ngoma pia hutumika katika sherehe za kuingiza vijana katika hatua za utu uzima, ambapo jamii hukusanyika pamoja kuwapa mafunzo ya maisha na maadili.
-
-Nyimbo zao mara nyingi husimulia historia ya jamii, kazi za kilimo, upendo, mshikamano na pia mafunzo ya kijamii. Hii husaidia kuhifadhi historia yao kwa njia ya mdomo kutoka kizazi kimoja hadi kingine</p>
-<ul>
-    <li>Kilimo cha mahindi</li>
-    <li>Kilimo cha mpunga</li>
-    <li>Kilimo cha maharage</li>
-    <li>Kilimo cha alizeti</li>
-    <li>Kilimo cha tumbaku</li>
-    <li>Ufugaji wa ng'ombe, mbuzi na kuku</li>
-    <li>Biashara ndogo ndogo</li>
-    <li>Ufundi wa mikono</li>
-</ul>
-
-<h2>Dini na Imani</h2>
-<img src="wasafwa7.jpg" alt="Shughuli za Kiuchumi">
-<p>
-Kabla ya kuenea kwa Ukristo na Uislamu, Wasafwa waliamini katika Mungu pamoja na mizimu ya mababu. Walifanya tambiko kwa ajili ya kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii. Leo hii wengi ni Wakristo huku wengine wakiwa Waislamu, lakini baadhi ya mila za jadi bado zinahifadhiwa.
-</p>
-
-<h2>Hitimisho</h2>
-
-<p>
-Wasafwa ni jamii yenye historia ndefu, utamaduni tajiri na mchango mkubwa katika maendeleo ya Tanzania. Kupitia kilimo, ufugaji, biashara, lugha yao, ngoma za jadi, mavazi na mila mbalimbali, wameendelea kuhifadhi urithi wao wa kitamaduni huku wakikabiliana na maendeleo ya kisasa.
-</p>
-
-</div>
-<!-- MWISHO WA MAIN CONTENT -->
-
-</div>
-<!-- MWISHO WA CONTAINER -->
-
-<div class="buttons">
-    <a href="wandali.html" class="btn">⬅ BACK</a>
-    <a href="wakinga.html" class="btn">NEXT ➡</a>
-</div>
-
-<footer>
-    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
-</footer>
-
-</body>
-</html>
+    footer {
+        font-size: 13px;
+        padding: 16px 10px;
+    }
+}
