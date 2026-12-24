@@ -4,66 +4,49 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description" content="Historia, mila, desturi na utamaduni wa kabila la Wasukuma nchini Tanzania.">
-
-<title>Wasukuma | Makabila ya Tanzania</title>
+<title>Wasukuma - Makabila ya Tanzania</title>
 
 <style>
+
+/* RESET */
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-}
-
-html{
-    scroll-behavior:smooth;
+    font-family:Arial, sans-serif;
 }
 
 body{
-    font-family:Arial, sans-serif;
-    background:#f4f7f4;
+    background:#f4f4f4;
     line-height:1.8;
     color:#333;
-    overflow-x:hidden;
 }
 
 /* HEADER */
 header{
-    background:linear-gradient(135deg,#004d00,#008000);
+    background:#006400;
     color:white;
     text-align:center;
-    padding:35px 15px;
+    padding:25px;
 }
 
 header h1{
-    font-size:clamp(25px,5vw,42px);
-    margin-bottom:5px;
+    font-size:38px;
+    margin-bottom:10px;
 }
 
-header p{
-    text-align:center;
-    font-size:clamp(14px,2vw,19px);
-}
-
-/* NAVIGATION */
+/* MENU YA JUU */
 nav{
     background:#222;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    flex-wrap:wrap;
-    position:sticky;
-    top:0;
-    z-index:1000;
+    text-align:center;
 }
 
 nav a{
     color:white;
     text-decoration:none;
-    padding:13px 18px;
+    display:inline-block;
+    padding:15px 20px;
     font-weight:bold;
-    font-size:14px;
     transition:.3s;
 }
 
@@ -71,32 +54,32 @@ nav a:hover{
     background:#006400;
 }
 
-/* MAIN CONTAINER */
+/* LAYOUT */
 .container{
-    width:94%;
-    max-width:1300px;
+    width:90%;
+    max-width:1250px;
     margin:30px auto;
-    display:grid;
-    grid-template-columns:260px minmax(0,1fr);
-    gap:25px;
-    align-items:start;
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
 }
 
-/* SIDEBAR */
+/* MENU YA KUSHOTO */
 .sidebar{
-    background:#006400;
+    width:260px;
+    background:green;
     padding:20px;
-    border-radius:12px;
-    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
     position:sticky;
-    top:75px;
+    top:20px;
+    height:fit-content;
 }
 
 .sidebar h2{
     color:white;
     text-align:center;
     margin-bottom:15px;
-    font-size:22px;
 }
 
 .sidebar ul{
@@ -104,88 +87,69 @@ nav a:hover{
 }
 
 .sidebar ul li{
-    margin:7px 0;
+    margin:8px 0;
 }
 
 .sidebar ul li a{
     display:block;
     text-decoration:none;
     color:white;
-    padding:10px 12px;
-    border-radius:6px;
-    background:rgba(255,255,255,.08);
+    padding:10px;
+    border-radius:5px;
     transition:.3s;
 }
 
 .sidebar ul li a:hover{
-    background:white;
-    color:#006400;
-    padding-left:20px;
+    background:#006400;
+    color:white;
 }
 
 /* MAIN CONTENT */
 .main-content{
+    flex:1;
     min-width:0;
     background:white;
-    padding:clamp(15px,3vw,35px);
-    border-radius:12px;
-    box-shadow:0 4px 12px rgba(0,0,0,.12);
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:280px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
 }
 
 .main-content h2{
     color:#006400;
     text-align:center;
-    font-size:clamp(20px,3vw,27px);
-    margin:30px 0 12px;
-    border-bottom:2px solid #e2e2e2;
-    padding-bottom:8px;
-}
-
-.main-content h2:first-child{
-    margin-top:0;
+    margin:25px 0 15px;
 }
 
 .main-content p{
     text-align:justify;
-    margin:12px 0;
-    font-size:16px;
-    line-height:1.9;
+    margin-bottom:15px;
 }
 
 .main-content ul{
-    margin:12px 0 20px;
-    padding-left:25px;
-}
-
-.main-content li{
-    margin:7px 0;
-}
-
-/* IMAGES */
-.main-content img{
-    width:100%;
-    max-width:600px;
-    height:auto;
-    aspect-ratio:16/9;
-    object-fit:cover;
-    display:block;
-    margin:22px auto;
-    border-radius:12px;
-    box-shadow:0 4px 12px rgba(0,0,0,.2);
-    transition:transform .3s;
-}
-
-.main-content img:hover{
-    transform:scale(1.02);
+    margin-left:30px;
+    margin-top:10px;
 }
 
 /* BUTTONS */
 .buttons{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:12px;
-    margin:30px 10px;
+    text-align:center;
+    margin:30px 0;
 }
 
 .btn{
@@ -194,181 +158,142 @@ nav a:hover{
     color:white;
     text-decoration:none;
     padding:12px 25px;
-    border-radius:7px;
+    margin:10px;
+    border-radius:5px;
     font-weight:bold;
-    transition:.3s;
 }
 
 .btn:hover{
-    background:#004000;
-    transform:translateY(-3px);
+    background:#004d00;
 }
 
 /* FOOTER */
 footer{
-    background:#004d00;
+    background:#006400;
     color:white;
     text-align:center;
-    padding:22px 12px;
+    padding:20px;
     margin-top:30px;
 }
 
-footer h4{
-    font-size:14px;
-}
-
-/* TABLET */
+/* RESPONSIVE - KAMA WANYAKYUSA */
 @media(max-width:900px){
 
-    .container{
-        grid-template-columns:220px minmax(0,1fr);
-        gap:15px;
-    }
+.container{
+    flex-direction:column;
+}
 
-    .sidebar{
-        padding:15px;
-    }
+.sidebar{
+    width:100%;
+    position:static;
+}
 
-    .main-content{
-        padding:20px;
-    }
+.main-content{
+    width:100%;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
 
 }
 
-/* MOBILE */
-@media(max-width:650px){
+/* SIMU NDOGO */
+@media(max-width:600px){
 
-    header{
-        padding:25px 10px;
-    }
+header h1{
+    font-size:27px;
+}
 
-    nav{
-        position:relative;
-        justify-content:center;
-    }
+nav a{
+    padding:12px 10px;
+    font-size:12px;
+}
 
-    nav a{
-        padding:11px 12px;
-        font-size:12px;
-    }
+.container{
+    width:94%;
+    margin:18px auto;
+}
 
-    .container{
-        width:94%;
-        display:flex;
-        flex-direction:column;
-        gap:18px;
-        margin:18px auto;
-    }
+.sidebar{
+    padding:15px;
+}
 
-    .sidebar{
-        position:static;
-        width:100%;
-        padding:15px;
-    }
+.sidebar ul{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:5px;
+}
 
-    .sidebar ul{
-        display:grid;
-        grid-template-columns:repeat(2,minmax(0,1fr));
-        gap:7px;
-    }
+.sidebar ul li{
+    margin:3px 0;
+}
 
-    .sidebar ul li{
-        margin:0;
-    }
+.sidebar ul li a{
+    font-size:13px;
+    padding:9px 5px;
+    text-align:center;
+}
 
-    .sidebar ul li a{
-        text-align:center;
-        padding:9px 5px;
-        font-size:13px;
-    }
+.main-content{
+    padding:17px;
+}
 
-    .main-content{
-        width:100%;
-        padding:16px;
-    }
+.main-content p{
+    font-size:15px;
+}
 
-    .main-content p{
-        font-size:15px;
-        line-height:1.8;
-    }
-
-    .main-content img{
-        width:100%;
-        aspect-ratio:16/10;
-    }
-
-    .buttons{
-        margin:20px 8px;
-    }
-
-    .btn{
-        padding:11px 18px;
-        font-size:14px;
-    }
+.main-content img{
+    width:100%;
+    height:auto;
+    aspect-ratio:16/10;
+}
 
 }
 
-/* SMALL MOBILE */
-@media(max-width:380px){
-
-    nav a{
-        padding:9px 8px;
-        font-size:11px;
-    }
-
-    .sidebar ul{
-        grid-template-columns:1fr 1fr;
-    }
-
-    .main-content{
-        padding:12px;
-    }
-
-    .main-content p{
-        font-size:14px;
-    }
-
-}
 </style>
 </head>
 
 <body>
 
 <header>
-    <h1>KABILA LA WASUKUMA</h1>
-    <p>Mila na Desturi za Wasukuma</p>
+<h1>KABILA LA WASUKUMA</h1>
+<p>Mila na Desturi za Wasukuma</p>
 </header>
 
 <nav>
-    <a href="index.html">HOME</a>
-    <a href="about.html">ABOUT</a>
-    <a href="tribes.html">TRIBES</a>
-    <a href="contact.html">CONTACT</a>
-    <a href="historia.html">OTHER</a>
+<a href="index.html">HOME</a>
+<a href="makabila.html">MAKABILA</a>
+<a href="contact.html">CONTACT</a>
+<a href="historia.html">OTHER</a>
 </nav>
 
 <div class="container">
 
+<!-- MENU YA KUSHOTO -->
 <aside class="sidebar">
 
 <h2><u>MAKABILA</u></h2>
 
 <ul>
-    <li><a href="wachaga.html">Wachaga</a></li>
-    <li><a href="wahaya.html">Wahaya</a></li>
-    <li><a href="wasukuma.html">Wasukuma</a></li>
-    <li><a href="wahehe.html">Wahehe</a></li>
-    <li><a href="wangoni.html">Wangoni</a></li>
-    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-    <li><a href="wasafwa.html">Wasafwa</a></li>
-    <li><a href="wandali.html">Wandali</a></li>
-    <li><a href="wakinga.html">Wakinga</a></li>
-    <li><a href="wamaasai.html">Wamaasai</a></li>
-    <li><a href="wazaramo.html">Wazaramo</a></li>
+<li><a href="wachaga.html">Wachaga</a></li>
+<li><a href="wahaya.html">Wahaya</a></li>
+<li><a href="wahehe.html">Wahehe</a></li>
+<li><a href="wangoni.html">Wangoni</a></li>
+<li><a href="wamaasai.html">Wamaasai</a></li>
+<li><a href="wamakonde.html">Wamakonde</a></li>
+<li><a href="wandali.html">Wandali</a></li>
+<li><a href="wasafwa.html">Wasafwa</a></li>
+<li><a href="wakinga.html">Wakinga</a></li>
+<li><a href="wazaramo.html">Wazaramo</a></li>
+<li><a href="wasukuma.html">Wasukuma</a></li>
+<li><a href="wanyakyusa.html">Wanyakyusa</a></li>
 </ul>
 
 </aside>
 
+<!-- MAIN CONTENT -->
 <main class="main-content">
 
 <h2>Historia ya Wasukuma</h2>
@@ -381,7 +306,7 @@ Wasukuma ni kabila lenye idadi kubwa zaidi nchini Tanzania. Wanaishi hasa katika
 Kwa mujibu wa historia simulizi, mababu wa Wasukuma walihama kutoka maeneo ya Kaskazini na Magharibi mwa Afrika Mashariki mamia ya miaka iliyopita. Walipoingia katika eneo la Ziwa Victoria walikuta ardhi yenye rutuba, maji ya kutosha na mazingira mazuri kwa kilimo na ufugaji. Kutokana na hali hiyo waliamua kuishi hapo na kuanzisha vijiji pamoja na koo mbalimbali.
 </p>
 
-<img src="wasukuma10.jpg" alt="Historia ya Wasukuma" loading="lazy">
+<img src="wasukuma10.jpg" alt="Historia ya Wasukuma">
 
 <p>
 Katika jamii ya Wasukuma, koo zilikuwa msingi wa maisha. Kila ukoo ulikuwa na kiongozi aliyesimamia sheria, migogoro, mila na desturi za jamii. Pia walikuwa na waganga wa jadi waliotumika kutibu magonjwa, kutoa ushauri na kuongoza ibada mbalimbali za kimila.
@@ -403,7 +328,7 @@ Wasukuma pia waliamini katika mizimu ya mababu na walifanya tambiko wakati wa uk
 
 <h2>Mavazi ya Jadi</h2>
 
-<img src="wasukuma14.jpg" alt="Mavazi ya Wasukuma" loading="lazy">
+<img src="wasukuma14.jpg" alt="Mavazi ya Wasukuma">
 
 <p>
 Hapo zamani wanaume walivaa ngozi za wanyama na baadaye vitambaa vya pamba. Wanawake walivaa nguo za kitamaduni zilizopambwa kwa shanga, vikuku na hereni. Katika sherehe maalumu walivaa mapambo ya shingoni, mikononi na kichwani yaliyoonyesha utambulisho wa jamii yao.
@@ -411,7 +336,7 @@ Hapo zamani wanaume walivaa ngozi za wanyama na baadaye vitambaa vya pamba. Wana
 
 <h2>Ngoma za Jadi</h2>
 
-<img src="wasukuma15.jpg" alt="Ngoma za Wasukuma" loading="lazy">
+<img src="wasukuma15.jpg" alt="Ngoma za Wasukuma">
 
 <p>
 Ngoma ni sehemu muhimu ya utamaduni wa Wasukuma. Ngoma maarufu ni pamoja na Bugobogobo na Buzinza. Ngoma hizi huchezwa wakati wa harusi, sherehe za mavuno, jando, unyago na mapokezi ya wageni. Huambatana na nyimbo za asili, filimbi na ala mbalimbali za muziki wa jadi.
@@ -419,39 +344,39 @@ Ngoma ni sehemu muhimu ya utamaduni wa Wasukuma. Ngoma maarufu ni pamoja na Bugo
 
 <h2>Vyakula vya Jadi</h2>
 
-<img src="wasukuma13.jpg" alt="Vyakula vya Wasukuma" loading="lazy">
+<img src="wasukuma13.jpg" alt="Vyakula vya Wasukuma">
 
 <ul>
-    <li>Ugali wa mahindi</li>
-    <li>Ugali wa mtama</li>
-    <li>Mchele</li>
-    <li>Samaki kutoka Ziwa Victoria</li>
-    <li>Nyama ya ng'ombe na mbuzi</li>
-    <li>Mboga za majani</li>
-    <li>Maziwa na mtindi</li>
-    <li>Viazi vitamu</li>
-    <li>Mihogo</li>
+<li>Ugali wa mahindi</li>
+<li>Ugali wa mtama</li>
+<li>Mchele</li>
+<li>Samaki kutoka Ziwa Victoria</li>
+<li>Nyama ya ng'ombe na mbuzi</li>
+<li>Mboga za majani</li>
+<li>Maziwa na mtindi</li>
+<li>Viazi vitamu</li>
+<li>Mihogo</li>
 </ul>
 
 <h2>Shughuli za Kiuchumi</h2>
 
-<img src="wasukuma12.jpg" alt="Shughuli za Kiuchumi za Wasukuma" loading="lazy">
+<img src="wasukuma12.jpg" alt="Shughuli za Kiuchumi za Wasukuma">
 
 <ul>
-    <li>Ufugaji wa ng'ombe, mbuzi na kondoo</li>
-    <li>Kilimo cha mahindi</li>
-    <li>Kilimo cha pamba</li>
-    <li>Kilimo cha mpunga</li>
-    <li>Kilimo cha mtama</li>
-    <li>Kilimo cha mihogo</li>
-    <li>Uvuvi katika Ziwa Victoria</li>
-    <li>Biashara ndogo ndogo</li>
-    <li>Ufundi wa kutengeneza zana za kilimo na vifaa vya nyumbani</li>
+<li>Ufugaji wa ng'ombe, mbuzi na kondoo</li>
+<li>Kilimo cha mahindi</li>
+<li>Kilimo cha pamba</li>
+<li>Kilimo cha mpunga</li>
+<li>Kilimo cha mtama</li>
+<li>Kilimo cha mihogo</li>
+<li>Uvuvi katika Ziwa Victoria</li>
+<li>Biashara ndogo ndogo</li>
+<li>Ufundi wa kutengeneza zana za kilimo na vifaa vya nyumbani</li>
 </ul>
 
 <h2>Makazi</h2>
 
-<img src="wasukuma11.jpg" alt="Makazi ya Wasukuma" loading="lazy">
+<img src="wasukuma11.jpg" alt="Makazi ya Wasukuma">
 
 <p>
 Wasukuma wanaishi zaidi katika mikoa ya Mwanza, Simiyu, Shinyanga na Geita. Nyumba zao za jadi zilijengwa kwa fito, udongo na kuezekwa kwa nyasi. Vijiji vilijengwa karibu na mashamba, malisho na vyanzo vya maji.
@@ -465,7 +390,7 @@ Lugha yao ya asili ni Kisukuma, mojawapo ya lugha kubwa za Kibantu nchini Tanzan
 
 <h2>Dini na Imani</h2>
 
-<img src="wasukuma16.jpg" alt="Dini na Imani za Wasukuma" loading="lazy">
+<img src="wasukuma16.jpg" alt="Dini na Imani za Wasukuma">
 
 <p>
 Kabla ya kuenea kwa Ukristo na Uislamu, Wasukuma waliamini katika Mungu Mkuu pamoja na mizimu ya mababu. Walifanya tambiko kwa ajili ya kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii. Waganga wa jadi walikuwa na nafasi muhimu katika tiba, ushauri na shughuli za kimila. Leo hii wengi ni Wakristo, wengine Waislamu, huku baadhi wakiendelea kuhifadhi mila zao za jadi.
@@ -480,13 +405,15 @@ Wasukuma ni mojawapo ya makabila makubwa na yenye mchango mkubwa katika historia
 </main>
 </div>
 
+<!-- BUTTONS -->
 <div class="buttons">
-    <a href="wahaya.html" class="btn">⬅ BACK</a>
-    <a href="wahehe.html" class="btn">NEXT ➡</a>
+<a href="wahaya.html" class="btn">⬅ BACK</a>
+<a href="wahehe.html" class="btn">NEXT ➡</a>
 </div>
 
+<!-- FOOTER -->
 <footer>
-    <h4>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</h4>
+<p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
 </footer>
 
 </body>
