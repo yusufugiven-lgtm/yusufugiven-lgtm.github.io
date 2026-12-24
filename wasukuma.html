@@ -1,55 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Wasukuma - Makabila ya Tanzania</title>
+<meta name="description" content="Historia, mila, desturi na utamaduni wa kabila la Wasukuma nchini Tanzania.">
+
+<title>Wasukuma | Makabila ya Tanzania</title>
 
 <style>
-
-/* RESET */
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
 }
 
 body{
-    background:#f4f4f4;
+    font-family:Arial, sans-serif;
+    background:#f4f7f4;
     line-height:1.8;
+    color:#333;
+    overflow-x:hidden;
 }
 
 /* HEADER */
 header{
-    background:#006400;
+    background:linear-gradient(135deg,#004d00,#008000);
     color:white;
     text-align:center;
-    padding:30px;
+    padding:35px 15px;
 }
 
 header h1{
-    font-size:40px;
-    text-align: center;
+    font-size:clamp(25px,5vw,42px);
+    margin-bottom:5px;
 }
+
 header p{
-    text-align: center;
+    text-align:center;
+    font-size:clamp(14px,2vw,19px);
 }
 
 /* NAVIGATION */
 nav{
     background:#222;
-    text-align:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    position:sticky;
+    top:0;
+    z-index:1000;
 }
 
 nav a{
     color:white;
     text-decoration:none;
-    padding:15px 20px;
-    display:inline-block;
+    padding:13px 18px;
     font-weight:bold;
+    font-size:14px;
     transition:.3s;
 }
 
@@ -57,29 +71,32 @@ nav a:hover{
     background:#006400;
 }
 
-/* CONTAINER */
+/* MAIN CONTAINER */
 .container{
-    width:90%;
-    max-width:1200px;
+    width:94%;
+    max-width:1300px;
     margin:30px auto;
-    display:flex;
-    gap:20px;
+    display:grid;
+    grid-template-columns:260px minmax(0,1fr);
+    gap:25px;
+    align-items:start;
 }
 
 /* SIDEBAR */
 .sidebar{
-    width:250px;
-    background:white;
+    background:#006400;
     padding:20px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    height:fit-content;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    position:sticky;
+    top:75px;
 }
 
 .sidebar h2{
-    color: white;
+    color:white;
     text-align:center;
     margin-bottom:15px;
+    font-size:22px;
 }
 
 .sidebar ul{
@@ -87,80 +104,88 @@ nav a:hover{
 }
 
 .sidebar ul li{
-    margin:10px 0;
+    margin:7px 0;
 }
 
 .sidebar ul li a{
     display:block;
     text-decoration:none;
-    color: white;
-    padding:10px;
-    border-radius:5px;
+    color:white;
+    padding:10px 12px;
+    border-radius:6px;
+    background:rgba(255,255,255,.08);
     transition:.3s;
 }
 
 .sidebar ul li a:hover{
-    background:#006400;
-    color:white;
-}
-.sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
-
-    position: sticky;
-    top: 20px;
+    background:white;
+    color:#006400;
+    padding-left:20px;
 }
 
 /* MAIN CONTENT */
 .main-content{
-    flex:1;
+    min-width:0;
     background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:clamp(15px,3vw,35px);
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+
+.main-content h2{
+    color:#006400;
+    text-align:center;
+    font-size:clamp(20px,3vw,27px);
+    margin:30px 0 12px;
+    border-bottom:2px solid #e2e2e2;
+    padding-bottom:8px;
+}
+
+.main-content h2:first-child{
+    margin-top:0;
+}
+
+.main-content p{
+    text-align:justify;
+    margin:12px 0;
+    font-size:16px;
+    line-height:1.9;
+}
+
+.main-content ul{
+    margin:12px 0 20px;
+    padding-left:25px;
+}
+
+.main-content li{
+    margin:7px 0;
 }
 
 /* IMAGES */
 .main-content img{
-    width:70%;
-    max-width:500px;
-    height:300px;
+    width:100%;
+    max-width:600px;
+    height:auto;
+    aspect-ratio:16/9;
     object-fit:cover;
     display:block;
-    margin:20px auto;
-    border-radius:10px;
-    box-shadow:0 4px 8px rgba(0,0,0,.3);
-    transition:.4s;
+    margin:22px auto;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    transition:transform .3s;
 }
 
 .main-content img:hover{
-    transform:scale(1.05);
-}
-
-h2{
-    color:#006400;
-    text-align:center;
-    margin-top:20px;
-}
-
-p{
-    text-align:justify;
-    margin-top:10px;
-}
-
-ul{
-    margin-top:10px;
-    padding-left:25px;
+    transform:scale(1.02);
 }
 
 /* BUTTONS */
 .buttons{
-    text-align:center;
-    margin:30px 0;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:30px 10px;
 }
 
 .btn{
@@ -169,27 +194,144 @@ ul{
     color:white;
     text-decoration:none;
     padding:12px 25px;
-    margin:10px;
-    border-radius:5px;
+    border-radius:7px;
     font-weight:bold;
+    transition:.3s;
 }
 
 .btn:hover{
-    background:#004d00;
+    background:#004000;
+    transform:translateY(-3px);
 }
 
 /* FOOTER */
 footer{
-    background:#006400;
+    background:#004d00;
     color:white;
     text-align:center;
-    padding:20px;
+    padding:22px 12px;
     margin-top:30px;
 }
 
-</style>
+footer h4{
+    font-size:14px;
+}
 
+/* TABLET */
+@media(max-width:900px){
+
+    .container{
+        grid-template-columns:220px minmax(0,1fr);
+        gap:15px;
+    }
+
+    .sidebar{
+        padding:15px;
+    }
+
+    .main-content{
+        padding:20px;
+    }
+
+}
+
+/* MOBILE */
+@media(max-width:650px){
+
+    header{
+        padding:25px 10px;
+    }
+
+    nav{
+        position:relative;
+        justify-content:center;
+    }
+
+    nav a{
+        padding:11px 12px;
+        font-size:12px;
+    }
+
+    .container{
+        width:94%;
+        display:flex;
+        flex-direction:column;
+        gap:18px;
+        margin:18px auto;
+    }
+
+    .sidebar{
+        position:static;
+        width:100%;
+        padding:15px;
+    }
+
+    .sidebar ul{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:7px;
+    }
+
+    .sidebar ul li{
+        margin:0;
+    }
+
+    .sidebar ul li a{
+        text-align:center;
+        padding:9px 5px;
+        font-size:13px;
+    }
+
+    .main-content{
+        width:100%;
+        padding:16px;
+    }
+
+    .main-content p{
+        font-size:15px;
+        line-height:1.8;
+    }
+
+    .main-content img{
+        width:100%;
+        aspect-ratio:16/10;
+    }
+
+    .buttons{
+        margin:20px 8px;
+    }
+
+    .btn{
+        padding:11px 18px;
+        font-size:14px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media(max-width:380px){
+
+    nav a{
+        padding:9px 8px;
+        font-size:11px;
+    }
+
+    .sidebar ul{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .main-content{
+        padding:12px;
+    }
+
+    .main-content p{
+        font-size:14px;
+    }
+
+}
+</style>
 </head>
+
 <body>
 
 <header>
@@ -202,12 +344,11 @@ footer{
     <a href="about.html">ABOUT</a>
     <a href="tribes.html">TRIBES</a>
     <a href="contact.html">CONTACT</a>
-     <a href="historia.html">OTHER</a>
+    <a href="historia.html">OTHER</a>
 </nav>
 
 <div class="container">
 
-<!-- SIDEBAR -->
 <aside class="sidebar">
 
 <h2><u>MAKABILA</u></h2>
@@ -223,17 +364,14 @@ footer{
     <li><a href="wandali.html">Wandali</a></li>
     <li><a href="wakinga.html">Wakinga</a></li>
     <li><a href="wamaasai.html">Wamaasai</a></li>
-     <li><a href="wazaramo.html">Wazaramo</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
 </ul>
 
 </aside>
 
-<!-- MAIN CONTENT -->
-<div class="main-content">
+<main class="main-content">
 
 <h2>Historia ya Wasukuma</h2>
-
-
 
 <p>
 Wasukuma ni kabila lenye idadi kubwa zaidi nchini Tanzania. Wanaishi hasa katika mikoa ya Mwanza, Simiyu, Shinyanga, Geita na sehemu za Tabora. Jina "Wasukuma" linatokana na neno la Kiswahili "kusukuma", ambalo lilitumiwa kuelezea watu waliokuwa wakisonga kuelekea kusini mwa Ziwa Victoria kutafuta ardhi yenye rutuba na malisho ya mifugo.
@@ -242,7 +380,9 @@ Wasukuma ni kabila lenye idadi kubwa zaidi nchini Tanzania. Wanaishi hasa katika
 <p>
 Kwa mujibu wa historia simulizi, mababu wa Wasukuma walihama kutoka maeneo ya Kaskazini na Magharibi mwa Afrika Mashariki mamia ya miaka iliyopita. Walipoingia katika eneo la Ziwa Victoria walikuta ardhi yenye rutuba, maji ya kutosha na mazingira mazuri kwa kilimo na ufugaji. Kutokana na hali hiyo waliamua kuishi hapo na kuanzisha vijiji pamoja na koo mbalimbali.
 </p>
-<img src="wasukuma10.jpg" alt="Historia ya Wasukuma">
+
+<img src="wasukuma10.jpg" alt="Historia ya Wasukuma" loading="lazy">
+
 <p>
 Katika jamii ya Wasukuma, koo zilikuwa msingi wa maisha. Kila ukoo ulikuwa na kiongozi aliyesimamia sheria, migogoro, mila na desturi za jamii. Pia walikuwa na waganga wa jadi waliotumika kutibu magonjwa, kutoa ushauri na kuongoza ibada mbalimbali za kimila.
 </p>
@@ -256,13 +396,14 @@ Jamii ya Wasukuma huheshimu sana wazee kwa kuwa ndio walinzi wa mila na desturi.
 <p>
 Ndoa ilikuwa hatua muhimu sana katika maisha. Familia ya mwanaume ilitoa mahari ambayo mara nyingi ilikuwa ng'ombe. Harusi zilifanyika kwa nyimbo, ngoma na sherehe zilizohusisha wanakijiji wengi.
 </p>
+
 <p>
 Wasukuma pia waliamini katika mizimu ya mababu na walifanya tambiko wakati wa ukame, magonjwa au kabla ya kuanza msimu wa kilimo ili kuomba baraka na mavuno mazuri.
 </p>
 
 <h2>Mavazi ya Jadi</h2>
 
-<img src="wasukuma14.jpg" alt="Mavazi ya Wasukuma">
+<img src="wasukuma14.jpg" alt="Mavazi ya Wasukuma" loading="lazy">
 
 <p>
 Hapo zamani wanaume walivaa ngozi za wanyama na baadaye vitambaa vya pamba. Wanawake walivaa nguo za kitamaduni zilizopambwa kwa shanga, vikuku na hereni. Katika sherehe maalumu walivaa mapambo ya shingoni, mikononi na kichwani yaliyoonyesha utambulisho wa jamii yao.
@@ -270,7 +411,7 @@ Hapo zamani wanaume walivaa ngozi za wanyama na baadaye vitambaa vya pamba. Wana
 
 <h2>Ngoma za Jadi</h2>
 
-<img src="wasukuma15.jpg" alt="Ngoma za Wasukuma">
+<img src="wasukuma15.jpg" alt="Ngoma za Wasukuma" loading="lazy">
 
 <p>
 Ngoma ni sehemu muhimu ya utamaduni wa Wasukuma. Ngoma maarufu ni pamoja na Bugobogobo na Buzinza. Ngoma hizi huchezwa wakati wa harusi, sherehe za mavuno, jando, unyago na mapokezi ya wageni. Huambatana na nyimbo za asili, filimbi na ala mbalimbali za muziki wa jadi.
@@ -278,7 +419,7 @@ Ngoma ni sehemu muhimu ya utamaduni wa Wasukuma. Ngoma maarufu ni pamoja na Bugo
 
 <h2>Vyakula vya Jadi</h2>
 
-<img src="wasukuma13.jpg" alt="Vyakula vya Wasukuma">
+<img src="wasukuma13.jpg" alt="Vyakula vya Wasukuma" loading="lazy">
 
 <ul>
     <li>Ugali wa mahindi</li>
@@ -294,7 +435,7 @@ Ngoma ni sehemu muhimu ya utamaduni wa Wasukuma. Ngoma maarufu ni pamoja na Bugo
 
 <h2>Shughuli za Kiuchumi</h2>
 
-<img src="wasukuma12.jpg" alt="Shughuli za Kiuchumi za Wasukuma">
+<img src="wasukuma12.jpg" alt="Shughuli za Kiuchumi za Wasukuma" loading="lazy">
 
 <ul>
     <li>Ufugaji wa ng'ombe, mbuzi na kondoo</li>
@@ -310,7 +451,7 @@ Ngoma ni sehemu muhimu ya utamaduni wa Wasukuma. Ngoma maarufu ni pamoja na Bugo
 
 <h2>Makazi</h2>
 
-<img src="wasukuma11.jpg" alt="Makazi ya Wasukuma">
+<img src="wasukuma11.jpg" alt="Makazi ya Wasukuma" loading="lazy">
 
 <p>
 Wasukuma wanaishi zaidi katika mikoa ya Mwanza, Simiyu, Shinyanga na Geita. Nyumba zao za jadi zilijengwa kwa fito, udongo na kuezekwa kwa nyasi. Vijiji vilijengwa karibu na mashamba, malisho na vyanzo vya maji.
@@ -321,9 +462,10 @@ Wasukuma wanaishi zaidi katika mikoa ya Mwanza, Simiyu, Shinyanga na Geita. Nyum
 <p>
 Lugha yao ya asili ni Kisukuma, mojawapo ya lugha kubwa za Kibantu nchini Tanzania. Kisukuma hutumika katika mawasiliano ya kila siku, nyimbo za jadi, methali na simulizi. Leo hii Wasukuma wengi pia huzungumza Kiswahili.
 </p>
+
 <h2>Dini na Imani</h2>
 
-<img src="wasukuma16.jpg" alt="Dini na Imani za Wasukuma">
+<img src="wasukuma16.jpg" alt="Dini na Imani za Wasukuma" loading="lazy">
 
 <p>
 Kabla ya kuenea kwa Ukristo na Uislamu, Wasukuma waliamini katika Mungu Mkuu pamoja na mizimu ya mababu. Walifanya tambiko kwa ajili ya kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii. Waganga wa jadi walikuwa na nafasi muhimu katika tiba, ushauri na shughuli za kimila. Leo hii wengi ni Wakristo, wengine Waislamu, huku baadhi wakiendelea kuhifadhi mila zao za jadi.
@@ -335,11 +477,8 @@ Kabla ya kuenea kwa Ukristo na Uislamu, Wasukuma waliamini katika Mungu Mkuu pam
 Wasukuma ni mojawapo ya makabila makubwa na yenye mchango mkubwa katika historia na maendeleo ya Tanzania. Wamejulikana kwa bidii katika kilimo, ufugaji, uvuvi, biashara na uhifadhi wa utamaduni wao. Lugha ya Kisukuma, ngoma za jadi, mila, desturi na mfumo wao wa kijamii vinaendelea kuwa sehemu muhimu ya urithi wa taifa la Tanzania.
 </p>
 
+</main>
 </div>
-<!-- MWISHO WA MAIN CONTENT -->
-
-</div>
-<!-- MWISHO WA CONTAINER -->
 
 <div class="buttons">
     <a href="wahaya.html" class="btn">⬅ BACK</a>
