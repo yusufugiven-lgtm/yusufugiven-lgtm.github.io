@@ -1,12 +1,14 @@
+
 <!DOCTYPE html>
 <html lang="sw">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wachaga - Makabila ya Tanzania</title>
+
+<title>Kabila la Wachaga - Makabila ya Tanzania</title>
+<meta name="description" content="Jifunze historia, mila, desturi, lugha, mavazi na utamaduni wa kabila la Wachaga wa Tanzania.">
 
 <style>
-
 /* RESET */
 *{
     margin:0;
@@ -15,9 +17,15 @@
     font-family:Arial, sans-serif;
 }
 
+html{
+    scroll-behavior:smooth;
+}
+
 body{
     background:#f4f4f4;
     line-height:1.8;
+    color:#333;
+    overflow-x:hidden;
 }
 
 /* HEADER */
@@ -29,7 +37,8 @@ header{
 }
 
 header h1{
-    margin-bottom:10px;
+    font-size:36px;
+    margin-bottom:5px;
 }
 
 /* NAVIGATION */
@@ -54,34 +63,39 @@ nav a:hover{
 /* PAGE LAYOUT */
 .container{
     width:90%;
-    max-width:1200px;
+    max-width:1250px;
     margin:30px auto;
     display:flex;
     gap:20px;
+    align-items:flex-start;
 }
 
 /* SIDEBAR */
 .sidebar{
-    width:250px;
-    background:white;
+    width:260px;
+    flex-shrink:0;
+    background:#006400;
     padding:20px;
     border-radius:10px;
     box-shadow:0 0 10px rgba(0,0,0,.2);
-    height:fit-content;
+    position:sticky;
+    top:20px;
 }
 
 .sidebar h2{
     text-align:center;
     color:white;
     margin-bottom:15px;
+    font-size:23px;
 }
 
 .sidebar ul{
     list-style:none;
+    padding:0;
 }
 
 .sidebar ul li{
-    margin:10px 0;
+    margin:8px 0;
 }
 
 .sidebar ul li a{
@@ -93,36 +107,53 @@ nav a:hover{
     transition:.3s;
 }
 
-.sidebar ul li a:hover{
-    background:#006400;
-    color:white;
-}
-.sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
-
-    position: sticky;
-    top: 20px;
+.sidebar ul li a:hover,
+.sidebar ul li a.active{
+    background:#004d00;
+    padding-left:17px;
 }
 
 /* MAIN CONTENT */
 .main-content{
     flex:1;
+    min-width:0;
     background:white;
     padding:30px;
     border-radius:10px;
     box-shadow:0 0 10px rgba(0,0,0,.2);
 }
 
+.main-content h2{
+    color:#006400;
+    text-align:center;
+    margin:30px 0 15px;
+    border-bottom:2px solid #006400;
+    padding-bottom:8px;
+}
+
+.main-content h2:first-child{
+    margin-top:0;
+}
+
+.main-content p{
+    text-align:justify;
+    margin:12px 0;
+}
+
+.main-content ul{
+    margin:10px 0 20px;
+    padding-left:30px;
+}
+
+.main-content li{
+    margin:6px 0;
+}
+
 /* IMAGES */
 .main-content img{
     width:70%;
     max-width:500px;
-    height:300px;
+    height:280px;
     object-fit:cover;
     display:block;
     margin:20px auto;
@@ -132,18 +163,7 @@ nav a:hover{
 }
 
 .main-content img:hover{
-    transform:scale(1.05);
-}
-
-h2{
-    color:#006400;
-    text-align:center;
-    margin-top:20px;
-}
-
-p{
-    margin-top:10px;
-    text-align:center;
+    transform:scale(1.03);
 }
 
 /* BUTTONS */
@@ -154,18 +174,19 @@ p{
 
 .btn{
     display:inline-block;
-    padding:12px 25px;
     background:#006400;
     color:white;
     text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
     border-radius:5px;
     font-weight:bold;
-    margin:10px;
     transition:.3s;
 }
 
 .btn:hover{
     background:#004d00;
+    transform:translateY(-3px);
 }
 
 /* FOOTER */
@@ -178,44 +199,73 @@ footer{
 }
 
 /* RESPONSIVE */
-@media(max-width:768px){
+@media(max-width:900px){
+    .container{
+        flex-direction:column;
+    }
 
-.container{
-    flex-direction:column;
+    .sidebar{
+        width:100%;
+        position:static;
+    }
+
+    .main-content{
+        width:100%;
+    }
+
+    .main-content img{
+        width:85%;
+    }
 }
 
-.sidebar{
-    width:100%;
-}
+@media(max-width:600px){
+    header{
+        padding:20px 10px;
+    }
 
-.main-content img{
-    width:100%;
-    height:auto;
-}
+    header h1{
+        font-size:27px;
+    }
 
-nav a{
-    display:block;
-    border-bottom:1px solid #444;
-}
+    nav a{
+        display:block;
+        border-bottom:1px solid #444;
+        padding:12px;
+    }
 
-}
+    .container{
+        width:95%;
+        margin:15px auto;
+    }
 
+    .main-content{
+        padding:18px;
+    }
+
+    .main-content img{
+        width:100%;
+        height:auto;
+    }
+
+    .btn{
+        padding:10px 18px;
+    }
+}
 </style>
-
 </head>
 
 <body>
 
 <header>
     <h1>KABILA LA WACHAGA</h1>
-    <p>Mila na Desturi za Wachaga</p>
+    <p>Historia, Mila na Desturi za Wachaga wa Tanzania</p>
 </header>
 
 <nav>
-<a href="index.html">HOME</a>
-    <a href="tribes.html">TRIBES</a>
+    <a href="index.html">HOME</a>
+    <a href="makabila.html">MAKABILA</a>
     <a href="contact.html">CONTACT</a>
-     <a href="historia.html">OTHER</a>
+    <a href="historia.html">OTHER</a>
 </nav>
 
 <div class="container">
@@ -226,143 +276,182 @@ nav a{
 <h2><u>MAKABILA</u></h2>
 
 <ul>
-    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wachaga.html" class="active">Wachaga</a></li>
     <li><a href="wahaya.html">Wahaya</a></li>
+    <li><a href="wahehe.html">Wahehe</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
     <li><a href="wamaasai.html">Wamaasai</a></li>
     <li><a href="wamakonde.html">Wamakonde</a></li>
-    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-    <li><a href="wasafwa.html">Wasafwa</a></li>
     <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
     <li><a href="wakinga.html">Wakinga</a></li>
-    <li><a href="wangoni.html">Wangoni</a></li>
     <li><a href="wazaramo.html">Wazaramo</a></li>
-    <li><a href="wahehe.html">wahehe</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
 </ul>
 
 </aside>
 
-<div class="main-content">
-</ul><h2>Historia</h2>
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+<h2>Historia ya Wachaga</h2>
 
 <img src="sa.jpg" alt="Kabila la Wachaga">
 
 <p>
-Wachaga ni miongoni mwa makabila maarufu nchini Tanzania. Wanaishi hasa katika Mkoa wa Kilimanjaro kwenye miteremko ya Mlima Kilimanjaro, mlima mrefu zaidi barani Afrika. Mazingira ya mlima huo yana ardhi yenye rutuba na maji ya kutosha, hali iliyowafanya kustawi katika kilimo, ufugaji na biashara kwa karne nyingi.
+Wachaga ni miongoni mwa makabila maarufu nchini Tanzania. Wanaishi hasa katika Mkoa wa Kilimanjaro, kwenye miteremko ya Mlima Kilimanjaro, mlima mrefu zaidi barani Afrika. Mazingira ya mlima huo yana ardhi yenye rutuba na maji ya kutosha, hali iliyowasaidia kustawi katika kilimo, ufugaji na biashara kwa karne nyingi.
 </p>
 
 <p>
-Inaaminika kuwa Wachaga walihamia maeneo ya Mlima Kilimanjaro kwa nyakati tofauti kutoka sehemu mbalimbali za Afrika Mashariki. Walijenga makazi yao katika maeneo yenye rutuba na kuanzisha koo mbalimbali. Kila koo lilikuwa na kiongozi aliyesimamia ulinzi, ugawaji wa ardhi, sheria na utatuzi wa migogoro.
+Wachaga wana historia ya jamii mbalimbali zilizojenga makazi katika maeneo tofauti ya Mlima Kilimanjaro. Walikuwa na koo na mifumo mbalimbali ya uongozi wa jadi iliyosaidia kusimamia ardhi, usalama na utatuzi wa migogoro.
 </p>
 
 <p>
-Katika karne ya 19 Wachaga walifanya biashara na makabila jirani kama Wapare, Wamaasai na Wakamba. Baadaye walikutana na wamisionari na wafanyabiashara kutoka Ulaya, jambo lililosababisha kuanzishwa kwa shule, hospitali na makanisa. Elimu ilikua kwa kasi na kufanya Wachaga kuwa miongoni mwa jamii zilizochangia maendeleo makubwa ya elimu, biashara na uchumi nchini Tanzania.
+Katika karne zilizopita, Wachaga walifanya biashara na jamii jirani kama Wapare, Wamaasai na Wakamba. Baadaye walikutana na wamisionari na wafanyabiashara kutoka Ulaya. Mwingiliano huo ulihusiana na kuenea kwa shule, hospitali na makanisa katika maeneo mbalimbali ya Kilimanjaro.
 </p>
 
-<!-- MILA NA DESTURI -->
 <h2>Mila na Desturi</h2>
 
-<p><img src="sa1.jpg">
-Jamii ya Wachaga huheshimu sana familia, wazazi na wazee. Wazee walikuwa washauri wakuu wa jamii na walisimamia maamuzi muhimu pamoja na kutatua migogoro.
+<img src="sa1.jpg" alt="Mila na desturi za Wachaga">
+
+<p>
+Jamii ya Wachaga huheshimu familia, wazazi na wazee. Katika mfumo wa jadi, wazee walikuwa na nafasi muhimu katika kutoa ushauri, kusimamia maamuzi na kusaidia kutatua migogoro.
 </p>
 
 <p>
-Katika ndoa, familia ya mwanaume ilitoa mahari kwa familia ya binti. Sherehe za harusi zilifanyika kwa nyimbo, ngoma za asili na karamu kubwa. Wageni walikaribishwa kwa ukarimu na jamii nzima ilishiriki katika sherehe hizo.
+Ndoa ni sehemu muhimu ya maisha ya kijamii. Katika baadhi ya jamii za Wachaga, familia zilishiriki katika taratibu za mahari na maandalizi ya harusi. Sherehe ziliambatana na nyimbo, ngoma na chakula.
 </p>
 
 <p>
-Watoto walifundishwa maadili, kazi za nyumbani, kilimo, ufugaji na kuheshimu watu wazima tangu wakiwa wadogo. Elimu ya jadi ilitolewa kupitia wazazi na wazee wa koo.
+Watoto walifundishwa maadili, kazi za nyumbani, kilimo, ufugaji na umuhimu wa kuheshimu watu wazima tangu wakiwa wadogo.
 </p>
 
 <p>
-Katika nyakati za zamani Wachaga walifanya tambiko na ibada za jadi kwa ajili ya kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii. Ingawa wengi wao leo ni Wakristo au Waislamu, baadhi ya mila hizi bado huheshimiwa kama sehemu ya urithi wa kitamaduni.
+Katika nyakati za zamani, baadhi ya jamii zilikuwa na imani na taratibu za jadi zilizohusisha maombi na tambiko. Kwa sasa, dini za Kikristo na Kiislamu zina nafasi kubwa katika maisha ya Wachaga, huku baadhi ya mila zikiendelea kuhifadhiwa kama urithi wa kitamaduni.
 </p>
 
-<!-- VYAKULA -->
 <h2>Vyakula vya Jadi</h2>
-<img src="sa2.jpg">
+
+<img src="sa2.jpg" alt="Vyakula vya jadi vya Wachaga">
+
 <p>
-Baadhi ya vyakula maarufu vya Wachaga ni:
+Vyakula vya Wachaga vinahusiana sana na mazao yanayolimwa katika maeneo ya Kilimanjaro. Ndizi ni miongoni mwa vyakula vinavyotumika sana na huandaliwa kwa njia mbalimbali.
 </p>
+
+<p>Baadhi ya vyakula vinavyojulikana ni:</p>
 
 <ul>
-<li>Ndizi za kupika</li>
-<li>Machalari (mchanganyiko wa ndizi na nyama)</li>
-<li>Kitawa</li>
-<li>Kisusio</li>
-<li>Maharage</li>
-<li>Viazi vikuu</li>
-<li>Mihogo</li>
-<li>Mbege (kinywaji cha asili kinachotengenezwa kwa ndizi na mtama)</li>
+    <li>Ndizi za kupika.</li>
+    <li>Machalari, mchanganyiko wa ndizi na nyama.</li>
+    <li>Kitawa.</li>
+    <li>Kisusio.</li>
+    <li>Maharage.</li>
+    <li>Viazi vikuu.</li>
+    <li>Mihogo.</li>
+    <li>Mbege, kinywaji cha jadi kinachotengenezwa kwa ndizi na nafaka.</li>
 </ul>
+
 <h2>Ngoma za Jadi</h2>
 
-<p><img src="sa3.jpg">
-Ngoma za jadi za Wachaga huchezwa wakati wa harusi, sherehe za mavuno,
-mapokezi ya wageni na shughuli mbalimbali za kijamii. Ngoma hizi
-huambatana na nyimbo za asili, filimbi, pembe za wanyama na ngoma za ngozi
-zinazoonyesha mshikamano na furaha ya jamii.
+<img src="sa3.jpg" alt="Ngoma za jadi za Wachaga">
+
+<p>
+Ngoma za jadi za Wachaga huchezwa wakati wa harusi, sherehe za mavuno, mapokezi ya wageni na shughuli mbalimbali za kijamii. Ngoma hizi huambatana na nyimbo na midundo inayoonyesha furaha, mshikamano na historia ya jamii.
 </p>
 
 <p>
-Ngoma maarufu za Wachaga ni pamoja na <strong>Ingiri</strong>,
-<strong>Kiracha</strong> na <strong>Mfoo</strong>. Wachezaji huvaa
-mavazi ya asili na kucheza kwa mtindo wa kuzunguka huku wakiimba nyimbo
-zinazosimulia historia, maisha na tamaduni za jamii ya Wachaga.
+Baadhi ya majina ya ngoma na mitindo ya muziki wa jadi hutofautiana kulingana na eneo na jamii za Wachaga. Nyimbo hizo zimekuwa njia ya kuhifadhi historia na kufundisha maadili kwa vizazi vipya.
 </p>
 
-<!-- SHUGHULI ZA KIUCHUMI -->
 <h2>Shughuli za Kiuchumi</h2>
 
-<img src="wachaga11.jpg" alt="Shughuli za Kiuchumi za Wachaga">
+<img src="wachaga11.jpg" alt="Shughuli za kiuchumi za Wachaga">
 
 <p>
-Wachaga ni miongoni mwa jamii zinazojulikana kwa uchapakazi na mafanikio
-katika shughuli za kiuchumi. Ardhi yenye rutuba ya Mlima Kilimanjaro
-imewawezesha kuzalisha mazao mengi ya chakula na biashara.
+Wachaga wanajulikana kwa kushiriki katika shughuli mbalimbali za kiuchumi. Ardhi yenye rutuba katika maeneo ya Mlima Kilimanjaro imewasaidia kuzalisha mazao ya chakula na biashara.
 </p>
 
-<p><img src="sa4.jpg">
-Mazao makuu ya biashara ni:
-</p>
+<img src="sa4.jpg" alt="Kilimo katika maeneo ya Wachaga">
+
+<p>Mazao yanayolimwa katika maeneo mbalimbali ni pamoja na:</p>
 
 <ul>
-<li>Kahawa</li>
-<li>Ndizi</li>
-<li>Mahindi</li>
-<li>Maharage</li>
-<li>Mboga mbalimbali</li>
-<li>Matunda</li>
+    <li>Kahawa.</li>
+    <li>Ndizi.</li>
+    <li>Mahindi.</li>
+    <li>Maharage.</li>
+    <li>Mboga mbalimbali.</li>
+    <li>Matunda.</li>
 </ul>
 
 <p>
-Mbali na kilimo, Wachaga hufuga ng'ombe wa maziwa, mbuzi, kondoo na kuku.
-Ufugaji huwapatia chakula, maziwa, mbolea na kipato cha ziada.
+Mbali na kilimo, baadhi ya familia hushiriki katika ufugaji wa ng'ombe wa maziwa, mbuzi, kondoo na kuku. Ufugaji hutoa chakula, maziwa, mbolea na kipato cha ziada.
 </p>
 
 <p>
-Biashara pia ni sehemu muhimu ya maisha yao. Wengi wanamiliki maduka,
-hoteli, migahawa, kampuni za usafirishaji na biashara mbalimbali ndani na
-nje ya Tanzania. Wengine wameajiriwa serikalini, sekta binafsi na
-wanajihusisha na taaluma mbalimbali kama ualimu, udaktari, uhandisi,
-uhasibu na sheria.
+Biashara pia ni sehemu ya maisha ya Wachaga. Watu wengi hujihusisha na biashara za maduka, hoteli, migahawa, usafirishaji na huduma mbalimbali. Wengine hufanya kazi katika sekta za elimu, afya, uhandisi, biashara na utawala.
 </p>
 
-<!-- DINI NA IMANI -->
 <h2>Dini na Imani</h2>
 
 <p>
-Kabla ya kuenea kwa dini za kisasa, Wachaga waliamini katika Mungu na
-mizimu ya mababu. Walifanya tambiko na ibada mbalimbali kwa ajili ya
-kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii.
+Katika historia ya jadi, Wachaga walikuwa na imani kuhusu Mungu na nguvu za kiroho. Baadhi ya jamii zilifanya taratibu za kimila zinazohusishwa na maombi ya mvua, mavuno mazuri, afya na ulinzi wa jamii.
 </p>
 
 <p>
-Kwa sasa, idadi kubwa ya Wachaga ni Wakristo, huku wengine wakiwa
-Waislamu. Licha ya hivyo, baadhi ya mila na desturi za jadi bado
-zinaendelea kuheshimiwa kama sehemu ya utamaduni wao.
+Kwa sasa, Wachaga wengi ni Wakristo, huku wengine wakiwa Waislamu. Dini zimekuwa na mchango katika maisha ya kijamii, elimu na maendeleo ya maeneo ya Kilimanjaro.
 </p>
 
-</div>
+<h2>Mavazi ya Jadi</h2>
+
+<img src="sa5.jpg" alt="Mavazi ya jadi ya Wachaga">
+
+<p>
+Mavazi ya jadi ya Wachaga yalitofautiana kulingana na eneo, wakati na shughuli za kijamii. Katika maisha ya sasa, mavazi ya kisasa hutumika sana, lakini mavazi ya kitamaduni bado huonekana katika baadhi ya sherehe na matukio ya urithi.
+</p>
+
+<h2>Lugha ya Wachaga</h2>
+
+<p>
+Wachaga huzungumza lahaja mbalimbali za lugha za Kichaga. Lahaja hizo zinatofautiana kulingana na maeneo ya Kilimanjaro, zikiwemo maeneo ya Moshi, Rombo, Vunjo na maeneo mengine.
+</p>
+
+<p>
+Kiswahili pia huzungumzwa kwa upana na Wachaga katika shughuli za kila siku, elimu, biashara na mawasiliano na jamii nyingine.
+</p>
+
+<h2>Makazi ya Wachaga</h2>
+
+<img src="sa6.jpg" alt="Makazi katika maeneo ya Kilimanjaro">
+
+<p>
+Wachaga wanaishi hasa katika Mkoa wa Kilimanjaro, katika maeneo ya Moshi, Rombo, Hai, Siha na maeneo ya karibu na Mlima Kilimanjaro.
+</p>
+
+<p>
+Makazi yao ya jadi yalihusisha nyumba zilizojengwa kwa vifaa vilivyopatikana katika mazingira yao. Maendeleo ya ujenzi yameleta mabadiliko makubwa, na sasa nyumba nyingi hujengwa kwa matofali, saruji na mabati.
+</p>
+
+<h2>Elimu na Maendeleo</h2>
+
+<img src="sa7.jpg" alt="Elimu na maendeleo katika jamii ya Wachaga">
+
+<p>
+Elimu imekuwa sehemu muhimu ya maendeleo katika jamii ya Wachaga. Shule, vyuo na taasisi mbalimbali zimechangia kukuza ujuzi na fursa za ajira kwa vijana.
+</p>
+
+<p>
+Wachaga wanashiriki katika taaluma mbalimbali, biashara, teknolojia, uongozi na shughuli za maendeleo nchini Tanzania na nje ya nchi.
+</p>
+
+<h2>Hitimisho</h2>
+
+<p>
+Wachaga ni jamii yenye historia na utamaduni muhimu katika urithi wa Tanzania. Kilimo, lugha, mila, vyakula na shughuli za kijamii ni sehemu ya utambulisho wao. Kuhifadhi historia na utamaduni wa Wachaga ni njia muhimu ya kuthamini urithi wa makabila ya Tanzania.
+</p>
+
+</main>
 </div>
 
 <!-- BUTTONS -->
