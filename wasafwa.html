@@ -1,10 +1,23 @@
 
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Historia, mila, desturi na utamaduni wa kabila la Wasafwa nchini Tanzania.">
+<meta name="keywords" content="Wasafwa, Makabila ya Tanzania, Historia ya Wasafwa, Utamaduni wa Wasafwa">
+<meta name="author" content="Makabila ya Tanzania">
+
+<title>Kabila la Wasafwa | Makabila ya Tanzania</title>
+
+<style>
+
 /* RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 html {
@@ -13,8 +26,8 @@ html {
 
 body {
     background: #f4f4f4;
-    line-height: 1.8;
     color: #333;
+    line-height: 1.8;
     overflow-x: hidden;
 }
 
@@ -23,15 +36,20 @@ header {
     background: #006400;
     color: white;
     text-align: center;
-    padding: 25px 15px;
+    padding: 28px 15px;
 }
 
 header h1 {
-    font-size: 38px;
-    margin-bottom: 10px;
+    font-size: clamp(25px, 4vw, 40px);
+    margin-bottom: 8px;
+    line-height: 1.3;
 }
 
-/* MENU YA JUU */
+header p {
+    font-size: 16px;
+}
+
+/* TOP NAVIGATION */
 nav {
     background: #222;
     display: flex;
@@ -43,8 +61,8 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    display: inline-block;
-    padding: 15px 20px;
+    padding: 14px 20px;
+    font-size: 15px;
     font-weight: bold;
     transition: .3s;
 }
@@ -55,31 +73,31 @@ nav a:hover {
 
 /* CONTAINER */
 .container {
-    width: 90%;
-    max-width: 1250px;
+    width: min(94%, 1250px);
     margin: 30px auto;
     display: flex;
-    gap: 20px;
     align-items: flex-start;
+    gap: 22px;
 }
 
 /* SIDEBAR */
 .sidebar {
     flex: 0 0 260px;
     width: 260px;
-    background: green;
+    background: #08752b;
     padding: 20px;
     border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    box-shadow: 0 3px 12px rgba(0,0,0,.15);
     position: sticky;
-    top: 20px;
+    top: 15px;
+    height: fit-content;
 }
 
 .sidebar h2 {
     color: white;
     text-align: center;
-    margin-bottom: 15px;
     font-size: 23px;
+    margin-bottom: 15px;
 }
 
 .sidebar ul {
@@ -87,75 +105,79 @@ nav a:hover {
 }
 
 .sidebar ul li {
-    margin: 8px 0;
+    margin: 7px 0;
 }
 
 .sidebar ul li a {
     display: block;
-    padding: 10px;
-    text-decoration: none;
+    padding: 10px 12px;
     color: white;
-    border-radius: 5px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
     transition: .3s;
 }
 
 .sidebar ul li a:hover {
-    background: #006400;
-    color: white;
-    padding-left: 16px;
+    background: #004d00;
+    padding-left: 17px;
 }
 
 /* MAIN CONTENT */
 .main-content {
     flex: 1;
     min-width: 0;
-    background: #fff;
+    background: white;
     padding: 30px;
     border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    box-shadow: 0 3px 12px rgba(0,0,0,.12);
 }
 
 .main-content h2 {
     color: #006400;
     text-align: center;
-    margin-top: 20px;
-    margin-bottom: 10px;
-    font-size: 25px;
+    font-size: clamp(21px, 2.5vw, 27px);
+    margin: 25px 0 12px;
+    line-height: 1.4;
 }
 
 .main-content p {
+    margin: 12px 0 18px;
     text-align: justify;
-    margin-top: 10px;
-    margin-bottom: 15px;
     overflow-wrap: break-word;
 }
 
 .main-content ul {
-    margin-top: 10px;
-    margin-left: 25px;
+    margin: 12px 0 20px 28px;
+    padding-left: 5px;
 }
 
-/* PICHA */
+.main-content li {
+    margin-bottom: 6px;
+}
+
+/* IMAGES */
 .main-content img {
-    width: 70%;
-    max-width: 500px;
+    display: block;
+    width: 75%;
+    max-width: 520px;
     height: 280px;
     object-fit: cover;
+    margin: 22px auto;
     border-radius: 10px;
-    display: block;
-    margin: 20px auto;
-    box-shadow: 0 4px 8px rgba(0,0,0,.3);
-    transition: .4s;
+    box-shadow: 0 4px 12px rgba(0,0,0,.2);
+    transition: transform .3s ease;
 }
 
 .main-content img:hover {
-    transform: scale(1.03);
+    transform: scale(1.02);
 }
 
 /* BUTTONS */
 .buttons {
     text-align: center;
-    margin: 30px 0;
+    margin: 30px auto;
+    padding: 0 10px;
 }
 
 .btn {
@@ -164,8 +186,8 @@ nav a:hover {
     color: white;
     text-decoration: none;
     padding: 12px 25px;
-    margin: 10px;
-    border-radius: 5px;
+    margin: 7px;
+    border-radius: 6px;
     font-weight: bold;
     transition: .3s;
 }
@@ -180,16 +202,16 @@ footer {
     background: #006400;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 20px 12px;
     margin-top: 30px;
 }
 
 /* TABLET */
-@media (max-width: 900px) {
+@media screen and (max-width: 900px) {
     .container {
         width: 94%;
         flex-direction: column;
-        gap: 20px;
+        gap: 18px;
     }
 
     .sidebar {
@@ -209,14 +231,10 @@ footer {
     }
 }
 
-/* SIMU */
-@media (max-width: 600px) {
+/* MOBILE */
+@media screen and (max-width: 600px) {
     header {
         padding: 20px 10px;
-    }
-
-    header h1 {
-        font-size: 25px;
     }
 
     header p {
@@ -224,8 +242,8 @@ footer {
     }
 
     nav a {
-        padding: 11px 12px;
-        font-size: 13px;
+        padding: 11px 10px;
+        font-size: 12px;
     }
 
     .container {
@@ -235,7 +253,6 @@ footer {
     }
 
     .sidebar {
-        width: 100%;
         padding: 15px;
     }
 
@@ -250,28 +267,34 @@ footer {
     }
 
     .sidebar ul li {
-        margin: 3px 0;
+        margin: 2px 0;
+        min-width: 0;
     }
 
     .sidebar ul li a {
-        padding: 9px 7px;
-        font-size: 13px;
+        padding: 9px 5px;
         text-align: center;
-        overflow-wrap: break-word;
+        font-size: 13px;
+        overflow-wrap: anywhere;
     }
 
     .main-content {
-        width: 100%;
-        padding: 16px;
+        padding: 17px;
     }
 
     .main-content h2 {
         font-size: 21px;
+        margin-top: 20px;
     }
 
     .main-content p {
         font-size: 15px;
         text-align: left;
+    }
+
+    .main-content ul {
+        margin-left: 22px;
+        font-size: 15px;
     }
 
     .main-content img {
@@ -282,14 +305,10 @@ footer {
         object-fit: cover;
     }
 
-    .buttons {
-        margin: 20px 0;
-    }
-
     .btn {
-        padding: 11px 18px;
-        margin: 5px;
+        padding: 11px 17px;
         font-size: 13px;
+        margin: 5px;
     }
 
     footer {
@@ -297,3 +316,264 @@ footer {
         padding: 16px 10px;
     }
 }
+
+/* SMALL PHONES */
+@media screen and (max-width: 360px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        padding: 10px 7px;
+        font-size: 11px;
+    }
+
+    .main-content {
+        padding: 13px;
+    }
+
+    .sidebar ul li a {
+        font-size: 12px;
+        padding: 8px 3px;
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>KABILA LA WASAFWA</h1>
+    <p>Historia, Mila na Desturi za Wasafwa</p>
+</header>
+
+<!-- MENU YA JUU -->
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="makabila.html">MAKABILA</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+    <h2><u>MAKABILA</u></h2>
+
+    <ul>
+        <li><a href="wachaga.html">Wachaga</a></li>
+        <li><a href="wahaya.html">Wahaya</a></li>
+        <li><a href="wahehe.html">Wahehe</a></li>
+        <li><a href="wangoni.html">Wangoni</a></li>
+        <li><a href="wamaasai.html">Wamaasai</a></li>
+        <li><a href="wamakonde.html">Wamakonde</a></li>
+        <li><a href="wandali.html">Wandali</a></li>
+        <li><a href="wasafwa.html">Wasafwa</a></li>
+        <li><a href="wakinga.html">Wakinga</a></li>
+        <li><a href="wazaramo.html">Wazaramo</a></li>
+        <li><a href="wasukuma.html">Wasukuma</a></li>
+        <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    </ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <h2>Historia ya Wasafwa</h2>
+
+    <p>
+    Wasafwa ni jamii ya Kibantu inayopatikana hasa katika Mkoa wa Mbeya,
+    hususan maeneo ya Wilaya ya Mbeya Vijijini na maeneo jirani.
+    Jamii hii ina historia ndefu inayohusishwa na maisha ya kilimo,
+    ufugaji na utamaduni wa nyanda za juu kusini mwa Tanzania.
+    </p>
+
+    <p>
+    Kwa muda mrefu Wasafwa wameishi katika maeneo ya nyanda za juu
+    ambako mazingira yanafaa kwa kilimo na ufugaji. Vijiji vyao
+    vimejengwa katika maeneo yenye ardhi inayofaa kwa shughuli za
+    uzalishaji na maisha ya familia.
+    </p>
+
+    <img src="wasafwa1.jpg" alt="Mandhari ya maeneo ya Wasafwa" loading="lazy">
+
+    <h2>Mila na Desturi za Wasafwa</h2>
+
+    <p>
+    Wasafwa wana mila na desturi zinazohusisha heshima kwa wazee,
+    mshikamano wa familia na ushirikiano katika jamii. Wazee wamekuwa
+    na nafasi muhimu katika kutoa ushauri, kusuluhisha migogoro na
+    kufundisha vijana kuhusu maadili ya jamii.
+    </p>
+
+    <p>
+    Katika maisha ya jadi, shughuli za kifamilia na kijamii zilihusisha
+    ushirikiano wa ndugu na majirani. Sherehe mbalimbali ziliambatana
+    na nyimbo, ngoma na vyakula vya asili.
+    </p>
+
+    <h2>Ndoa za Jadi</h2>
+
+    <img src="wasafwa2.jpg" alt="Sherehe za kimila" loading="lazy">
+
+    <p>
+    Ndoa ilikuwa sehemu muhimu ya maisha ya jamii. Familia za
+    wahusika zilihusika katika mazungumzo na maandalizi ya ndoa.
+    Mahari na taratibu nyingine zilifuatwa kulingana na mila za
+    familia na maeneo husika.
+    </p>
+
+    <p>
+    Harusi zilikuwa nafasi ya kuwakutanisha ndugu na marafiki.
+    Nyimbo, ngoma, chakula na furaha vilikuwa sehemu ya sherehe hizo.
+    </p>
+
+    <h2>Mavazi ya Jadi</h2>
+
+    <img src="wasafwa3.jpg" alt="Mavazi ya jadi ya Wasafwa" loading="lazy">
+
+    <p>
+    Mavazi ya jadi yalitegemea mazingira na shughuli za kila siku.
+    Watu walitumia ngozi za wanyama na vitambaa mbalimbali.
+    Katika sherehe, mapambo na mavazi maalumu yalitumika kuonyesha
+    utambulisho wa kijamii na heshima ya tukio.
+    </p>
+
+    <h2>Ngoma na Muziki wa Jadi</h2>
+
+    <img src="wasafwa4.jpg" alt="Ngoma za jadi" loading="lazy">
+
+    <p>
+    Muziki na ngoma zilikuwa njia za burudani na mawasiliano katika
+    jamii. Zilitumika katika sherehe, harusi, mikusanyiko na matukio
+    ya kijamii. Nyimbo ziliweza kusimulia historia, kutoa mafunzo
+    na kuhimiza mshikamano.
+    </p>
+
+    <h2>Vyakula vya Jadi</h2>
+
+    <img src="wasafwa5.jpg" alt="Vyakula vya asili" loading="lazy">
+
+    <p>
+    Chakula cha Wasafwa kinahusiana na mazao yanayolimwa katika
+    maeneo yao. Vyakula hutofautiana kulingana na msimu na upatikanaji
+    wa mazao.
+    </p>
+
+    <ul>
+        <li>Ugali wa mahindi</li>
+        <li>Viazi vitamu</li>
+        <li>Mihogo</li>
+        <li>Maharage</li>
+        <li>Mboga za majani</li>
+        <li>Mahindi</li>
+        <li>Nyama na maziwa</li>
+        <li>Matunda ya msimu</li>
+    </ul>
+
+    <h2>Shughuli za Kiuchumi</h2>
+
+    <img src="wasafwa6.jpg" alt="Kilimo katika maeneo ya Wasafwa" loading="lazy">
+
+    <p>
+    Kilimo ni miongoni mwa shughuli muhimu za kiuchumi kwa jamii ya
+    Wasafwa. Mazingira ya nyanda za juu yanafaa kwa uzalishaji wa
+    mazao mbalimbali.
+    </p>
+
+    <ul>
+        <li>Kilimo cha mahindi</li>
+        <li>Kilimo cha maharage</li>
+        <li>Kilimo cha viazi</li>
+        <li>Kilimo cha ngano katika maeneo yanayofaa</li>
+        <li>Ufugaji wa ng'ombe</li>
+        <li>Ufugaji wa mbuzi na kondoo</li>
+        <li>Biashara ndogo ndogo</li>
+        <li>Ujasiriamali na shughuli za mikono</li>
+    </ul>
+
+    <h2>Makazi ya Wasafwa</h2>
+
+    <img src="wasafwa7.jpg" alt="Makazi katika maeneo ya Wasafwa" loading="lazy">
+
+    <p>
+    Makazi ya jadi yalijengwa kwa kutumia vifaa vilivyopatikana
+    katika mazingira yao, kama vile miti, udongo na nyasi.
+    Kadiri maendeleo yalivyoongezeka, nyumba za kisasa za matofali
+    na mabati zimeenea katika vijiji na miji.
+    </p>
+
+    <h2>Lugha ya Wasafwa</h2>
+
+    <p>
+    Wasafwa wana lugha yao ya asili inayojulikana kama Kisafwa.
+    Ni lugha ya Kibantu inayotumika katika mawasiliano ya jamii.
+    Kiswahili pia hutumika sana katika elimu, biashara na mawasiliano
+    na jamii nyingine nchini Tanzania.
+    </p>
+
+    <h2>Dini na Imani</h2>
+
+    <p>
+    Imani za jadi zilikuwa sehemu ya maisha ya Wasafwa. Jamii
+    iliheshimu mila za mababu na kufanya shughuli za kimila
+    kulingana na mazingira na imani zao.
+    Kwa sasa, jamii ina watu wa dini mbalimbali, wakiwemo Wakristo
+    na Waislamu, huku baadhi ya mila za jadi zikiendelea kuhifadhiwa.
+    </p>
+
+    <h2>Elimu na Maendeleo</h2>
+
+    <p>
+    Elimu imekuwa na nafasi kubwa katika maendeleo ya jamii ya
+    Wasafwa. Shule, huduma za afya, biashara, kilimo cha kisasa
+    na teknolojia vimechangia mabadiliko ya maisha ya jamii.
+    Vijana wanashiriki katika shughuli mbalimbali za maendeleo
+    ndani na nje ya maeneo yao.
+    </p>
+
+    <h2>Hitimisho</h2>
+
+    <p>
+    Wasafwa ni sehemu muhimu ya urithi wa makabila ya Tanzania.
+    Historia yao, lugha, mila, desturi na shughuli za kiuchumi
+    ni sehemu ya utajiri wa utamaduni wa taifa. Ni muhimu kuendelea
+    kuhifadhi na kujifunza kuhusu urithi huu kwa ajili ya vizazi
+    vya sasa na vijavyo.
+    </p>
+
+</main>
+</div>
+
+<!-- BUTTONS -->
+<div class="buttons">
+    <a href="wandali.html" class="btn">⬅ BACK</a>
+    <a href="wakinga.html" class="btn">NEXT ➡</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+</footer>
+
+</body>
+</html>
