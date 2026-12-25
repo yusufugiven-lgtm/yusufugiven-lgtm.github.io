@@ -1,11 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Wakinga - Makabila ya Tanzania</title>
+<meta name="description" content="Historia, mila, desturi, vyakula, mavazi na maisha ya kabila la Wakinga nchini Tanzania.">
+<meta name="keywords" content="Wakinga, historia ya Wakinga, mila za Wakinga, Makete, Njombe, Makabila ya Tanzania">
 
 <style>
 
@@ -20,6 +22,7 @@
 body{
     background:#f4f4f4;
     line-height:1.8;
+    color:#333;
 }
 
 /* HEADER */
@@ -31,10 +34,11 @@ header{
 }
 
 header h1{
+    font-size:38px;
     margin-bottom:10px;
 }
 
-/* NAVIGATION */
+/* MENU YA JUU */
 nav{
     background:#222;
     text-align:center;
@@ -43,8 +47,8 @@ nav{
 nav a{
     color:white;
     text-decoration:none;
-    padding:15px 20px;
     display:inline-block;
+    padding:15px 20px;
     font-weight:bold;
     transition:.3s;
 }
@@ -53,28 +57,32 @@ nav a:hover{
     background:#006400;
 }
 
-/* PAGE LAYOUT */
+/* LAYOUT */
 .container{
     width:90%;
-    max-width:1200px;
+    max-width:1250px;
     margin:30px auto;
     display:flex;
     gap:20px;
+    align-items:flex-start;
 }
 
 /* SIDEBAR */
 .sidebar{
-    width:250px;
-    background:white;
+    width:260px;
+    background:green;
     padding:20px;
     border-radius:10px;
     box-shadow:0 0 10px rgba(0,0,0,.2);
     height:fit-content;
+    position:sticky;
+    top:20px;
+    flex-shrink:0;
 }
 
 .sidebar h2{
-    text-align:center;
     color:white;
+    text-align:center;
     margin-bottom:15px;
 }
 
@@ -83,7 +91,7 @@ nav a:hover{
 }
 
 .sidebar ul li{
-    margin:10px 0;
+    margin:8px 0;
 }
 
 .sidebar ul li a{
@@ -99,21 +107,11 @@ nav a:hover{
     background:#006400;
     color:white;
 }
-.sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
-
-    position: sticky;
-    top: 20px;
-}
 
 /* MAIN CONTENT */
 .main-content{
     flex:1;
+    min-width:0;
     background:white;
     padding:30px;
     border-radius:10px;
@@ -123,7 +121,7 @@ nav a:hover{
 .main-content img{
     width:70%;
     max-width:500px;
-    height:300px;
+    height:280px;
     object-fit:cover;
     display:block;
     margin:20px auto;
@@ -136,20 +134,21 @@ nav a:hover{
     transform:scale(1.05);
 }
 
-h2{
+.main-content h2{
     color:#006400;
     text-align:center;
-    margin-top:20px;
+    margin:25px 0 15px;
 }
 
-p{
-    text-align:center;
-    margin-top:10px;
+.main-content p{
+    text-align:justify;
+    margin-bottom:15px;
 }
 
-ul{
+.main-content ul{
+    margin-left:30px;
     margin-top:10px;
-    padding-left:25px;
+    margin-bottom:15px;
 }
 
 /* BUTTONS */
@@ -184,44 +183,75 @@ footer{
 }
 
 /* RESPONSIVE */
-@media(max-width:768px){
+@media(max-width:900px){
 
-.container{
-    flex-direction:column;
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        position:static;
+    }
+
+    .main-content{
+        width:100%;
+    }
+
+    .main-content img{
+        width:100%;
+        height:auto;
+        max-height:350px;
+    }
 }
 
-.sidebar{
-    width:100%;
-}
+@media(max-width:600px){
 
-.main-content img{
-    width:100%;
-    height:auto;
-}
+    header h1{
+        font-size:27px;
+    }
 
-nav a{
-    display:block;
-    border-bottom:1px solid #444;
-}
+    nav a{
+        padding:12px 10px;
+        font-size:13px;
+    }
 
+    .container{
+        width:95%;
+        margin:15px auto;
+    }
+
+    .main-content{
+        padding:18px;
+    }
+
+    .sidebar{
+        padding:15px;
+    }
+
+    .main-content img{
+        width:100%;
+        height:auto;
+    }
 }
 
 </style>
-
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
     <h1>KABILA LA WAKINGA</h1>
     <p>Mila na Desturi za Wakinga</p>
 </header>
 
+<!-- MENU YA JUU -->
 <nav>
     <a href="index.html">HOME</a>
-    <a href="about.html">ABOUT</a>
+    <a href="makabila.html">MAKABILA</a>
     <a href="contact.html">CONTACT</a>
-     <a href="historia.html">OTHER</a>
+    <a href="historia.html">OTHER</a>
 </nav>
 
 <div class="container">
@@ -234,134 +264,203 @@ nav a{
 <ul>
     <li><a href="wachaga.html">Wachaga</a></li>
     <li><a href="wahaya.html">Wahaya</a></li>
-    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wahehe.html">Wahehe</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
     <li><a href="wamaasai.html">Wamaasai</a></li>
     <li><a href="wamakonde.html">Wamakonde</a></li>
-    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-    <li><a href="wasafwa.html">Wasafwa</a></li>
     <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
     <li><a href="wakinga.html">Wakinga</a></li>
     <li><a href="wazaramo.html">Wazaramo</a></li>
-    <li><a href="wangoni.html">Wangoni</a></li>
-     <li><a href="wahehe.html">wahehe</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
 </ul>
 
 </aside>
 
 <!-- MAIN CONTENT -->
 <div class="main-content">
-    <h2>Historia ya Wakinga</h2>
 
-<img src="wakinga11.jpg" alt="Wakinga">
+<h2>Historia ya Wakinga</h2>
+
+<img src="wakinga11.jpg" alt="Historia ya Wakinga">
 
 <p>
-Wakinga ni kabila linalopatikana zaidi katika Mkoa wa Njombe, hasa Wilaya ya Makete na maeneo ya milimani yenye hali ya hewa ya baridi. Jamii hii inajulikana kwa bidii kubwa katika kazi, mshikamano wa kijamii na ustaarabu wa maisha ya milimani.
+Wakinga ni jamii ya Kibantu inayopatikana zaidi katika Mkoa wa Njombe, hasa Wilaya ya Makete na maeneo ya milimani yenye hali ya hewa ya baridi. Jamii hii inajulikana kwa bidii katika kazi, mshikamano wa kijamii na maisha yanayohusiana na mazingira ya milimani.
 </p>
 
 <p>
-Kwa historia ya mdomo, Wakinga walihamia maeneo ya milima ya Kusini mwa Tanzania kwa makundi mbalimbali wakitafuta ardhi yenye rutuba na usalama. Baada ya muda walijenga jamii imara zilizoongozwa na viongozi wa mila na koo.
+Kwa mujibu wa historia simulizi, Wakinga waliishi na kuhamia maeneo mbalimbali ya milima ya kusini mwa Tanzania kwa makundi mbalimbali. Maeneo yenye ardhi inayofaa kwa kilimo, maji na usalama yalichangia katika kuanzishwa kwa makazi yao.
 </p>
-<img src="wakinga12.jpg" alt="Wakinga">
+
+<img src="wakinga12.jpg" alt="Jamii ya Wakinga">
+
 <p>
-Kwa karne nyingi, Wakinga wamekuwa wakijulikana kwa kilimo cha mazao ya milimani, ufugaji wa mifugo midogo na biashara kati yao na jamii jirani kama Wasafwa na Wanyakyusa. Leo hii, wengi wao wanaendelea kuishi maeneo ya asili huku wengine wakihamia mijini kwa elimu na kazi.
+Kwa karne nyingi, Wakinga wamekuwa wakijishughulisha na kilimo, ufugaji na biashara. Pia wamekuwa na mahusiano ya kijamii na kiuchumi na jamii jirani kama Wasafwa na Wanyakyusa. Leo hii, wengi wanaendelea kuishi katika maeneo yao ya asili huku wengine wakiishi mijini kwa ajili ya elimu, biashara na ajira.
 </p>
 
 <!-- MILA NA DESTURI -->
-<h2>Mila na Desturi</h2>
-<img src="wakinga13.jpg" alt="Wakinga">
+<h2>Mila na Desturi za Wakinga</h2>
+
+<img src="wakinga13.jpg" alt="Mila na desturi za Wakinga">
+
 <p>
-Jamii ya Wakinga huheshimu sana wazee na viongozi wa ukoo. Wazee walikuwa washauri wakuu katika familia na jamii, wakisimamia maadili na utatuzi wa migogoro.
+Jamii ya Wakinga imekuwa ikithamini heshima kwa wazee na viongozi wa ukoo. Wazee walikuwa washauri muhimu katika familia na jamii, wakishiriki katika kusimamia maadili, kuongoza mikutano na kutatua migogoro.
 </p>
 
 <p>
-Katika ndoa, mahari ilitolewa kwa familia ya binti kama ishara ya heshima na kuimarisha uhusiano wa koo mbili. Harusi zilifanyika kwa sherehe, nyimbo na ngoma za jadi.
+Katika masuala ya ndoa, familia mbili zilishirikiana katika mazungumzo na makubaliano. Mahari ilikuwa sehemu ya taratibu za ndoa katika baadhi ya familia, ikiwa ishara ya heshima na kuunganisha familia hizo.
 </p>
 
 <p>
-Watoto walifundishwa kazi za kilimo, ufugaji, heshima na uwajibikaji tangu wakiwa wadogo. Mila hizi zimeendelea kurithishwa hadi leo.
+Watoto walifundishwa heshima, uwajibikaji, kazi za kilimo na kushirikiana na watu wengine tangu wakiwa wadogo. Mafunzo haya yalisaidia kurithisha maadili kutoka kizazi kimoja hadi kingine.
 </p>
 
-<!-- MAVAZI YA JADI -->
+<!-- MAVAZI -->
 <h2>Mavazi ya Jadi</h2>
 
-<img src="wakinga1.jpg" alt="Mavazi ya Wakinga">
+<img src="wakinga1.jpg" alt="Mavazi ya jadi ya Wakinga">
 
 <p>
-Hapo zamani Wakinga walivaa mavazi ya ngozi za wanyama na baadaye vitambaa vya asili. Leo hii, katika sherehe za kitamaduni huvaa mavazi maalumu yanayoonyesha utambulisho wao wa kitamaduni.
+Hapo zamani, mavazi ya Wakinga yalihusisha ngozi za wanyama na vitambaa vilivyopatikana kupitia shughuli za biashara. Mavazi yalitumika kulinda mwili dhidi ya baridi ya maeneo ya milimani.
 </p>
+
+<p>
+Katika nyakati za sasa, Wakinga huvaa mavazi ya kisasa kama jamii nyingine za Tanzania. Hata hivyo, mavazi ya kitamaduni yanaweza kutumika katika sherehe, maonesho na matukio yanayohusiana na utamaduni wao.
+</p>
+
+<!-- NGOMA -->
 <h2>Ngoma za Jadi</h2>
 
-<img src="wakinga14.jpg" alt="Ngoma za Wakinga">
+<img src="wakinga14.jpg" alt="Ngoma za jadi za Wakinga">
 
 <p>
-Ngoma za jadi za Wakinga huchezwa wakati wa harusi, sherehe za mavuno, mapokezi ya wageni na matukio ya kijamii. Ngoma hizi huambatana na nyimbo za asili, vigelegele na midundo ya ngoma za ngozi.
+Ngoma na nyimbo za jadi ni sehemu ya urithi wa kitamaduni wa jamii. Muziki unaweza kutumika katika sherehe za ndoa, mikusanyiko ya kijamii, mapokezi ya wageni na matukio mengine muhimu.
 </p>
 
-<!-- VYAKULA VYA JADI -->
+<p>
+Kupitia nyimbo na ngoma, jamii huonyesha furaha, umoja na mshikamano. Pia muziki husaidia kuhifadhi kumbukumbu na mafunzo ya kitamaduni.
+</p>
+
+<!-- VYAKULA -->
 <h2>Vyakula vya Jadi</h2>
 
-<img src="wakinga15.jpg" alt="Vyakula vya Wakinga">
+<img src="wakinga15.jpg" alt="Vyakula vya jadi vya Wakinga">
 
 <p>
-Vyakula vya Wakinga hutokana na mazao ya milimani wanayolima. Baadhi ya vyakula maarufu ni:
+Vyakula vya Wakinga vinahusiana kwa kiasi kikubwa na mazao yanayolimwa katika maeneo ya milimani. Baadhi ya vyakula vinavyotumika katika familia ni:
 </p>
 
 <ul>
     <li>Ugali wa mahindi</li>
-    <li>Viazi mviringo na viazi vitamu</li>
+    <li>Viazi mviringo</li>
+    <li>Viazi vitamu</li>
     <li>Maharage</li>
     <li>Mboga za majani</li>
     <li>Mahindi ya kuchoma au kuchemsha</li>
+    <li>Mihogo</li>
+    <li>Nyama na bidhaa za mifugo</li>
 </ul>
+
+<p>
+Vyakula hivi hutegemea msimu, upatikanaji wa mazao na mapendeleo ya familia. Pia vyakula vya kisasa vinapatikana katika maisha ya sasa.
+</p>
 
 <!-- SHUGHULI ZA KIUCHUMI -->
 <h2>Shughuli za Kiuchumi</h2>
 
-<img src="wakinga17.jpg" alt="Kilimo cha Wakinga">
+<img src="wakinga17.jpg" alt="Kilimo na shughuli za kiuchumi za Wakinga">
 
 <p>
-Wakinga hujishughulisha zaidi na kilimo na ufugaji. Mazao makuu ni mahindi, viazi, ngano na maharage. Pia hufuga ng'ombe, mbuzi na kuku kwa ajili ya chakula na biashara.
+Kilimo ni mojawapo ya shughuli muhimu za kiuchumi kwa jamii ya Wakinga. Mazingira ya milimani yanafaa kwa uzalishaji wa mazao mbalimbali ya chakula na biashara.
 </p>
 
-<!-- MAKAZI YA JADI -->
+<p>Baadhi ya shughuli zao za kiuchumi ni:</p>
+
+<ul>
+    <li>Kilimo cha mahindi</li>
+    <li>Kilimo cha viazi</li>
+    <li>Kilimo cha ngano katika maeneo yanayofaa</li>
+    <li>Kilimo cha maharage</li>
+    <li>Kilimo cha mboga za majani</li>
+    <li>Ufugaji wa ng'ombe</li>
+    <li>Ufugaji wa mbuzi na kuku</li>
+    <li>Biashara ya mazao ya kilimo</li>
+    <li>Biashara ndogo ndogo</li>
+</ul>
+
+<p>
+Shughuli hizi husaidia familia kupata chakula na kipato. Katika kizazi cha sasa, Wakinga pia hushiriki katika elimu, ajira, biashara na taaluma mbalimbali.
+</p>
+
+<!-- MAKAZI -->
 <h2>Makazi ya Jadi</h2>
 
 <img src="wakinga.jpg" alt="Makazi ya Wakinga">
 
 <p>
-Zamani Wakinga walijenga nyumba za udongo na nyasi kutokana na hali ya baridi ya milimani. Siku hizi wengi hutumia nyumba za kisasa za bati na matofali.
+Zamani, Wakinga walijenga nyumba kwa kutumia vifaa vya asili kama udongo, miti, fito na nyasi. Ujenzi ulizingatia hali ya hewa ya maeneo ya milimani, ambayo mara nyingi huwa na baridi.
+</p>
+
+<p>
+Kwa sasa, nyumba nyingi zimejengwa kwa matofali, saruji na mabati kutokana na maendeleo ya teknolojia na upatikanaji wa vifaa vya kisasa.
 </p>
 
 <!-- ZANA ZA KILIMO -->
 <h2>Zana za Kilimo</h2>
 
-<img src="wakinga6.jpg" alt="Zana za kilimo">
+<img src="wakinga6.jpg" alt="Zana za kilimo za Wakinga">
 
 <p>
-Wakinga hutumia zana za kilimo kama jembe, panga, shoka na mundu katika shughuli zao za kilimo na ufugaji.
+Kilimo kimekuwa sehemu muhimu ya maisha ya Wakinga. Katika shughuli za shambani, zana za kawaida zimejumuisha jembe, panga, shoka na mundu.
 </p>
+
+<p>
+Kwa maendeleo ya teknolojia, baadhi ya wakulima hutumia zana na vifaa vya kisasa ili kurahisisha shughuli za uzalishaji na kuongeza tija.
+</p>
+
+<!-- DINI NA IMANI -->
 <h2>Dini na Imani</h2>
 
-<img src="wakinga.jpg" alt="Wakinga">
+<img src="wakinga.jpg" alt="Dini na imani za Wakinga">
 
 <p>
-Kabla ya kuenea kwa Ukristo na Uislamu, Wakinga waliamini katika Mungu pamoja na mizimu ya mababu. Walifanya tambiko na ibada mbalimbali kwa ajili ya kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii.
+Katika imani za jadi, baadhi ya Wakinga waliheshimu mila na desturi zilizorithishwa kutoka kwa mababu. Imani hizo zilihusishwa na maisha ya familia, jamii, afya na mafanikio ya shughuli mbalimbali.
 </p>
 
 <p>
-Kwa sasa, Wakinga wengi ni Wakristo, huku wengine wakiwa Waislamu. Hata hivyo, baadhi ya mila na desturi za jadi bado zinaendelea kuheshimiwa kama sehemu ya urithi wao wa kitamaduni.
+Baada ya kuenea kwa dini za kisasa, Ukristo ulienea katika maeneo mbalimbali ya Wakinga. Leo hii watu hufuata imani tofauti za kidini, huku baadhi ya mila na desturi za jadi zikiendelea kuthaminiwa kama sehemu ya urithi wa kitamaduni.
+</p>
+
+<!-- ELIMU NA MAENDELEO -->
+<h2>Elimu na Maendeleo</h2>
+
+<p>
+Elimu imekuwa na mchango mkubwa katika maendeleo ya jamii ya Wakinga. Shule na taasisi mbalimbali zimewasaidia vijana kupata maarifa na ujuzi wa kushiriki katika shughuli za maendeleo.
+</p>
+
+<p>
+Katika kizazi cha sasa, Wakinga wanashiriki katika taaluma mbalimbali kama ualimu, afya, biashara, teknolojia, kilimo na utumishi wa umma.
+</p>
+
+<!-- HITIMISHO -->
+<h2>Hitimisho</h2>
+
+<p>
+Wakinga ni sehemu muhimu ya urithi wa makabila ya Tanzania. Historia yao, mila, desturi, vyakula, mavazi na shughuli za kiuchumi vinaonyesha utajiri wa utamaduni wa jamii za nyanda za juu kusini mwa nchi.
+</p>
+
+<p>
+Ni muhimu kuendelea kuhifadhi historia na utamaduni wa Wakinga kwa ajili ya vizazi vijavyo. Uhifadhi huu unasaidia kuimarisha utambulisho wa jamii na kutambua mchango wake katika utamaduni wa taifa la Tanzania.
 </p>
 
 </div>
-<!-- MWISHO WA MAIN CONTENT -->
-
 </div>
-<!-- MWISHO WA CONTAINER -->
 
 <!-- BUTTONS -->
 <div class="buttons">
     <a href="wasafwa.html" class="btn">⬅ BACK</a>
-    <a href="HOME.html" class="btn">NEXT ➡</a>
+    <a href="wangoni.html" class="btn">NEXT ➡</a>
 </div>
 
 <!-- FOOTER -->
