@@ -2,944 +2,967 @@
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2128926456437675"
-     crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>MAKABILA-TZ2027 | Historia ya Makabila ya Tanzania</title>
 
-<meta name="description" content="MAKABILA-TZ2027 ni jukwaa la kujifunza historia, mila, desturi, na utamaduni wa makabila ya Tanzania.">
+<meta name="description" content="Jifunze historia, mila, desturi, lugha na utamaduni wa makabila mbalimbali ya Tanzania.">
+<meta name="keywords" content="Makabila ya Tanzania, Wasukuma, Wachaga, Wahaya, Wamasai, Utamaduni wa Tanzania">
+<meta name="author" content="MAKABILA-TZ2027">
 
-<meta name="keywords" content="Makabila TZ King, Makabila ya Tanzania, Historia ya Makabila, Utamaduni Tanzania">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2128926456437675"
+crossorigin="anonymous"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
-/* RESET */
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
 }
 
-html{
-    scroll-behavior:smooth;
-    scroll-padding-top:90px;
-}
+html{scroll-behavior:smooth;}
 
 body{
-    font-family:'Poppins',Arial,sans-serif;
-    background:#f4f7f4;
-    color:#333;
+    background:#f4f7f5;
+    color:#17251c;
     line-height:1.7;
 }
 
-/* NAVIGATION */
-nav{
-    background:#101c16;
+a{text-decoration:none;color:inherit;}
+
+:root{
+    --green:#006b35;
+    --dark:#032b1b;
+    --gold:#ffd700;
+    --white:#fff;
+}
+
+/* HEADER */
+header{
+    background:#031c2a;
+    color:white;
+    min-height:65px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 3%;
+    gap:15px;
     position:sticky;
     top:0;
     z-index:1000;
-    box-shadow:0 4px 15px rgba(0,0,0,.2);
+    border-bottom:3px solid var(--gold);
 }
 
-nav > ul{
-    list-style:none;
+.logo{
     display:flex;
-    justify-content:center;
     align-items:center;
-    flex-wrap:wrap;
+    gap:12px;
 }
 
-nav ul li{
-    position:relative;
+.flag{
+    width:52px;
+    height:38px;
+    object-fit:cover;
+    border:1px solid white;
 }
 
-nav ul li a{
-    display:block;
-    padding:16px 18px;
+.logo h2{
+    color:var(--gold);
+    font-size:20px;
+    line-height:1.2;
+}
+
+.logo small{
     color:white;
-    text-decoration:none;
-    font-size:13px;
-    font-weight:600;
+    font-size:11px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:22px;
+}
+
+nav a{
+    color:white;
+    font-size:14px;
+    font-weight:700;
+    padding:8px 0;
     transition:.3s;
 }
 
-nav ul li a:hover,
-nav ul li a.active{
-    background:#008037;
+nav a:hover,
+nav a.active{
+    color:var(--gold);
+    border-bottom:3px solid var(--gold);
 }
 
-/* DROPDOWN */
-.dropdown-content{
+nav select{
+    padding:8px;
+    border-radius:5px;
+    border:0;
+}
+
+.menu-btn{
     display:none;
-    position:absolute;
-    top:100%;
-    left:0;
-    background:white;
-    min-width:220px;
-    max-height:400px;
-    overflow-y:auto;
-    box-shadow:0 8px 20px rgba(0,0,0,.2);
-    border-radius:0 0 10px 10px;
-    z-index:1001;
-}
-
-.dropdown-content li{
-    width:100%;
-}
-
-.dropdown-content li a{
-    color:#222;
-    padding:11px 17px;
-    border-bottom:1px solid #eee;
-}
-
-.dropdown-content li a:hover{
-    background:#008037;
-    color:white;
-}
-
-.dropdown:hover .dropdown-content,
-.dropdown:focus-within .dropdown-content{
-    display:block;
-}
-
-/* LANGUAGE SELECTOR */
-.language-item{
-    display:flex;
-    align-items:center;
-    padding:5px 10px;
-}
-
-#google_translate_element{
-    display:flex;
-    align-items:center;
-}
-
-.goog-te-gadget{
-    font-family:'Poppins',sans-serif !important;
-    color:white !important;
-    font-size:0 !important;
-}
-
-.goog-te-gadget .goog-te-combo{
-    padding:10px;
-    border:2px solid #ffd700;
-    border-radius:8px;
-    background:white;
-    color:#064e2b;
-    font-family:'Poppins',sans-serif;
-    font-size:12px;
-    font-weight:bold;
+    font-size:27px;
     cursor:pointer;
-    max-width:155px;
-    outline:none;
-}
-
-.goog-logo-link,
-.goog-te-gadget span{
-    display:none !important;
+    color:var(--gold);
 }
 
 /* HERO */
 .hero{
-    min-height:590px;
-    height:85vh;
-    position:relative;
-    overflow:hidden;
+    min-height:290px;
+    background:
+    linear-gradient(90deg,rgba(0,30,15,.55),rgba(0,20,15,.3)),
+    url('wanyak16.jpg') center/cover no-repeat;
     display:flex;
     align-items:center;
-    justify-content:center;
+    justify-content:flex-end;
+    padding:35px 5%;
+    color:white;
     text-align:center;
-    padding:30px 15px;
-    background:#123d27;
-}
-
-.slideshow{
-    position:absolute;
-    inset:0;
-    z-index:0;
-    background-size:cover;
-    background-position:center;
-    animation:changeBg 35s infinite;
-}
-
-.hero::after{
-    content:"";
-    position:absolute;
-    inset:0;
-    background:linear-gradient(
-        135deg,
-        rgba(0,0,0,.75),
-        rgba(0,70,30,.45),
-        rgba(0,0,0,.7)
-    );
-    z-index:1;
-}
-
-@keyframes changeBg{
-    0%{
-        background-image:url("wanyak16.jpg");
-    }
-    15%{
-        background-image:url("back.jpg");
-    }
-    30%{
-        background-image:url("bonde.jpg");
-    }
-    45%{
-        background-image:url("cha.jpg");
-    }
-    60%{
-        background-image:url("h.jpg");
-    }
-    75%{
-        background-image:url("mp.jpg");
-    }
-    90%,100%{
-        background-image:url("wasafwa3.jpg");
-    }
 }
 
 .hero-content{
-    position:relative;
-    z-index:2;
-    color:white;
-    max-width:1100px;
+    max-width:650px;
 }
 
-.hero-content .welcome{
-    font-size:17px;
-    letter-spacing:4px;
-    color:#ffd700;
-    font-weight:600;
+.crown{
+    font-size:55px;
+    color:var(--gold);
 }
 
-.hero-content h1{
-    font-size:clamp(35px,7vw,78px);
-    font-weight:800;
+.hero h1{
+    color:var(--gold);
+    font-size:clamp(30px,5vw,52px);
     line-height:1.2;
-    margin:20px 0;
-    background:linear-gradient(90deg,#fff,#ffd700,#fff);
-    background-size:200%;
-    color:transparent;
-    background-clip:text;
-    -webkit-background-clip:text;
-    animation:shine 5s infinite linear;
+    font-weight:800;
+    text-shadow:2px 3px 5px #000;
 }
 
-@keyframes shine{
-    to{
-        background-position:200% center;
-    }
+.hero h2{
+    font-size:23px;
+    font-style:italic;
+    margin:8px 0;
 }
 
-.hero-content p{
-    font-size:clamp(15px,2.5vw,22px);
-    color:white;
-    max-width:850px;
-    margin:auto;
+.hero p{
+    background:var(--gold);
+    color:#102719;
+    display:inline-block;
+    padding:5px 20px;
+    border-radius:30px;
+    font-weight:700;
+    margin:8px 0 15px;
 }
 
 .hero-buttons{
-    margin-top:30px;
-}
-
-.hero-btn{
-    display:inline-block;
-    padding:13px 27px;
-    background:#008037;
-    color:white;
-    text-decoration:none;
-    border-radius:30px;
-    margin:7px;
-    font-weight:600;
-    transition:.3s;
-}
-
-.hero-btn:hover{
-    background:#ffd700;
-    color:#064e2b;
-    transform:translateY(-4px);
-}
-
-.hero-btn.secondary{
-    background:transparent;
-    border:2px solid white;
-}
-
-/* CONTAINER */
-.container{
     display:flex;
-    max-width:1450px;
-    width:95%;
-    margin:35px auto;
-    gap:25px;
-    align-items:flex-start;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
 }
 
-/* SIDEBAR */
-.sidebar{
-    width:265px;
-    min-width:265px;
-    background:linear-gradient(160deg,#064e2b,#08763c);
-    border-radius:15px;
-    padding:22px 18px;
-    box-shadow:0 8px 25px rgba(0,0,0,.12);
-    position:sticky;
-    top:85px;
-}
-
-.sidebar h2{
-    color:#ffd700;
-    text-align:center;
-    margin-bottom:18px;
-    padding-bottom:12px;
-    border-bottom:2px solid rgba(255,255,255,.3);
-    font-size:20px;
-}
-
-.sidebar ul{
-    list-style:none;
-}
-
-.sidebar ul li{
-    margin:7px 0;
-}
-
-.sidebar ul li a{
-    display:block;
+.hero-buttons a{
+    background:var(--green);
     color:white;
-    text-decoration:none;
-    padding:11px 13px;
-    border-radius:7px;
-    font-size:14px;
-    font-weight:500;
-    transition:.3s;
+    padding:10px 20px;
+    border-radius:8px;
+    font-weight:700;
 }
 
-.sidebar ul li a:hover{
-    background:#ffd700;
-    color:#064e2b;
-    padding-left:22px;
+.hero-buttons a:last-child{background:#075acb;}
+
+/* MAIN LAYOUT */
+.container{
+    display:grid;
+    grid-template-columns:195px 1fr;
+    gap:15px;
+    padding:12px;
+    max-width:1500px;
+    margin:auto;
+}
+
+.sidebar{min-width:0;}
+
+.side-box{
+    background:linear-gradient(150deg,#006b35,#003b23);
+    color:white;
+    border-radius:8px;
+    padding:14px;
+    margin-bottom:12px;
+    box-shadow:0 3px 8px #0002;
+}
+
+.side-box h2{
+    color:var(--gold);
+    text-align:center;
+    font-size:22px;
+    border-bottom:1px solid #ffffff66;
+    margin-bottom:8px;
+}
+
+.side-box a{
+    display:block;
+    padding:4px 0;
+    font-weight:600;
+    transition:.2s;
+}
+
+.side-box a:hover{
+    color:var(--gold);
+    padding-left:7px;
+}
+
+.search-box{
+    background:white;
+    border-radius:8px;
+    padding:10px;
+    margin-bottom:12px;
+}
+
+.search-box h3{color:var(--green);}
+
+.search-box input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.side-image{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:12px;
 }
 
 /* MAIN CONTENT */
-.main-content{
-    flex:1;
-    min-width:0;
-    background:white;
-    padding:30px;
-    border-radius:15px;
-    box-shadow:0 8px 25px rgba(0,0,0,.06);
-}
+.main-content{min-width:0;}
 
-.main-content h2{
-    color:#006b35;
+.section-title{
+    color:#07552d;
     text-align:center;
-    font-size:27px;
-    margin-bottom:18px;
+    font-size:24px;
+    margin:15px 0;
+    font-weight:800;
 }
 
-.main-content > p{
-    text-align:justify;
-    font-size:15px;
-    margin-bottom:15px;
-}
-
-/* INFORMATION BOX */
-.info-box{
-    background:#f0f8f2;
-    border-left:5px solid #008037;
-    padding:22px;
-    border-radius:10px;
-    margin-top:30px;
-}
-
-.info-box h3{
-    color:#006b35;
-    margin-bottom:10px;
-}
-
-/* SECTION HEADING */
-.section-heading{
-    text-align:center;
-    margin:35px 0 25px;
-}
-
-.section-heading h2{
-    color:#006b35;
-    font-size:27px;
-}
-
-.section-heading p{
-    color:#777;
-    font-size:14px;
-}
-
-/* CARDS */
-.cards{
+.about-box{
     display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:25px;
-    margin-top:25px;
-}
-
-.card{
+    grid-template-columns:1.2fr 1fr;
+    gap:15px;
     background:white;
-    border-radius:14px;
-    overflow:hidden;
-    box-shadow:0 5px 20px rgba(0,0,0,.1);
-    transition:.4s;
-    border:1px solid #eee;
-    display:flex;
-    flex-direction:column;
+    border-radius:10px;
+    padding:18px;
+    box-shadow:0 2px 10px #0001;
+    align-items:center;
 }
 
-.card:hover{
-    transform:translateY(-8px);
-    box-shadow:0 12px 25px rgba(0,0,0,.17);
+.about-box h2{
+    color:#07552d;
+    font-size:24px;
+    margin-bottom:5px;
 }
 
-.card img{
-    width:100%;
-    height:260px;
-    object-fit:cover;
-    transition:.5s;
-}
-
-.card:hover img{
-    transform:scale(1.04);
-}
-
-.card h3{
+.quote{
+    background:#e1f6df;
+    border-left:5px solid #07954b;
+    border-radius:8px;
+    padding:20px;
     text-align:center;
-    color:#008037;
-    margin:15px 12px 5px;
+    color:#07552d;
     font-size:20px;
+    font-weight:700;
 }
 
-.card p{
-    padding:10px 17px;
-    font-size:13px;
-    text-align:justify;
-    flex:1;
+/* TRIBE CARDS */
+.tribe-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
 }
 
-.card .btn{
-    display:block;
-    width:fit-content;
-    margin:10px auto 20px;
-}
-
-/* BUTTON */
-.btn{
-    display:inline-block;
-    background:#008037;
-    color:white;
-    padding:11px 23px;
-    border-radius:25px;
-    text-decoration:none;
-    font-weight:600;
-    font-size:13px;
+.tribe-card{
+    background:white;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 8px #0002;
+    text-align:center;
     transition:.3s;
 }
 
-.btn:hover{
-    background:#ffd700;
-    color:#064e2b;
-    transform:translateY(-3px);
+.tribe-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 7px 15px #0003;
 }
+
+.tribe-card img{
+    width:100%;
+    height:115px;
+    object-fit:cover;
+}
+
+.tribe-card h3{
+    background:#006b35;
+    color:white;
+    padding:5px;
+    font-size:15px;
+}
+
+.tribe-card p{
+    font-size:12px;
+    padding:5px;
+    min-height:45px;
+}
+
+.read-more{
+    display:inline-block;
+    background:#08783d;
+    color:white;
+    padding:5px 14px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:700;
+    margin:3px 0 8px;
+}
+
+.read-more:hover{background:#003b23;}
+
+/* ADVERTISE SECTION */
+.advertise-section{
+    margin:15px 0;
+    padding:15px;
+    background:
+    radial-gradient(circle at top right,#087d42,#00331d 65%);
+    border:3px solid var(--gold);
+    border-radius:12px;
+    color:white;
+    box-shadow:0 4px 12px #0002;
+}
+
+.advertise-label{
+    display:table;
+    margin:0 auto 5px;
+    padding:3px 30px;
+    border-radius:30px;
+    background:var(--gold);
+    color:#06341e;
+    font-weight:800;
+    font-size:19px;
+}
+
+.advertise-heading{
+    text-align:center;
+    font-size:clamp(30px,5vw,50px);
+    color:white;
+    line-height:1.2;
+    font-weight:800;
+}
+
+.advertise-heading span{color:var(--gold);}
+
+.advertise-description{
+    text-align:center;
+    font-size:14px;
+    margin:8px auto 15px;
+    max-width:700px;
+}
+
+.advertise-grid{
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:9px;
+}
+
+.advertise-card{
+    background:white;
+    color:#09251a;
+    border-radius:9px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 2px 5px #0004;
+    transition:.3s;
+}
+
+.advertise-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 5px 12px #0005;
+}
+
+.advertise-card img{
+    width:100%;
+    height:85px;
+    object-fit:cover;
+    display:block;
+}
+
+.advertise-card h3{
+    font-size:11px;
+    padding:7px 3px;
+    line-height:1.4;
+}
+
+.advertise-contact{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:16px;
+    text-align:center;
+}
+
+.advertise-button{
+    display:inline-block;
+    background:var(--gold);
+    color:#09251a;
+    padding:10px 20px;
+    border-radius:25px;
+    font-weight:800;
+}
+
+.advertise-button:hover{background:white;}
+
+.advertise-email{
+    font-size:14px;
+    font-weight:700;
+}
+
+.advertise-email span{color:var(--gold);}
 
 /* FOOTER */
 footer{
-    background:#101c16;
+    background:#031c2a;
     color:white;
+    padding:22px 3%;
+    border-top:4px solid var(--gold);
+    display:grid;
+    grid-template-columns:1fr 2fr 1fr;
+    gap:15px;
+    align-items:center;
     text-align:center;
-    padding:35px 20px;
-    margin-top:40px;
 }
 
-footer h3{
-    color:#ffd700;
-    margin-bottom:10px;
+footer h2{
+    color:var(--gold);
+    font-size:18px;
 }
 
-footer p{
+footer p{font-size:12px;}
+
+footer a{
+    text-decoration:underline;
     font-size:13px;
-    color:#ddd;
-    margin:7px 0;
 }
 
-/* BACK TO TOP */
-.back-top{
-    position:fixed;
-    bottom:20px;
-    right:20px;
-    background:#008037;
-    color:white;
+.socials{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-top:8px;
+}
+
+.socials a{
+    background:#08783d;
+    padding:7px 10px;
+    border-radius:50%;
     text-decoration:none;
+}
+
+.top-button{
+    position:fixed;
+    right:15px;
+    bottom:15px;
+    background:#008b45;
+    color:white;
+    border-radius:50%;
     width:45px;
     height:45px;
     display:flex;
-    justify-content:center;
     align-items:center;
-    border-radius:50%;
-    font-size:22px;
-    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    justify-content:center;
+    font-size:23px;
     z-index:999;
 }
 
-/* TABLET */
-@media(max-width:950px){
-    .sidebar{
-        width:225px;
-        min-width:225px;
-    }
-
-    .main-content{
-        padding:20px;
-    }
-}
-
 /* MOBILE */
-@media(max-width:700px){
+@media(max-width:900px){
+    header{flex-wrap:wrap;}
 
     nav{
-        position:relative;
-    }
-
-    nav > ul{
-        justify-content:center;
-    }
-
-    nav ul li a{
-        padding:12px 11px;
-        font-size:12px;
-    }
-
-    .language-item{
-        justify-content:center;
+        display:none;
         width:100%;
-        padding:10px;
-    }
-
-    .hero{
-        height:75vh;
-        min-height:470px;
-    }
-
-    .hero-content .welcome{
-        font-size:13px;
-        letter-spacing:2px;
-    }
-
-    .container{
         flex-direction:column;
-        width:94%;
-        margin:20px auto;
+        align-items:stretch;
+        gap:5px;
+        padding:10px 0;
     }
+
+    nav.show{display:flex;}
+
+    nav a{padding:8px;}
+
+    .menu-btn{display:block;}
+
+    .container{grid-template-columns:1fr;}
 
     .sidebar{
-        width:100%;
-        min-width:0;
-        position:static;
-    }
-
-    .sidebar ul{
         display:grid;
-        grid-template-columns:repeat(2,1fr);
-        gap:5px;
+        grid-template-columns:1fr 1fr;
+        gap:10px;
     }
 
-    .main-content{
-        width:100%;
-        padding:18px;
-    }
+    .side-box{grid-row:span 2;}
 
-    .main-content h2,
-    .section-heading h2{
-        font-size:22px;
-    }
+    .tribe-grid{grid-template-columns:repeat(3,1fr);}
 
-    .cards{
-        grid-template-columns:1fr;
-    }
-
-    .card img{
-        height:250px;
-    }
+    .advertise-grid{grid-template-columns:repeat(4,1fr);}
 }
 
-@media(max-width:380px){
-    nav ul li a{
-        padding:10px 8px;
-        font-size:11px;
+@media(max-width:600px){
+    .logo h2{font-size:16px;}
+
+    .hero{
+        min-height:270px;
+        justify-content:center;
+        padding:25px 12px;
     }
 
-    .sidebar ul{
-        grid-template-columns:1fr;
-    }
+    .hero h2{font-size:17px;}
+
+    .hero p{font-size:12px;}
+
+    .container{padding:8px;}
+
+    .sidebar{grid-template-columns:1fr;}
+
+    .side-box{grid-row:auto;}
+
+    .tribe-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+
+    .tribe-card img{height:105px;}
+
+    .about-box{grid-template-columns:1fr;}
+
+    .quote{font-size:17px;}
+
+    .advertise-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+
+    .advertise-card img{height:105px;}
+
+    .advertise-heading{font-size:31px;}
+
+    .advertise-label{font-size:15px;}
+
+    footer{grid-template-columns:1fr;}
 }
-
 </style>
 </head>
 
 <body id="top">
 
-<!-- NAVIGATION -->
-<nav>
+<!-- HEADER -->
+<header>
 
-<ul>
+    <div class="logo">
+        <img class="flag"
+        src="https://flagcdn.com/w160/tz.png"
+        alt="Bendera ya Tanzania">
 
-<li><a href="index.html" class="active">HOME</a></li>
+        <div>
+            <h2>♛ MAKABILA-TZ2027</h2>
+            <small>Historia ya Makabila ya Tanzania</small>
+        </div>
+    </div>
 
-<li><a href="about.html">ABOUT</a></li>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
 
-<li class="dropdown">
+    <nav id="mainNav">
+        <a href="index.html" class="active">HOME</a>
+        <a href="about.html">ABOUT</a>
 
-<a href="#tribes">TRIBES ▼</a>
+        <a href="index.html#tribes">TRIBES ▾</a>
 
-<ul class="dropdown-content">
-<li><a href="wasukuma.html">Wasukuma</a></li>
-<li><a href="wachaga.html">Wachaga</a></li>
-<li><a href="wahaya.html">Wahaya</a></li>
-<li><a href="wamaasai.html">Wamaasai</a></li>
-<li><a href="wamakonde.html">Wamakonde</a></li>
-<li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-<li><a href="wasafwa.html">Wasafwa</a></li>
-<li><a href="wandali.html">Wandali</a></li>
-<li><a href="wakinga.html">Wakinga</a></li>
-<li><a href="wazaramo.html">Wazaramo</a></li>
-<li><a href="wangoni.html">Wangoni</a></li>
-<li><a href="wahehe.html">Wahehe</a></li>
-</ul>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="other.html">OTHER</a>
 
-</li>
+        <select id="google_translate_element" aria-label="Chagua lugha">
+            <option value="sw">Kiswahili</option>
+            <option value="en">English</option>
+            <option value="fr">French</option>
+            <option value="zh-CN">Chinese</option>
+        </select>
+    </nav>
 
-<li><a href="gallery.html">GALLERY</a></li>
-
-<li><a href="contact.html">CONTACT</a></li>
-
-<li><a href="historia.html">OTHER</a></li>
-
-<!-- LANGUAGE SELECTOR -->
-<li class="language-item">
-    <div id="google_translate_element"></div>
-</li>
-
-</ul>
-
-</nav>
+</header>
 
 <!-- HERO -->
 <section class="hero">
+    <div class="hero-content">
+        <div class="crown">♛</div>
 
-<div class="slideshow"></div>
+        <h1>MAKABILA YA TANZANIA</h1>
 
-<div class="hero-content">
+        <h2>Historia • Mila • Desturi • Utamaduni</h2>
 
-<p class="welcome">KARIBU TANZANIA</p>
+        <p>Kujua historia yetu ni kulinda utambulisho wetu</p>
 
-<h1>MAKABILA YA TANZANIA</h1>
-
-<p>
-Karibu ujifunze historia, mila, desturi, lugha,
-mavazi, vyakula na utamaduni wa makabila ya Tanzania.
-</p>
-
-<div class="hero-buttons">
-
-<a href="about.html" class="hero-btn">
-JIFUNZE KUHUSU SISI
-</a>
-
-<a href="#tribes" class="hero-btn secondary">
-GUNDUA MAKABILA
-</a>
-
-</div>
-
-</div>
-
+        <div class="hero-buttons">
+            <a href="historia.html">▣ JIFUNZE ZAIDI</a>
+            <a href="index.html#tribes">◎ GUNDUA MAKABILA</a>
+        </div>
+    </div>
 </section>
 
 <!-- MAIN CONTAINER -->
 <div class="container">
 
-<!-- SIDEBAR -->
-<aside class="sidebar">
-
-<h2>MAKABILA</h2>
-
-<ul>
-<li><a href="wasukuma.html">Wasukuma</a></li>
-<li><a href="wachaga.html">Wachaga</a></li>
-<li><a href="wahaya.html">Wahaya</a></li>
-<li><a href="wamaasai.html">Wamaasai</a></li>
-<li><a href="wamakonde.html">Wamakonde</a></li>
-<li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-<li><a href="wasafwa.html">Wasafwa</a></li>
-<li><a href="wandali.html">Wandali</a></li>
-<li><a href="wakinga.html">Wakinga</a></li>
-<li><a href="wazaramo.html">Wazaramo</a></li>
-<li><a href="wangoni.html">Wangoni</a></li>
-<li><a href="wahehe.html">Wahehe</a></li>
-</ul>
-
-</aside>
-
-<!-- MAIN CONTENT -->
-<main class="main-content">
-
-<h2>KUHUSU WEBSITE</h2>
-
-<p>
-Hii ni website inayotoa taarifa kuhusu makabila ya Tanzania,
-historia zao, mila, desturi, mavazi ya jadi, vyakula vya asili
-na shughuli zao za kiuchumi. Lengo letu ni kuhifadhi na
-kutangaza utajiri wa utamaduni wa Tanzania kwa kutumia
-teknolojia ya kisasa.
-</p>
-
-<div class="info-box">
-
-<h3>UTAMADUNI WETU, URITHI WETU</h3>
-
-<p>
-Tanzania ina makabila mengi yenye lugha, mila na desturi
-tofauti. Kila kabila lina historia yake ya kipekee inayochangia
-utajiri wa utamaduni wa taifa letu.
-</p>
-
-</div>
-
-<!-- TRIBES -->
-<section id="tribes">
-
-<div class="section-heading">
-
-<h2>MAKABILA MAARUFU YA TANZANIA</h2>
-
-<p>Gundua historia na utamaduni wa makabila mbalimbali.</p>
-
-</div>
-
-<div class="cards">
-
-<div class="card">
-
-<img src="wasukuma1.jpg" alt="Wasukuma" loading="lazy">
-
-<h3>WASUKUMA</h3>
-
-<p>
-Wasukuma ni kabila lenye idadi kubwa zaidi nchini Tanzania.
-Wanaishi hasa katika mikoa ya Mwanza, Simiyu, Shinyanga,
-Geita na sehemu za Tabora. Jamii hii inajulikana kwa
-kilimo na ufugaji.
-</p>
-
-<a href="wasukuma.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-<div class="card">
-
-<img src="wachaga11.jpg" alt="Wachaga" loading="lazy">
-
-<h3>WACHAGA</h3>
-
-<p>
-Wachaga ni miongoni mwa makabila maarufu nchini Tanzania.
-Wanaishi hasa katika Mkoa wa Kilimanjaro kwenye miteremko
-ya Mlima Kilimanjaro. Wanajulikana kwa kilimo, ufugaji,
-biashara na utamaduni wao.
-</p>
-
-<a href="wachaga.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-<div class="card">
-
-<img src="wahaya.jpg" alt="Wahaya" loading="lazy">
-
-<h3>WAHAYA</h3>
-
-<p>
-Wahaya ni moja ya makabila ya kale katika eneo la Kagera.
-Historia yao inaonyesha jamii iliyojengwa kwenye falme za
-jadi, kilimo na mshikamano wa familia. Viongozi wa jadi
-walijulikana kama Omukama.
-</p>
-
-<a href="wahaya.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-<div class="card">
-
-<img src="masa.jpg" alt="Wamaasai" loading="lazy">
-
-<h3>WAMAASAI</h3>
-
-<p>
-Wamaasai ni mojawapo ya makabila maarufu Afrika Mashariki,
-wakipatikana hasa nchini Tanzania na Kenya. Wamejulikana
-kwa maisha yao ya ufugaji, mavazi ya kipekee na utamaduni
-wao unaotambulika duniani kote.
-</p>
-
-<a href="wamaasai.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-<div class="card">
-
-<img src="wam11.jpg" alt="Wamakonde" loading="lazy">
-
-<h3>WAMAKONDE</h3>
-
-<p>
-Wamakonde wanajulikana kwa ustadi wao mkubwa wa uchongaji
-wa vinyago na sanaa za asili. Wanaishi hasa katika Mkoa
-wa Mtwara na maeneo mengine ya kusini mwa Tanzania.
-</p>
-
-<a href="wamakonde.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-<div class="card">
-
-<img src="wany12.jpg" alt="Wanyakyusa" loading="lazy">
-
-<h3>WANYAKYUSA</h3>
-
-<p>
-Wanyakyusa ni mojawapo ya makabila makubwa ya jamii za
-Kibantu nchini Tanzania. Wanaishi hasa katika Mkoa wa Mbeya,
-hususan Rungwe, Kyela na Busokelo. Wanajulikana kwa
-kilimo na maisha ya kijamii.
-</p>
-
-<a href="wanyakyusa.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-<div class="card">
-
-<img src="wangoni3.jpg" alt="Wangoni" loading="lazy">
-
-<h3>WANGONI</h3>
-
-<p>
-Wangoni ni miongoni mwa makabila yenye historia ya kipekee
-nchini Tanzania. Historia yao inahusishwa na uhamaji wa
-makundi ya Nguni chini ya viongozi kama Zwangendaba.
-Wanaishi hasa katika Mkoa wa Ruvuma.
-</p>
-
-<a href="wangoni.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-<div class="card">
-
-<img src="wakinga17.jpg" alt="Wakinga" loading="lazy">
-
-<h3>WAKINGA</h3>
-
-<p>
-Wakinga wanapatikana zaidi katika Mkoa wa Njombe,
-hasa Wilaya ya Makete na maeneo ya milimani.
-Jamii hii inajulikana kwa bidii katika kazi,
-mshikamano na maisha ya kilimo.
-</p>
-
-<a href="wakinga.html" class="btn">SOMA ZAIDI</a>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- MORE INFORMATION -->
-<div class="info-box">
-
-<h3>JIFUNZE ZAIDI KUHUSU MAKABILA YA TANZANIA</h3>
-
-<p>
-Tembelea kurasa zetu mbalimbali ili kujifunza historia,
-lugha, vyakula, mavazi, ngoma za asili na shughuli
-za kiuchumi za makabila mbalimbali.
-</p>
-
-<center>
-
-<a href="gallery.html" class="btn">TEMBELEA GALLERY</a>
-
-<a href="about.html" class="btn">KUHUSU WEBSITE</a>
-
-</center>
-
-</div>
-
-</main>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="side-box">
+            <h2>MAKABILA</h2>
+
+            <a href="wasukuma.html">❯ Wasukuma</a>
+            <a href="wachaga.html">❯ Wachaga</a>
+            <a href="wahaya.html">❯ Wahaya</a>
+            <a href="wamaasai.html">❯ Wamaasai</a>
+            <a href="wamakonde.html">❯ Wamakonde</a>
+            <a href="wanyakyusa.html">❯ Wanyakyusa</a>
+            <a href="wasafwa.html">❯ Wasafwa</a>
+            <a href="wandali.html">❯ Wandali</a>
+            <a href="wakinga.html">❯ Wakinga</a>
+            <a href="wazaramo.html">❯ Wazaramo</a>
+            <a href="wangoni.html">❯ Wangoni</a>
+            <a href="wahehe.html">❯ Wahehe</a>
+        </div>
+
+        <div class="search-box">
+            <h3>Tafuta Kabila</h3>
+            <input type="text"
+            id="tribeSearch"
+            placeholder="Andika jina..."
+            onkeyup="searchTribes()">
+        </div>
+
+        <img class="side-image"
+        src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=600&q=80"
+        alt="Mandhari ya Afrika">
+
+        <img class="side-image"
+        src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=600&q=80"
+        alt="Miti na mazingira">
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- ABOUT -->
+        <section class="about-box">
+
+            <div>
+                <h2>KUHUSU WEBSITE</h2>
+
+                <p>
+                    Hii ni website inayotoa taarifa kuhusu makabila ya
+                    Tanzania, historia zao, mila, desturi, mavazi ya jadi,
+                    vyakula vya asili na lugha zao za kichukoo.
+                </p>
+
+                <p>
+                    Lengo letu ni kuhifadhi na kuendeleza utamaduni
+                    wa Tanzania kwa ajili ya kizazi cha sasa na kijacho.
+                    Jifunze kuhusu urithi wetu na historia ya jamii mbalimbali.
+                </p>
+            </div>
+
+            <div class="quote">
+                ❝
+                <br>
+                Utamaduni wetu,
+                <br>
+                urithi wetu.
+                <br>
+                🇹🇿
+            </div>
+
+        </section>
+
+        <!-- TRIBES -->
+        <section id="tribes">
+
+            <h2 class="section-title">
+                MAKABILA MAARUFU YA TANZANIA
+            </h2>
+
+            <div class="tribe-grid" id="tribeGrid">
+
+                <div class="tribe-card">
+                    <img src="wasukuma1.jpg" alt="Wasukuma">
+                    <h3>WASUKUMA</h3>
+                    <p>Historia na utamaduni wa Wasukuma.</p>
+                    <a class="read-more" href="wasukuma.html">SOMA ZAIDI ➜</a>
+                </div>
+
+                <div class="tribe-card">
+                    <img src="wachaga11.jpg" alt="Wachaga">
+                    <h3>WACHAGA</h3>
+                    <p>Maisha na historia ya Wachaga.</p>
+                    <a class="read-more" href="wachaga.html">SOMA ZAIDI ➜</a>
+                </div>
+
+                <div class="tribe-card">
+                    <img src="wahaya.jpg" alt="Wahaya">
+                    <h3>WAHAYA</h3>
+                    <p>Historia ya jamii ya Wahaya.</p>
+                    <a class="read-more" href="wahaya.html">SOMA ZAIDI ➜</a>
+                </div>
+
+                <div class="tribe-card">
+                    <img src="masa.jpg" alt="Wamaasai">
+                    <h3>WAMAASAI</h3>
+                    <p>Utamaduni na maisha ya Wamaasai.</p>
+                    <a class="read-more" href="wamaasai.html">SOMA ZAIDI ➜</a>
+                </div>
+
+                <div class="tribe-card">
+                    <img src="wam11.jpg" alt="Wamakonde">
+                    <h3>WAMAKONDE</h3>
+                    <p>Sanaa na uchongaji wa Wamakonde.</p>
+                    <a class="read-more" href="wamakonde.html">SOMA ZAIDI ➜</a>
+                </div>
+
+                <div class="tribe-card">
+                    <img src="wany12.jpg" alt="Wanyakyusa">
+                    <h3>WANYAKYUSA</h3>
+                    <p>Kilimo na maisha ya jamii.</p>
+                    <a class="read-more" href="wanyakyusa.html">SOMA ZAIDI ➜</a>
+                </div>
+
+                <div class="tribe-card">
+                    <img src="wangoni3.jpg" alt="Wangoni">
+                    <h3>WANGONI</h3>
+                    <p>Historia na urithi wa Wangoni.</p>
+                    <a class="read-more" href="wangoni.html">SOMA ZAIDI ➜</a>
+                </div>
+
+                <div class="tribe-card">
+                    <img src="wakinga17.jpg" alt="Wakinga">
+                    <h3>WAKINGA</h3>
+                    <p>Historia na maisha ya Wakinga.</p>
+                    <a class="read-more" href="wakinga.html">SOMA ZAIDI ➜</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TANGAZA NASI -->
+        <section class="advertise-section" id="advertise">
+
+            <div class="advertise-label">NAFASI ZA MATANGAZO</div>
+
+            <h2 class="advertise-heading">
+                TANGAZA <span>NASI</span>
+            </h2>
+
+            <p class="advertise-description">
+                Fikisha biashara yako kwa watu wengi kupitia MAKABILA-TZ2027.
+                Tunatoa nafasi za kutangaza bidhaa, huduma na kampuni mbalimbali.
+            </p>
+
+            <div class="advertise-grid">
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" alt="Kompyuta">
+                    <h3>Kompyuta na Teknolojia</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=500&q=80" alt="Elimu">
+                    <h3>Vyuo na Shule</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=500&q=80" alt="Utalii">
+                    <h3>Utalii na Safari</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=500&q=80" alt="Usafiri">
+                    <h3>Huduma za Usafiri</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=500&q=80" alt="Afya">
+                    <h3>Afya na Huduma za Jamii</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=80" alt="Nyumba">
+                    <h3>Nyumba na Mali</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo- shopping?auto=format&fit=crop&w=500&q=80" alt="Maduka na bidhaa">
+                    <h3>Maduka na Supermarket</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=500&q=80" alt="Magari">
+                    <h3>Magari na Vipuri</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=500&q=80" alt="Kamera">
+                    <h3>Media na Burudani</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=500&q=80" alt="Mavazi">
+                    <h3>Mitindo na Mavazi</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&q=80" alt="Chakula">
+                    <h3>Migahawa na Catering</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=500&q=80" alt="Ujenzi">
+                    <h3>Ujenzi na Vifaa</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=500&q=80" alt="Kilimo">
+                    <h3>Kilimo na Ufugaji</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=500&q=80" alt="Fedha">
+                    <h3>Huduma za Kifedha</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=500&q=80" alt="Printing">
+                    <h3>Printing na Stationery</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=500&q=80" alt="Huduma za mtandaoni">
+                    <h3>Huduma za Mtandaoni</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=500&q=80" alt="Ajira">
+                    <h3>Ajira na Fursa za Kazi</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=500&q=80" alt="Matukio">
+                    <h3>Matukio na Sherehe</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=500&q=80" alt="Nishati">
+                    <h3>Umeme na Nishati</h3>
+                </div>
+
+                <div class="advertise-card">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=500&q=80" alt="Delivery">
+                    <h3>Delivery na Logistics</h3>
+                </div>
+
+            </div>
+
+            <div class="advertise-contact">
+
+                <a class="advertise-button"
+                href="mailto:yusufugiven@gmail.com?subject=Ombi%20la%20Tangazo%20MAKABILA-TZ2027&body=Habari%2C%20ningependa%20kutangaza%20biashara%20yangu%20kwenye%20website%20yenu.%0A%0AJina%20la%20biashara%3A%0AAina%20ya%20tangazo%3A%0AMawasiliano%3A">
+                    ✉ OMBA NAFASI YA TANGAZO
+                </a>
+
+                <div class="advertise-email">
+                    Email:
+                    <span>yusufugiven@gmail.com</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
 
 </div>
 
 <!-- FOOTER -->
 <footer>
 
-<h3>MAKABILA YA TANZANIA</h3>
+    <div>
+        <h2>MAKABILA YA TANZANIA</h2>
+        <p>UTAMADUNI WETU, URITHI WETU.</p>
+    </div>
 
-<p>UTAMADUNI WETU, URITHI WETU.</p>
+    <div>
+        <p>© MAKABILA YA TANZANIA 2027 | HAKI ZOTE ZIMEHIFADHIWA</p>
+        <p>Imetengenezwa kwa ajili ya kujifunza, kuhifadhi na kutangaza utamaduni wa Tanzania.</p>
+    </div>
 
-<p>
-©  MAKABILA YA TANZANIA 2027 |
-HAKI ZOTE ZIMEHIFADHIWA
-</p>
+    <div>
+        <a href="privacy-policy.html">Privacy Policy</a>
 
-<p>
-Imeandaliwa kwa ajili ya kujifunza, kuhifadhi
-na kutangaza utamaduni wa Tanzania.
-</p>
-<p><a href="privacy-policy.html" style="color: #ffffff; text-decoration: underline;">Privacy Policy</a></p>
+        <div class="socials">
+            <a href="https://facebook.com/" target="_blank">f</a>
+            <a href="https://youtube.com/" target="_blank">▶</a>
+            <a href="https://instagram.com/" target="_blank">◎</a>
+            <a href="https://wa.me/255753389563" target="_blank">✆</a>
+        </div>
+    </div>
 
 </footer>
 
-<a href="#top" class="back-top" title="Rudi juu">↑</a>
+<a href="#top" class="top-button">↑</a>
 
-<!-- GOOGLE TRANSLATE -->
-<script type="text/javascript">
-
-function googleTranslateElementInit() {
-
-    new google.translate.TranslateElement({
-
-        pageLanguage: 'sw',
-
-        includedLanguages: 'sw,en,fr,zh-CN',
-
-        autoDisplay: false
-
-    }, 'google_translate_element');
-
+<script>
+function toggleMenu(){
+    document.getElementById("mainNav").classList.toggle("show");
 }
 
+function searchTribes(){
+    let input = document.getElementById("tribeSearch").value.toLowerCase();
+    let cards = document.querySelectorAll(".tribe-card");
+
+    cards.forEach(function(card){
+        let name = card.innerText.toLowerCase();
+
+        card.style.display =
+        name.includes(input) ? "block" : "none";
+    });
+}
 </script>
 
-<script
-type="text/javascript"
-src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+<!-- Google Translate -->
+<script>
+function googleTranslateElementInit(){
+    new google.translate.TranslateElement({
+        pageLanguage:'sw',
+        includedLanguages:'sw,en,fr,zh-CN',
+        layout:google.translate.TranslateElement.InlineLayout.SIMPLE
+    },'google_translate_element');
+}
 </script>
+
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
