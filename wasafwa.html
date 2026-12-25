@@ -4,351 +4,228 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Historia, mila, desturi na utamaduni wa kabila la Wasafwa nchini Tanzania.">
-<meta name="keywords" content="Wasafwa, Makabila ya Tanzania, Historia ya Wasafwa, Utamaduni wa Wasafwa">
-<meta name="author" content="Makabila ya Tanzania">
 
-<title>Kabila la Wasafwa | Makabila ya Tanzania</title>
+<title>Kabila la Wasafwa - Makabila ya Tanzania</title>
+<meta name="description" content="Jifunze historia, mila, desturi, lugha, vyakula na maisha ya kabila la Wasafwa nchini Tanzania.">
 
 <style>
 
 /* RESET */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    background: #f4f4f4;
-    color: #333;
-    line-height: 1.8;
-    overflow-x: hidden;
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+    color:#333;
 }
 
 /* HEADER */
-header {
-    background: #006400;
-    color: white;
-    text-align: center;
-    padding: 28px 15px;
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:25px;
 }
 
-header h1 {
-    font-size: clamp(25px, 4vw, 40px);
-    margin-bottom: 8px;
-    line-height: 1.3;
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
 }
 
-header p {
-    font-size: 16px;
+/* MENU YA JUU */
+nav{
+    background:#222;
+    text-align:center;
 }
 
-/* TOP NAVIGATION */
-nav {
-    background: #222;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
+nav a{
+    color:white;
+    text-decoration:none;
+    display:inline-block;
+    padding:15px 20px;
+    font-weight:bold;
+    transition:.3s;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 14px 20px;
-    font-size: 15px;
-    font-weight: bold;
-    transition: .3s;
+nav a:hover{
+    background:#006400;
 }
 
-nav a:hover {
-    background: #006400;
+/* LAYOUT */
+.container{
+    width:90%;
+    max-width:1250px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
 }
 
-/* CONTAINER */
-.container {
-    width: min(94%, 1250px);
-    margin: 30px auto;
-    display: flex;
-    align-items: flex-start;
-    gap: 22px;
+/* MENU YA KUSHOTO */
+.sidebar{
+    width:260px;
+    background:green;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    height:fit-content;
+    position:sticky;
+    top:20px;
 }
 
-/* SIDEBAR */
-.sidebar {
-    flex: 0 0 260px;
-    width: 260px;
-    background: #08752b;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,.15);
-    position: sticky;
-    top: 15px;
-    height: fit-content;
+.sidebar h2{
+    color:white;
+    text-align:center;
+    margin-bottom:15px;
 }
 
-.sidebar h2 {
-    color: white;
-    text-align: center;
-    font-size: 23px;
-    margin-bottom: 15px;
+.sidebar ul{
+    list-style:none;
 }
 
-.sidebar ul {
-    list-style: none;
+.sidebar ul li{
+    margin:8px 0;
 }
 
-.sidebar ul li {
-    margin: 7px 0;
+.sidebar ul li a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+    transition:.3s;
 }
 
-.sidebar ul li a {
-    display: block;
-    padding: 10px 12px;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    font-size: 15px;
-    transition: .3s;
-}
-
-.sidebar ul li a:hover {
-    background: #004d00;
-    padding-left: 17px;
+.sidebar ul li a:hover{
+    background:#006400;
+    color:white;
 }
 
 /* MAIN CONTENT */
-.main-content {
-    flex: 1;
-    min-width: 0;
-    background: white;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,.12);
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
 }
 
-.main-content h2 {
-    color: #006400;
-    text-align: center;
-    font-size: clamp(21px, 2.5vw, 27px);
-    margin: 25px 0 12px;
-    line-height: 1.4;
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:280px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
 }
 
-.main-content p {
-    margin: 12px 0 18px;
-    text-align: justify;
-    overflow-wrap: break-word;
+.main-content img:hover{
+    transform:scale(1.05);
 }
 
-.main-content ul {
-    margin: 12px 0 20px 28px;
-    padding-left: 5px;
+.main-content h2{
+    color:#006400;
+    text-align:center;
+    margin:25px 0 15px;
 }
 
-.main-content li {
-    margin-bottom: 6px;
+.main-content p{
+    text-align:justify;
+    margin-bottom:15px;
 }
 
-/* IMAGES */
-.main-content img {
-    display: block;
-    width: 75%;
-    max-width: 520px;
-    height: 280px;
-    object-fit: cover;
-    margin: 22px auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0,0,0,.2);
-    transition: transform .3s ease;
+.main-content ul{
+    margin-left:30px;
+    margin-top:10px;
 }
 
-.main-content img:hover {
-    transform: scale(1.02);
+.buttons{
+    text-align:center;
+    margin:30px 0;
 }
 
-/* BUTTONS */
-.buttons {
-    text-align: center;
-    margin: 30px auto;
-    padding: 0 10px;
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    font-weight:bold;
 }
 
-.btn {
-    display: inline-block;
-    background: #006400;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    margin: 7px;
-    border-radius: 6px;
-    font-weight: bold;
-    transition: .3s;
-}
-
-.btn:hover {
-    background: #004d00;
-    transform: translateY(-2px);
+.btn:hover{
+    background:#004d00;
 }
 
 /* FOOTER */
-footer {
-    background: #006400;
-    color: white;
-    text-align: center;
-    padding: 20px 12px;
-    margin-top: 30px;
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
 }
 
-/* TABLET */
-@media screen and (max-width: 900px) {
-    .container {
-        width: 94%;
-        flex-direction: column;
-        gap: 18px;
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
     }
 
-    .sidebar {
-        width: 100%;
-        flex: none;
-        position: static;
+    .sidebar{
+        width:100%;
+        position:static;
     }
 
-    .main-content {
-        width: 100%;
-        padding: 25px;
+    .main-content{
+        width:100%;
     }
 
-    .main-content img {
-        width: 80%;
-        height: 280px;
-    }
-}
-
-/* MOBILE */
-@media screen and (max-width: 600px) {
-    header {
-        padding: 20px 10px;
-    }
-
-    header p {
-        font-size: 14px;
-    }
-
-    nav a {
-        padding: 11px 10px;
-        font-size: 12px;
-    }
-
-    .container {
-        width: 95%;
-        margin: 15px auto;
-        gap: 15px;
-    }
-
-    .sidebar {
-        padding: 15px;
-    }
-
-    .sidebar h2 {
-        font-size: 20px;
-    }
-
-    .sidebar ul {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 5px;
-    }
-
-    .sidebar ul li {
-        margin: 2px 0;
-        min-width: 0;
-    }
-
-    .sidebar ul li a {
-        padding: 9px 5px;
-        text-align: center;
-        font-size: 13px;
-        overflow-wrap: anywhere;
-    }
-
-    .main-content {
-        padding: 17px;
-    }
-
-    .main-content h2 {
-        font-size: 21px;
-        margin-top: 20px;
-    }
-
-    .main-content p {
-        font-size: 15px;
-        text-align: left;
-    }
-
-    .main-content ul {
-        margin-left: 22px;
-        font-size: 15px;
-    }
-
-    .main-content img {
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-        aspect-ratio: 16 / 10;
-        object-fit: cover;
-    }
-
-    .btn {
-        padding: 11px 17px;
-        font-size: 13px;
-        margin: 5px;
-    }
-
-    footer {
-        font-size: 13px;
-        padding: 16px 10px;
+    .main-content img{
+        width:100%;
+        height:auto;
+        max-height:350px;
     }
 }
 
-/* SMALL PHONES */
-@media screen and (max-width: 360px) {
-    header h1 {
-        font-size: 23px;
+@media(max-width:600px){
+
+    header h1{
+        font-size:27px;
     }
 
-    nav a {
-        padding: 10px 7px;
-        font-size: 11px;
+    nav a{
+        padding:12px 10px;
+        font-size:13px;
     }
 
-    .main-content {
-        padding: 13px;
+    .container{
+        width:95%;
+        margin:15px auto;
     }
 
-    .sidebar ul li a {
-        font-size: 12px;
-        padding: 8px 3px;
-    }
-}
-
-/* ACCESSIBILITY */
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
+    .main-content{
+        padding:18px;
     }
 
-    *,
-    *::before,
-    *::after {
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
+    .sidebar{
+        padding:15px;
+    }
+
+    .main-content img{
+        width:100%;
+        height:auto;
     }
 }
 
@@ -373,7 +250,7 @@ footer {
 
 <div class="container">
 
-<!-- SIDEBAR -->
+<!-- MENU YA KUSHOTO -->
 <aside class="sidebar">
 
     <h2><u>MAKABILA</u></h2>
@@ -396,172 +273,364 @@ footer {
 </aside>
 
 <!-- MAIN CONTENT -->
-<main class="main-content">
+<div class="main-content">
 
     <h2>Historia ya Wasafwa</h2>
 
     <p>
-    Wasafwa ni jamii ya Kibantu inayopatikana hasa katika Mkoa wa Mbeya,
-    hususan maeneo ya Wilaya ya Mbeya Vijijini na maeneo jirani.
-    Jamii hii ina historia ndefu inayohusishwa na maisha ya kilimo,
-    ufugaji na utamaduni wa nyanda za juu kusini mwa Tanzania.
+        Wasafwa ni mojawapo ya makabila ya Kibantu nchini Tanzania.
+        Wanapatikana hasa katika Mkoa wa Mbeya, hususan maeneo ya
+        Wilaya ya Mbeya Vijijini na maeneo yanayozunguka Safu za
+        Milima ya Uporoto. Jamii hii ina historia ndefu inayohusishwa
+        na maisha ya kilimo, ufugaji na utamaduni wa nyanda za juu
+        kusini mwa Tanzania.
     </p>
 
     <p>
-    Kwa muda mrefu Wasafwa wameishi katika maeneo ya nyanda za juu
-    ambako mazingira yanafaa kwa kilimo na ufugaji. Vijiji vyao
-    vimejengwa katika maeneo yenye ardhi inayofaa kwa shughuli za
-    uzalishaji na maisha ya familia.
+        Kwa mujibu wa historia simulizi, Wasafwa wameishi katika
+        maeneo yao kwa vizazi vingi. Maisha yao yalijengwa katika
+        jamii za vijiji na koo zilizokuwa na uhusiano wa karibu.
+        Ardhi yenye rutuba, hali ya hewa ya baridi na upatikanaji
+        wa maji vilichangia maendeleo ya makazi yao.
     </p>
 
-    <img src="wasafwa1.jpg" alt="Mandhari ya maeneo ya Wasafwa" loading="lazy">
+    <p>
+        Katika jamii ya Wasafwa, familia na koo zilikuwa na nafasi
+        kubwa katika kupanga maisha ya watu. Wazee waliheshimiwa
+        kutokana na uzoefu na hekima yao. Walishiriki katika
+        kutoa ushauri, kutatua migogoro na kusimamia mambo muhimu
+        ya kijamii.
+    </p>
+
+    <p>
+        Wasafwa waliendeleza mahusiano na makabila jirani kama
+        Wanyakyusa, Wakinga, Wandali na Wahehe. Mahusiano hayo
+        yalihusisha biashara, ndoa, kubadilishana bidhaa na
+        shughuli nyingine za kijamii.
+    </p>
+
+    <img src="wasafwa1.jpg" alt="Historia na jamii ya Wasafwa">
+
+    <p>
+        Wakati wa ukoloni wa Wajerumani na baadaye Waingereza,
+        maisha ya Wasafwa yaliendelea kubadilika kutokana na
+        kuenea kwa elimu, dini na mifumo mipya ya utawala.
+        Shule, makanisa na huduma mbalimbali zilichangia
+        mabadiliko katika jamii.
+    </p>
+
+    <p>
+        Leo hii Wasafwa wanaendelea kushiriki katika kilimo,
+        biashara, elimu, ufugaji na shughuli nyingine za
+        maendeleo. Pamoja na mabadiliko ya kisasa, utambulisho
+        wao wa kitamaduni unaendelea kuwa sehemu ya urithi
+        wa jamii za Tanzania.
+    </p>
+
+    <!-- MILA NA DESTURI -->
 
     <h2>Mila na Desturi za Wasafwa</h2>
 
+    <img src="wasafwa2.jpg" alt="Mila na desturi za Wasafwa">
+
     <p>
-    Wasafwa wana mila na desturi zinazohusisha heshima kwa wazee,
-    mshikamano wa familia na ushirikiano katika jamii. Wazee wamekuwa
-    na nafasi muhimu katika kutoa ushauri, kusuluhisha migogoro na
-    kufundisha vijana kuhusu maadili ya jamii.
+        Wasafwa wana utamaduni unaothamini familia, umoja,
+        heshima na ushirikiano katika jamii. Katika maisha
+        ya jadi, watu walishirikiana katika shughuli za
+        kilimo, ujenzi wa nyumba, sherehe na matukio
+        mbalimbali ya kijamii.
     </p>
 
     <p>
-    Katika maisha ya jadi, shughuli za kifamilia na kijamii zilihusisha
-    ushirikiano wa ndugu na majirani. Sherehe mbalimbali ziliambatana
-    na nyimbo, ngoma na vyakula vya asili.
+        Wazee walikuwa na nafasi muhimu katika kutoa
+        maelekezo kwa vijana kuhusu maadili, heshima,
+        uwajibikaji na namna ya kuishi vizuri na watu
+        wengine. Watoto walifundishwa kuheshimu wazazi,
+        ndugu na watu wenye umri mkubwa.
     </p>
+
+    <p>
+        Mila na desturi ziliweza kutofautiana kati ya
+        familia na maeneo mbalimbali. Hata hivyo, umoja,
+        mshikamano na kuheshimu jamii vilikuwa sehemu
+        muhimu ya maisha ya jadi.
+    </p>
+
+    <!-- NDOA -->
 
     <h2>Ndoa za Jadi</h2>
 
-    <img src="wasafwa2.jpg" alt="Sherehe za kimila" loading="lazy">
+    <img src="wasafwa3.jpg" alt="Ndoa za jadi za Wasafwa">
 
     <p>
-    Ndoa ilikuwa sehemu muhimu ya maisha ya jamii. Familia za
-    wahusika zilihusika katika mazungumzo na maandalizi ya ndoa.
-    Mahari na taratibu nyingine zilifuatwa kulingana na mila za
-    familia na maeneo husika.
+        Ndoa ilikuwa na umuhimu mkubwa katika kuunganisha
+        familia na koo. Katika utaratibu wa jadi, familia
+        za bibi na bwana harusi zilishirikiana katika
+        mazungumzo na makubaliano kuhusu ndoa.
     </p>
 
     <p>
-    Harusi zilikuwa nafasi ya kuwakutanisha ndugu na marafiki.
-    Nyimbo, ngoma, chakula na furaha vilikuwa sehemu ya sherehe hizo.
+        Sherehe za ndoa ziliweza kuambatana na nyimbo,
+        ngoma, chakula na mikusanyiko ya ndugu na marafiki.
+        Wanandoa walihimizwa kuheshimiana na kushirikiana
+        katika kujenga familia.
     </p>
+
+    <p>
+        Kwa sasa, Wasafwa wengi hufanya ndoa kwa kufuata
+        taratibu za kisasa na za kidini, huku baadhi ya
+        familia zikiendelea kuthamini mila za jadi
+        zinazohusiana na ndoa.
+    </p>
+
+    <!-- MAVAZI -->
 
     <h2>Mavazi ya Jadi</h2>
 
-    <img src="wasafwa3.jpg" alt="Mavazi ya jadi ya Wasafwa" loading="lazy">
+    <img src="wasafwa4.jpg" alt="Mavazi ya jadi ya Wasafwa">
 
     <p>
-    Mavazi ya jadi yalitegemea mazingira na shughuli za kila siku.
-    Watu walitumia ngozi za wanyama na vitambaa mbalimbali.
-    Katika sherehe, mapambo na mavazi maalumu yalitumika kuonyesha
-    utambulisho wa kijamii na heshima ya tukio.
+        Zamani, mavazi ya Wasafwa yalitegemea zaidi
+        upatikanaji wa ngozi za wanyama na vitambaa
+        vilivyopatikana kupitia biashara. Mavazi hayo
+        yalitumika katika maisha ya kila siku na
+        shughuli mbalimbali za kijamii.
     </p>
+
+    <p>
+        Katika sherehe na matukio ya kitamaduni,
+        mapambo na mavazi maalumu yaliweza kutumika
+        kuonyesha heshima na utambulisho wa jamii.
+    </p>
+
+    <p>
+        Katika maisha ya sasa, Wasafwa huvaa mavazi
+        ya kisasa kama jamii nyingine za Tanzania.
+        Hata hivyo, mavazi ya kitamaduni yanaweza
+        kuonekana katika sherehe na maonesho ya
+        urithi wa utamaduni.
+    </p>
+
+    <!-- NGOMA NA MUZIKI -->
 
     <h2>Ngoma na Muziki wa Jadi</h2>
 
-    <img src="wasafwa4.jpg" alt="Ngoma za jadi" loading="lazy">
+    <img src="wasafwa5.jpg" alt="Ngoma na muziki wa Wasafwa">
 
     <p>
-    Muziki na ngoma zilikuwa njia za burudani na mawasiliano katika
-    jamii. Zilitumika katika sherehe, harusi, mikusanyiko na matukio
-    ya kijamii. Nyimbo ziliweza kusimulia historia, kutoa mafunzo
-    na kuhimiza mshikamano.
+        Muziki na ngoma ni sehemu ya urithi wa
+        kitamaduni wa jamii mbalimbali za Tanzania,
+        ikiwemo Wasafwa. Nyimbo na midundo ya jadi
+        zilitumika katika mikusanyiko, sherehe na
+        matukio mbalimbali ya kijamii.
     </p>
+
+    <p>
+        Kupitia muziki, jamii iliweza kuwasilisha
+        ujumbe, kueleza hisia, kuhamasisha mshikamano
+        na kuhifadhi kumbukumbu za maisha ya zamani.
+    </p>
+
+    <p>
+        Katika kizazi cha sasa, muziki wa kisasa
+        umeongezeka, lakini urithi wa nyimbo na
+        ngoma za jadi bado una umuhimu katika
+        kutambua historia ya jamii.
+    </p>
+
+    <!-- VYAKULA -->
 
     <h2>Vyakula vya Jadi</h2>
 
-    <img src="wasafwa5.jpg" alt="Vyakula vya asili" loading="lazy">
+    <img src="wasafwa6.jpg" alt="Vyakula vya jadi vya Wasafwa">
 
     <p>
-    Chakula cha Wasafwa kinahusiana na mazao yanayolimwa katika
-    maeneo yao. Vyakula hutofautiana kulingana na msimu na upatikanaji
-    wa mazao.
+        Vyakula vya Wasafwa vinahusiana kwa kiasi
+        kikubwa na mazao yanayolimwa katika maeneo
+        yao ya nyanda za juu kusini mwa Tanzania.
+        Mazao ya shambani na bidhaa za mifugo
+        huchangia katika lishe ya familia.
     </p>
 
     <ul>
         <li>Ugali wa mahindi</li>
-        <li>Viazi vitamu</li>
-        <li>Mihogo</li>
+        <li>Viazi vya aina mbalimbali</li>
         <li>Maharage</li>
+        <li>Mihogo</li>
         <li>Mboga za majani</li>
-        <li>Mahindi</li>
-        <li>Nyama na maziwa</li>
-        <li>Matunda ya msimu</li>
+        <li>Mahindi ya kuchemsha au kuchoma</li>
+        <li>Nyama ya ng'ombe na mbuzi</li>
+        <li>Maziwa na bidhaa za mifugo</li>
     </ul>
+
+    <p>
+        Vyakula hivi hutegemea upatikanaji wa mazao,
+        msimu na mapendeleo ya familia. Leo hii
+        Wasafwa pia hutumia vyakula mbalimbali vya
+        kisasa vinavyopatikana nchini.
+    </p>
+
+    <!-- SHUGHULI ZA KIUCHUMI -->
 
     <h2>Shughuli za Kiuchumi</h2>
 
-    <img src="wasafwa6.jpg" alt="Kilimo katika maeneo ya Wasafwa" loading="lazy">
+    <img src="wasafwa7.jpg" alt="Shughuli za kiuchumi za Wasafwa">
 
     <p>
-    Kilimo ni miongoni mwa shughuli muhimu za kiuchumi kwa jamii ya
-    Wasafwa. Mazingira ya nyanda za juu yanafaa kwa uzalishaji wa
-    mazao mbalimbali.
+        Kilimo ni mojawapo ya shughuli muhimu za
+        kiuchumi katika jamii ya Wasafwa. Maeneo
+        wanayoishi yanafaa kwa kilimo cha mazao
+        mbalimbali ya chakula na biashara.
+    </p>
+
+    <p>
+        Shughuli za kiuchumi zinazofanywa na
+        Wasafwa zinajumuisha:
     </p>
 
     <ul>
         <li>Kilimo cha mahindi</li>
-        <li>Kilimo cha maharage</li>
         <li>Kilimo cha viazi</li>
+        <li>Kilimo cha maharage</li>
         <li>Kilimo cha ngano katika maeneo yanayofaa</li>
+        <li>Kilimo cha mboga za majani</li>
         <li>Ufugaji wa ng'ombe</li>
         <li>Ufugaji wa mbuzi na kondoo</li>
+        <li>Ufugaji wa kuku</li>
+        <li>Biashara ya mazao ya kilimo</li>
         <li>Biashara ndogo ndogo</li>
-        <li>Ujasiriamali na shughuli za mikono</li>
+        <li>Ufundi na shughuli nyingine za kujipatia kipato</li>
     </ul>
 
-    <h2>Makazi ya Wasafwa</h2>
+    <p>
+        Kupitia shughuli hizi, familia nyingi hujipatia
+        chakula na kipato. Vijana na watu wazima pia
+        hushiriki katika sekta za elimu, biashara,
+        ajira na huduma mbalimbali za kijamii.
+    </p>
 
-    <img src="wasafwa7.jpg" alt="Makazi katika maeneo ya Wasafwa" loading="lazy">
+    <!-- MAKAZI -->
+
+    <h2>Makazi ya Jadi</h2>
 
     <p>
-    Makazi ya jadi yalijengwa kwa kutumia vifaa vilivyopatikana
-    katika mazingira yao, kama vile miti, udongo na nyasi.
-    Kadiri maendeleo yalivyoongezeka, nyumba za kisasa za matofali
-    na mabati zimeenea katika vijiji na miji.
+        Katika maisha ya zamani, makazi ya Wasafwa
+        yalijengwa kwa kutumia vifaa vilivyopatikana
+        katika mazingira yao. Vifaa hivyo vilijumuisha
+        miti, fito, udongo, nyasi na vifaa vingine
+        vya asili.
     </p>
+
+    <p>
+        Nyumba zilijengwa kwa kuzingatia mahitaji ya
+        familia na shughuli za kila siku. Makazi
+        yalikuwa karibu na maeneo ya kilimo na
+        vyanzo vya maji pale mazingira yaliporuhusu.
+    </p>
+
+    <p>
+        Kwa sasa nyumba nyingi zimejengwa kwa matofali,
+        saruji na mabati kutokana na maendeleo ya
+        teknolojia na upatikanaji wa vifaa vya kisasa.
+    </p>
+
+    <!-- LUGHA -->
 
     <h2>Lugha ya Wasafwa</h2>
 
     <p>
-    Wasafwa wana lugha yao ya asili inayojulikana kama Kisafwa.
-    Ni lugha ya Kibantu inayotumika katika mawasiliano ya jamii.
-    Kiswahili pia hutumika sana katika elimu, biashara na mawasiliano
-    na jamii nyingine nchini Tanzania.
+        Wasafwa wana lugha yao ya asili inayojulikana
+        kama Kisafwa. Lugha hii ni sehemu muhimu ya
+        utambulisho wao na urithi wa kitamaduni.
     </p>
+
+    <p>
+        Kupitia lugha, jamii huwasilisha historia,
+        maarifa, methali, hadithi na mafunzo kutoka
+        kizazi kimoja hadi kingine.
+    </p>
+
+    <p>
+        Mbali na Kisafwa, Wasafwa wengi hutumia
+        Kiswahili katika mawasiliano ya kila siku,
+        elimu, biashara na shughuli nyingine za
+        kitaifa.
+    </p>
+
+    <!-- DINI NA IMANI -->
 
     <h2>Dini na Imani</h2>
 
     <p>
-    Imani za jadi zilikuwa sehemu ya maisha ya Wasafwa. Jamii
-    iliheshimu mila za mababu na kufanya shughuli za kimila
-    kulingana na mazingira na imani zao.
-    Kwa sasa, jamii ina watu wa dini mbalimbali, wakiwemo Wakristo
-    na Waislamu, huku baadhi ya mila za jadi zikiendelea kuhifadhiwa.
+        Katika maisha ya jadi, imani za Wasafwa
+        zilihusisha kumtambua Mungu na kuheshimu
+        mila na desturi zilizorithishwa kutoka
+        kwa mababu.
     </p>
+
+    <p>
+        Baadhi ya shughuli za kimila zilihusishwa
+        na kuomba amani, afya njema, mvua na
+        mafanikio ya jamii. Taratibu hizo zilitofautiana
+        kulingana na familia na maeneo.
+    </p>
+
+    <p>
+        Baada ya kuenea kwa dini za kisasa, Ukristo
+        ulipata wafuasi wengi katika maeneo mbalimbali
+        ya Wasafwa. Leo hii watu hufuata imani tofauti
+        za kidini, huku wakiheshimu haki ya kila mtu
+        kuabudu kulingana na imani yake.
+    </p>
+
+    <!-- ELIMU NA MAENDELEO -->
 
     <h2>Elimu na Maendeleo</h2>
 
     <p>
-    Elimu imekuwa na nafasi kubwa katika maendeleo ya jamii ya
-    Wasafwa. Shule, huduma za afya, biashara, kilimo cha kisasa
-    na teknolojia vimechangia mabadiliko ya maisha ya jamii.
-    Vijana wanashiriki katika shughuli mbalimbali za maendeleo
-    ndani na nje ya maeneo yao.
+        Elimu imekuwa na mchango mkubwa katika
+        kubadilisha maisha ya jamii ya Wasafwa.
+        Shule za msingi, sekondari na taasisi za
+        elimu zimewasaidia vijana kupata maarifa
+        na ujuzi wa kushiriki katika maendeleo.
     </p>
+
+    <p>
+        Wasafwa wa sasa wanashiriki katika taaluma
+        mbalimbali kama ualimu, afya, uhandisi,
+        biashara, teknolojia, kilimo na utumishi
+        wa umma.
+    </p>
+
+    <p>
+        Maendeleo ya elimu, miundombinu na teknolojia
+        yanaendelea kutoa nafasi mpya kwa jamii
+        kuhifadhi utamaduni wake na kuboresha
+        maisha ya wananchi.
+    </p>
+
+    <!-- HITIMISHO -->
 
     <h2>Hitimisho</h2>
 
     <p>
-    Wasafwa ni sehemu muhimu ya urithi wa makabila ya Tanzania.
-    Historia yao, lugha, mila, desturi na shughuli za kiuchumi
-    ni sehemu ya utajiri wa utamaduni wa taifa. Ni muhimu kuendelea
-    kuhifadhi na kujifunza kuhusu urithi huu kwa ajili ya vizazi
-    vya sasa na vijavyo.
+        Wasafwa ni sehemu muhimu ya urithi wa
+        makabila ya Tanzania. Historia yao,
+        lugha, mila, desturi, vyakula na shughuli
+        za kiuchumi vinaonyesha namna jamii
+        ilivyojenga maisha yake katika mazingira
+        ya nyanda za juu kusini mwa nchi.
     </p>
 
-</main>
+    <p>
+        Pamoja na mabadiliko ya kisasa, ni muhimu
+        kuendelea kuhifadhi lugha ya Kisafwa,
+        historia na maarifa ya jadi kwa ajili
+        ya vizazi vijavyo. Urithi huu ni sehemu
+        ya utajiri wa utamaduni wa taifa la Tanzania.
+    </p>
+
+</div>
 </div>
 
 <!-- BUTTONS -->
