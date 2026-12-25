@@ -2,216 +2,339 @@
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Wahaya - Makabila ya Tanzania</title>
+<title>Wahaya | Makabila ya Tanzania</title>
+<meta name="description" content="Jifunze historia, mila, desturi, lugha na utamaduni wa kabila la Wahaya wa Kagera nchini Tanzania.">
+<meta name="keywords" content="Wahaya, Kihaya, Historia ya Wahaya, Makabila ya Tanzania">
+<meta name="author" content="Given The King">
 
 <style>
-
 /* RESET */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
-body{
-    background:#f4f4f4;
-    line-height:1.8;
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.8;
 }
 
 /* HEADER */
-header{
-    background:#006400;
-    color:white;
-    text-align:center;
-    padding:25px;
-}
-
-header h1{
-    margin-bottom:10px;
-}
-
-header p{
+header {
+    background: #006400;
+    color: white;
     text-align: center;
-}
-nav{
-    background:#222;
-    text-align:center;
+    padding: 28px 15px;
 }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    padding:15px 20px;
-    display:inline-block;
-    font-weight:bold;
-    transition:.3s;
+header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
 }
 
-nav a:hover{
-    background:#006400;
+header p {
+    text-align: center;
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 22px;
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+    background: #006400;
+    color: white;
 }
 
 /* PAGE LAYOUT */
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:30px auto;
-    display:flex;
-    gap:20px;
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 30px auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
 }
 
 /* SIDEBAR */
-.sidebar{
-    width:250px;
-    background: green;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    height:fit-content;
-}
-
-.sidebar h2{
-    text-align:center;
-    color: white;
-    margin-bottom:px;
-}
-
-.sidebar ul{
-    list-style:none;
-}
-
-.sidebar ul li{
-    margin:10px 0;
-}
-
-.sidebar ul li a{
-    display: blue;
-    text-decoration:none;
-    color: white;
-    padding:10px;
-    border-radius:5px;
-    transition:.3s;
-}
-
-.sidebar ul li a:hover{
-    background:#006400;
-    color: orange;
-}
-.sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
-
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    background: #08752b;
+    padding: 22px 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
     position: sticky;
     top: 20px;
+    height: fit-content;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin: 0 0 18px;
+    font-size: 21px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin: 9px 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 10px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background: #004d00;
+    color: #ffd700;
+    padding-left: 18px;
 }
 
 /* MAIN CONTENT */
-.main-content{
-    flex:1;
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
+.main-content {
+    flex: 1;
+    min-width: 0;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
 }
 
-.main-content img{
-    width:70%;
-    max-width:500px;
-    height:300px;
-    object-fit:cover;
-    display:block;
-    margin:20px auto;
-    border-radius:10px;
-    box-shadow:0 4px 8px rgba(0,0,0,.3);
-    transition:.4s;
+.main-content h2 {
+    color: #006400;
+    text-align: center;
+    margin: 25px 0 12px;
+    font-size: 23px;
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 8px;
 }
 
-.main-content img:hover{
-    transform:scale(1.05);
+.main-content h2:first-child {
+    margin-top: 0;
 }
 
-h2{
-    color:#006400;
-    text-align:center;
-    margin-top:20px;
+.main-content p {
+    margin: 12px 0;
+    text-align: justify;
 }
 
-p{
-    margin-top:10px;
-    text-align:justify;
+.main-content ul {
+    margin: 12px 0 18px;
+    padding-left: 30px;
 }
 
-ul{
-    margin-top:10px;
-    padding-left:25px;
+.main-content li {
+    margin-bottom: 7px;
+}
+
+/* IMAGES */
+.main-content img {
+    width: 75%;
+    max-width: 520px;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.4s;
+}
+
+.main-content img:hover {
+    transform: scale(1.025);
 }
 
 /* BUTTONS */
-.buttons{
-    text-align:center;
-    margin:30px 0;
+.buttons {
+    text-align: center;
+    margin: 30px 10px;
 }
 
-.btn{
-    display:inline-block;
-    background:#006400;
-    color:white;
-    text-decoration:none;
-    padding:12px 25px;
-    margin:10px;
-    border-radius:5px;
-    font-weight:bold;
-    transition:.3s;
+.btn {
+    display: inline-block;
+    background: #006400;
+    color: white;
+    text-decoration: none;
+    padding: 12px 26px;
+    margin: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.btn:hover{
-    background:#004d00;
+.btn:hover {
+    background: #004000;
+    transform: translateY(-2px);
 }
 
 /* FOOTER */
-footer{
-    background:#006400;
-    color:white;
-    text-align:center;
-    padding:20px;
-    margin-top:30px;
-}
-footer p{
+footer {
+    background: #006400;
+    color: white;
     text-align: center;
-}
-@media(max-width:768px){
-
-.container{
-    flex-direction:column;
+    padding: 22px 15px;
+    margin-top: 30px;
 }
 
-.sidebar{
-    width:100%;
+footer p {
+    text-align: center;
+    margin: 0;
 }
 
-.main-content img{
-    width:100%;
-    height:auto;
+/* TABLET */
+@media (max-width: 900px) {
+    .container {
+        width: 95%;
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        position: static;
+    }
+
+    .sidebar ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px 12px;
+    }
+
+    .main-content {
+        width: 100%;
+    }
 }
 
-nav a{
-    display:block;
-    border-bottom:1px solid #444;
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        padding: 22px 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    nav a {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 18px auto;
+        gap: 15px;
+    }
+
+    .sidebar {
+        padding: 17px 12px;
+    }
+
+    .sidebar h2 {
+        font-size: 19px;
+    }
+
+    .sidebar ul {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px 8px;
+    }
+
+    .sidebar ul li a {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .main-content h2 {
+        font-size: 20px;
+    }
+
+    .main-content p {
+        font-size: 15px;
+    }
+
+    .main-content img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+    }
+
+    .btn {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
 }
 
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+    .sidebar ul {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 14px;
+    }
 }
 
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}
 </style>
-
 </head>
 
 <body>
@@ -222,112 +345,166 @@ nav a{
 </header>
 
 <nav>
-<a href="index.html">HOME</a>
+    <a href="index.html">HOME</a>
     <a href="about.html">ABOUT</a>
     <a href="contact.html">CONTACT</a>
-     <a href="historia.html">OTHER</a>
+    <a href="historia.html">OTHER</a>
 </nav>
 
 <div class="container">
 
 <!-- SIDEBAR -->
 <aside class="sidebar">
+    <h2><u>MAKABILA</u></h2>
 
-<h2><u>MAKABILA</u></h2>
-
-<ul>
-    <li><a href="wachaga.html">Wachaga</a></li>
-    <li><a href="wasukuma.html">Wasukuma</a></li>
-    <li><a href="wamaasai.html">Wamaasai</a></li>
-    <li><a href="wamakonde.html">Wamakonde</a></li>
-    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-    <li><a href="wasafwa.html">Wasafwa</a></li>
-    <li><a href="wandali.html">Wandali</a></li>
-    <li><a href="wakinga.html">Wakinga</a></li>
-    <li><a href="wazaramo.html">Wazaramo</a></li>
-    <li><a href="wahehe.html">Wahehe</a></li>
-</ul>
-
+    <ul>
+        <li><a href="wachaga.html">Wachaga</a></li>
+        <li><a href="wasukuma.html">Wasukuma</a></li>
+        <li><a href="wamaasai.html">Wamaasai</a></li>
+        <li><a href="wamakonde.html">Wamakonde</a></li>
+        <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+        <li><a href="wasafwa.html">Wasafwa</a></li>
+        <li><a href="wandali.html">Wandali</a></li>
+        <li><a href="wakinga.html">Wakinga</a></li>
+        <li><a href="wazaramo.html">Wazaramo</a></li>
+        <li><a href="wahehe.html">Wahehe</a></li>
+    </ul>
 </aside>
 
 <!-- MAIN CONTENT -->
-<div class="main-content">
+<main class="main-content">
 
-<h2>Historia ya Wahaya</h2>
-<img src="ha.jpg">
-<p>
-Wahaya ni moja ya makabila ya kale katika eneo la Kagera. Historia yao
-inaonyesha jamii iliyojengwa kwenye ufalme wa jadi, kilimo na mshikamano wa familia.
-Walikuwa na falme ndogo ndogo zilizoongozwa na Omukama (mfalme wa jadi),
-ambapo kila eneo lilikuwa na mfumo wake wa uongozi.
-</p>
+    <h2>Historia ya Wahaya</h2>
 
-<p>
-Kabla ya ukoloni, Wahaya walitegemea sana kilimo cha ndizi, maharage na ufugaji
-wa ng’ombe. Baada ya muda, kahawa ikawa zao kuu la biashara lililowaunganisha
-na masoko ya kimataifa.
-</p>
+    <img src="ha.jpg" alt="Historia na utamaduni wa Wahaya">
 
-<h2>Makazi ya Wahaya</h2>
-<p><img src="ha1.jpg">
-Wahaya huishi katika makazi ya vijijini yenye mashamba ya ndizi yaliyozunguka nyumba.
-Nyumba zao za jadi zilijengwa kwa udongo na nyasi, lakini leo nyingi ni za kisasa
-lakini bado zimezungukwa na bustani za ndizi.
-</p>
+    <p>
+        Wahaya ni mojawapo ya makabila ya Tanzania wanaoishi hasa katika
+        Mkoa wa Kagera, kando ya Ziwa Victoria. Historia yao inahusishwa
+        na falme za jadi, kilimo, ufugaji na mshikamano wa kijamii.
+        Katika historia ya Wahaya, viongozi wa jadi walijulikana kwa jina
+        la Omukama, ambalo lilitumika kumaanisha mfalme.
+    </p>
 
-<h2>Vyakula vya Wahaya</h2>
-<img src="ha2.jpg">
-<ul>
-    <li>Ndizi za kupikwa (matoke) – chakula kikuu</li>
-    <li>Ugali wa mahindi</li>
-    <li>Maharage</li>
-    <li>Mchuzi wa nyama na samaki wa Ziwa Victoria</li>
-    <li>Maziwa na bidhaa zake</li>
-</ul>
+    <p>
+        Kabla ya ukoloni, jamii ya Wahaya ilitegemea kilimo na ufugaji.
+        Ndizi, maharage na mazao mengine yalikuwa sehemu muhimu ya maisha
+        yao. Baadaye, kilimo cha kahawa kilikua na kuwa shughuli muhimu
+        ya kiuchumi katika maeneo mengi ya Kagera.
+    </p>
 
-<h2>Lugha ya Wahaya</h2>
-<p>
-Wahaya huzungumza lugha ya Kihaya, ambayo ni moja ya lugha za Kibantu.
-Lugha hii hutumika katika mawasiliano ya kila siku pamoja na Kiswahili ambacho
-ndicho lugha ya taifa.
-</p>
+    <h2>Makazi ya Wahaya</h2>
 
-<h2>Ngoma na Utamaduni</h2>
-<p><img src="ha4.jpg">
-Ngoma za Wahaya hutumika kwenye sherehe kama harusi, mavuno na matambiko.
-Ngoma hizi huambatana na nyimbo za jadi zinazofundisha maadili na historia ya jamii.
-</p>
+    <img src="ha1.jpg" alt="Makazi ya jamii ya Wahaya">
 
-<h2>Mavazi ya Wahaya</h2>
-<p><img src="ha5.jpg">
-Kihistoria Wahaya walivaa ngozi na vitambaa vya asili. Leo wanavaa mavazi ya kisasa,
-lakini kwenye sherehe hutumia kitenge na mavazi ya kitamaduni yenye mapambo.
-</p>
+    <p>
+        Makazi ya jadi ya Wahaya yalihusishwa na mazingira ya kilimo,
+        hasa mashamba ya migomba na bustani za nyumbani. Nyumba za zamani
+        zilijengwa kwa kutumia vifaa vilivyopatikana katika mazingira
+        yao, kama udongo, miti na nyasi. Kwa sasa, makazi mengi yamebadilika
+        na kujengwa kwa vifaa vya kisasa.
+    </p>
 
-<h2>Dini na Imani</h2>
+    <h2>Vyakula vya Wahaya</h2>
 
-<p>
-Kabla ya kuenea kwa Ukristo na Uislamu, Wahaya waliamini katika Mungu pamoja
-na mizimu ya mababu. Walifanya ibada na tambiko mbalimbali kwa ajili ya
-kuomba mvua, mavuno mazuri, afya njema na ulinzi wa familia na jamii.
-</p>
+    <img src="ha2.jpg" alt="Chakula cha asili cha Wahaya">
 
-<p>
-Siku hizi, Wahaya wengi ni Wakristo, huku wengine wakiwa Waislamu.
-Hata hivyo, baadhi ya mila na desturi za jadi bado zinaendelea kuheshimiwa
-kama sehemu ya urithi wao wa kitamaduni.
-</p>
+    <p>
+        Chakula ni sehemu muhimu ya utamaduni wa Wahaya. Ndizi ni moja
+        ya vyakula vinavyotambulika sana katika jamii hii. Vyakula vingine
+        vinavyopatikana ni pamoja na:
+    </p>
 
+    <ul>
+        <li>Ndizi za kupikwa (matoke).</li>
+        <li>Ugali wa mahindi.</li>
+        <li>Maharage.</li>
+        <li>Mchuzi wa nyama.</li>
+        <li>Samaki kutoka Ziwa Victoria.</li>
+        <li>Maziwa na bidhaa zake.</li>
+    </ul>
+
+    <h2>Lugha ya Wahaya</h2>
+
+    <p>
+        Wahaya huzungumza lugha ya Kihaya, ambayo ni lugha ya Kibantu
+        inayotumika hasa katika Mkoa wa Kagera. Lugha hii ni sehemu
+        muhimu ya utambulisho wao na hutumika katika mawasiliano ya
+        kifamilia na kijamii. Kiswahili pia hutumika katika shughuli
+        mbalimbali za kitaifa na mawasiliano ya kila siku.
+    </p>
+
+    <h2>Ngoma na Utamaduni</h2>
+
+    <img src="ha4.jpg" alt="Ngoma na utamaduni wa Wahaya">
+
+    <p>
+        Muziki na ngoma ni sehemu ya shughuli za kijamii katika jamii
+        ya Wahaya. Nyimbo na midundo ya jadi huweza kuambatana na
+        sherehe, mikusanyiko na matukio mbalimbali ya kijamii.
+        Kupitia nyimbo, jamii huhifadhi kumbukumbu, historia na
+        mafunzo ya maisha.
+    </p>
+
+    <h2>Mavazi ya Wahaya</h2>
+
+    <img src="ha5.jpg" alt="Mavazi ya kitamaduni ya Wahaya">
+
+    <p>
+        Mavazi ya Wahaya yamebadilika kutokana na maendeleo ya jamii
+        na mwingiliano wa tamaduni. Katika maisha ya sasa, watu wengi
+        huvaa mavazi ya kisasa. Kwenye sherehe na matukio maalumu,
+        baadhi ya watu hutumia vitambaa vya rangi na mavazi yanayoonyesha
+        utambulisho na urithi wao wa kitamaduni.
+    </p>
+
+    <h2>Dini na Imani</h2>
+
+    <p>
+        Kabla ya kuenea kwa dini za kisasa, jamii za Wahaya zilikuwa
+        na mifumo ya jadi ya kiimani iliyohusisha imani kwa Mungu,
+        heshima kwa mababu na desturi mbalimbali za kijamii.
+        Imani hizi zilikuwa sehemu ya namna jamii ilivyoelewa maisha,
+        mazingira na uhusiano wa kifamilia.
+    </p>
+
+    <p>
+        Katika jamii ya Wahaya ya sasa kuna Wakristo, Waislamu na
+        watu wenye mitazamo mbalimbali ya kiimani. Mila na desturi
+        nyingi pia zinaendelea kuheshimiwa kama sehemu ya urithi
+        wa kihistoria na kitamaduni.
+    </p>
+
+    <h2>Maendeleo ya Wahaya</h2>
+
+    <p>
+        Kwa sasa, Wahaya wanashiriki katika shughuli mbalimbali za
+        maendeleo kama elimu, biashara, kilimo, ujasiriamali,
+        utumishi wa umma na teknolojia. Kilimo kinaendelea kuwa
+        shughuli muhimu katika maeneo mengi ya Kagera, huku vijana
+        wakichangia maendeleo kupitia taaluma na biashara mbalimbali.
+    </p>
+
+    <h2>Hitimisho</h2>
+
+    <p>
+        Kabila la Wahaya lina historia na urithi wa kitamaduni wenye
+        umuhimu katika historia ya Tanzania. Lugha ya Kihaya, historia
+        ya falme za jadi, kilimo na mila mbalimbali ni sehemu ya
+        utambulisho wao. Kuhifadhi urithi huu ni njia mojawapo ya
+        kuhakikisha vizazi vijavyo vinaendelea kuujua na kuuthamini.
+    </p>
+
+</main>
 </div>
 
-</div>
-
-<!-- BUTTONS -->
+<!-- PAGE BUTTONS -->
 <div class="buttons">
     <a href="wachaga.html" class="btn">⬅ BACK</a>
     <a href="wasukuma.html" class="btn">NEXT ➡</a>
 </div>
 
+<!-- FOOTER -->
 <footer>
     <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
 </footer>
