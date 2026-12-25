@@ -1,14 +1,14 @@
+
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Wamaasai - Makabila ya Tanzania</title>
+<title>Kabila la Wamaasai - Makabila ya Tanzania</title>
+<meta name="description" content="Jifunze historia, mila, desturi, lugha, mavazi na utamaduni wa kabila la Wamaasai wa Tanzania.">
 
 <style>
-
 /* RESET */
 *{
     margin:0;
@@ -17,26 +17,33 @@
     font-family:Arial, sans-serif;
 }
 
+html{
+    scroll-behavior:smooth;
+}
+
 body{
     background:#f4f4f4;
     line-height:1.8;
+    color:#333;
+    overflow-x:hidden;
 }
 
 /* HEADER */
 header{
-    background: green;
+    background:#006400;
     color:white;
     text-align:center;
-    padding:30px;
+    padding:25px;
 }
 
 header h1{
-    font-size:40px;
+    font-size:36px;
+    margin-bottom:5px;
 }
 
 /* NAVIGATION */
 nav{
-    background: #222;
+    background:#222;
     text-align:center;
 }
 
@@ -50,40 +57,45 @@ nav a{
 }
 
 nav a:hover{
-    background:#004d00;
+    background:#006400;
 }
 
 /* PAGE LAYOUT */
 .container{
     width:90%;
-    max-width:1200px;
+    max-width:1250px;
     margin:30px auto;
     display:flex;
     gap:20px;
+    align-items:flex-start;
 }
 
 /* SIDEBAR */
 .sidebar{
-    width:250px;
-    background:white;
+    width:260px;
+    flex-shrink:0;
+    background:#006400;
     padding:20px;
     border-radius:10px;
     box-shadow:0 0 10px rgba(0,0,0,.2);
-    height:fit-content;
+    position:sticky;
+    top:20px;
 }
 
 .sidebar h2{
-    text-align:center;
     color:white;
+    text-align:center;
     margin-bottom:15px;
+    font-size:23px;
 }
 
 .sidebar ul{
     list-style:none;
+    padding:0;
 }
 
 .sidebar ul li{
-    margin:10px 0;
+    margin:8px 0;
 }
 
 .sidebar ul li a{
@@ -95,35 +107,52 @@ nav a:hover{
     transition:.3s;
 }
 
-.sidebar ul li a:hover{
-    background:#8B0000;
-    color:white;
-}
-.sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
-
-    position: sticky;
-    top: 20px;
+.sidebar ul li a:hover,
+.sidebar ul li a.active{
+    background:#004d00;
+    padding-left:17px;
 }
 
 /* MAIN CONTENT */
 .main-content{
     flex:1;
+    min-width:0;
     background:white;
     padding:30px;
     border-radius:10px;
     box-shadow:0 0 10px rgba(0,0,0,.2);
 }
 
+.main-content h2{
+    color:#006400;
+    text-align:center;
+    margin:30px 0 15px;
+    border-bottom:2px solid #006400;
+    padding-bottom:8px;
+}
+
+.main-content h2:first-child{
+    margin-top:0;
+}
+
+.main-content p{
+    text-align:justify;
+    margin:12px 0;
+}
+
+.main-content ul{
+    margin:10px 0 20px;
+    padding-left:30px;
+}
+
+.main-content li{
+    margin:6px 0;
+}
+
 .main-content img{
     width:70%;
     max-width:500px;
-    height:300px;
+    height:280px;
     object-fit:cover;
     display:block;
     margin:20px auto;
@@ -133,23 +162,7 @@ nav a:hover{
 }
 
 .main-content img:hover{
-    transform:scale(1.05);
-}
-
-h2{
-    color:black;
-    text-align:center;
-    margin-top:20px;
-}
-
-p{
-    text-align:center;
-    margin-top:10px;
-}
-
-ul{
-    margin-top:10px;
-    padding-left:25px;
+    transform:scale(1.03);
 }
 
 /* BUTTONS */
@@ -172,6 +185,7 @@ ul{
 
 .btn:hover{
     background:#004d00;
+    transform:translateY(-3px);
 }
 
 /* FOOTER */
@@ -184,251 +198,279 @@ footer{
 }
 
 /* RESPONSIVE */
-@media(max-width:768px){
+@media(max-width:900px){
+    .container{
+        flex-direction:column;
+    }
 
-.container{
-    flex-direction:column;
+    .sidebar{
+        width:100%;
+        position:static;
+    }
+
+    .main-content{
+        width:100%;
+    }
+
+    .main-content img{
+        width:85%;
+    }
 }
 
-.sidebar{
-    width:100%;
-}
+@media(max-width:600px){
+    header{
+        padding:20px 10px;
+    }
 
-.main-content img{
-    width:100%;
-    height:auto;
-}
+    header h1{
+        font-size:27px;
+    }
 
-nav a{
-    display:block;
-    border-bottom:1px solid #444;
-}
+    nav a{
+        display:block;
+        border-bottom:1px solid #444;
+        padding:12px;
+    }
 
-}
+    .container{
+        width:95%;
+        margin:15px auto;
+    }
 
+    .main-content{
+        padding:18px;
+    }
+
+    .main-content img{
+        width:100%;
+        height:auto;
+    }
+
+    .btn{
+        padding:10px 18px;
+    }
+}
 </style>
-
 </head>
 
 <body>
 
 <header>
     <h1>KABILA LA WAMAASAI</h1>
-    <p>Mila, Desturi na Utamaduni wa Wamaasai wa Tanzania</p>
+    <p>Historia, Mila na Desturi za Wamaasai wa Tanzania</p>
 </header>
 
 <nav>
     <a href="index.html">HOME</a>
+    <a href="makabila.html">MAKABILA</a>
     <a href="contact.html">CONTACT</a>
-     <a href="historia.html">OTHER</a>
+    <a href="historia.html">OTHER</a>
 </nav>
 
 <div class="container">
 
 <!-- SIDEBAR -->
 <aside class="sidebar">
+    <h2><u>MAKABILA</u></h2>
 
-<h2><u>MAKABILA</u></h2>
-
-<ul>
-    <li><a href="wachaga.html">Wachaga</a></li>
-    <li><a href="wahaya.html">Wahaya</a></li>
-    <li><a href="wahehe.html">Wahehe</a></li>
-    <li><a href="wasukuma.html">Wasukuma</a></li>
-    <li><a href="wamakonde.html">Wamakonde</a></li>
-    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-    <li><a href="wasafwa.html">Wasafwa</a></li>
-    <li><a href="wandali.html">Wandali</a></li>
-    <li><a href="wakinga.html">Wakinga</a></li>
-    <li><a href="wazaramo.html">Wazaramo</a></li>
-    <li><a href="wangoni.html">Wangoni</a></li>
-</ul>
-
+    <ul>
+        <li><a href="wachaga.html">Wachaga</a></li>
+        <li><a href="wahaya.html">Wahaya</a></li>
+        <li><a href="wahehe.html">Wahehe</a></li>
+        <li><a href="wangoni.html">Wangoni</a></li>
+        <li><a href="wamaasai.html" class="active">Wamaasai</a></li>
+        <li><a href="wamakonde.html">Wamakonde</a></li>
+        <li><a href="wandali.html">Wandali</a></li>
+        <li><a href="wasafwa.html">Wasafwa</a></li>
+        <li><a href="wakinga.html">Wakinga</a></li>
+        <li><a href="wazaramo.html">Wazaramo</a></li>
+        <li><a href="wasukuma.html">Wasukuma</a></li>
+        <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    </ul>
 </aside>
 
 <!-- MAIN CONTENT -->
-<div class="main-content">
-    <h2>Historia ya Wamaasai</h2>
+<main class="main-content">
 
-
+<h2>Historia ya Wamaasai</h2>
 
 <p>
-Wamaasai ni mojawapo ya makabila maarufu zaidi Afrika Mashariki, wakipatikana hasa nchini Tanzania na Kenya. Wamejulikana kwa maisha yao ya ufugaji na utamaduni wao wa kipekee unaotambulika duniani kote.
+Wamaasai ni mojawapo ya makabila yanayotambulika sana Afrika Mashariki. Wanapatikana hasa nchini Tanzania na Kenya. Wamejulikana kwa utamaduni wao wa kipekee, mavazi ya shuka, mapambo ya shanga na mfumo wa maisha uliotegemea zaidi ufugaji.
 </p>
 
 <p>
-Kwa mujibu wa historia ya mdomo, Wamaasai walihama kutoka eneo la Bonde la Mto Nile karne nyingi zilizopita na kuelekea kusini kupitia Kenya hadi kufika maeneo ya kaskazini mwa Tanzania. Walitafuta maeneo yenye malisho bora kwa mifugo yao.
-</p>
-<img src="wa1.jpg" alt="Wamaasai">
-<p>
-Katika safari yao, waliendelea kuhamahama kulingana na upatikanaji wa maji na malisho. Mfumo wao wa maisha uliwafanya wawe jamii ya wafugaji wa kuhamahama (nomadic pastoralists).
+Kwa mujibu wa historia ya mdomo, Wamaasai walihamia kutoka maeneo ya kaskazini mwa Bonde la Mto Nile kuelekea kusini kupitia maeneo ya Afrika Mashariki. Baada ya muda walienea katika maeneo mbalimbali ya Tanzania na Kenya.
 </p>
 
-<p>
-Ng'ombe ni sehemu muhimu sana ya maisha ya Wamaasai, kwani hutumika kama kipimo cha utajiri, heshima na hadhi katika jamii.
-</p>
-
-<!-- MAKAZI -->
-<h2>Makazi</h2>
-
-<img src="wamaaasai.jpg" alt="Makazi ya Wamaasai">
+<img src="wa1.jpg" alt="Wamaasai katika mavazi ya jadi">
 
 <p>
-Wamaasai wanaishi katika maeneo ya Arusha, Manyara, Ngorongoro, Longido, Monduli, Kiteto na Simanjiro nchini Tanzania, pamoja na sehemu za Kenya.
+Katika historia yao, Wamaasai walihama kutoka eneo moja kwenda jingine kutafuta maji na malisho kwa ajili ya mifugo yao. Mfumo huu wa maisha ulihusiana sana na mazingira ya maeneo ya savanna.
 </p>
 
 <p>
-Makazi yao ya jadi huitwa <b>Manyatta (Boma)</b>. Haya ni makazi yanayojengwa kwa mzunguko kwa kutumia fito, udongo, nyasi na samadi ya ng'ombe. Uzio wa miiba hutumika kulinda mifugo na watu dhidi ya wanyama wakali.
+Ng'ombe wamekuwa na nafasi muhimu katika jamii ya Wamaasai. Mifugo hutumika kama chanzo cha chakula, mali, heshima na sehemu ya mahusiano ya kijamii.
 </p>
 
-<!-- LUGHA -->
-<h2>Lugha</h2>
+<h2>Makazi ya Wamaasai</h2>
+
+<img src="wamaaasai.jpg" alt="Makazi ya jadi ya Wamaasai">
 
 <p>
-Lugha ya asili ya Wamaasai inaitwa <b>Kimaasai (Maa)</b>. Hii ni lugha inayozungumzwa Tanzania na Kenya.
+Wamaasai wanapatikana katika maeneo mbalimbali ya kaskazini mwa Tanzania, yakiwemo Arusha, Manyara, Ngorongoro, Longido, Monduli, Kiteto na Simanjiro. Pia wanapatikana katika maeneo mbalimbali ya Kenya.
 </p>
 
 <p>
-Mbali na Kimaasai, wengi wao pia huzungumza Kiswahili na baadhi Kiingereza, hasa wale wanaoishi mijini au wanaosoma.
+Makazi ya jadi ya Wamaasai hujulikana kama Manyatta au Boma. Nyumba za jadi hujengwa kwa kutumia vifaa vinavyopatikana katika mazingira yao, kama vile fito, matawi, udongo na nyasi. Mara nyingi nyumba hupangwa kwa namna inayowezesha familia na mifugo kuishi ndani ya eneo moja lililozungushiwa uzio.
+</p>
+
+<h2>Lugha ya Wamaasai</h2>
+
+<p>
+Lugha ya asili ya Wamaasai inaitwa Maa au Kimaasai. Lugha hii huzungumzwa na jamii za Wamaasai nchini Tanzania na Kenya.
+</p>
+
+<p>
+Mbali na lugha ya Maa, Wamaasai wengi pia huzungumza Kiswahili. Baadhi huzungumza Kiingereza, hasa katika maeneo ya mijini, elimu na shughuli za utalii.
 </p>
 
 <h2>Shughuli za Kiuchumi</h2>
 
-<img src="wa3.jpg" alt="Shughuli za Wamaasai">
+<img src="wa3.jpg" alt="Wamaasai na shughuli za ufugaji">
 
 <p>
-Shughuli kuu ya Wamaasai ni ufugaji wa mifugo, hasa ng'ombe, mbuzi na kondoo. Mifugo ndiyo msingi wa maisha yao na hutumika kama kipimo cha utajiri na heshima.
+Ufugaji ni mojawapo ya shughuli muhimu za kiuchumi katika jamii ya Wamaasai. Mifugo hutoa maziwa, nyama na bidhaa nyingine zinazosaidia maisha ya familia.
 </p>
 
 <ul>
-    <li>Ufugaji wa ng'ombe</li>
-    <li>Ufugaji wa mbuzi</li>
-    <li>Ufugaji wa kondoo</li>
-    <li>Biashara ya mifugo</li>
-    <li>Utalii wa kitamaduni</li>
-    <li>Uuzaji wa shanga na mapambo</li>
-    <li>Kilimo kidogo katika baadhi ya maeneo</li>
+    <li>Ufugaji wa ng'ombe.</li>
+    <li>Ufugaji wa mbuzi.</li>
+    <li>Ufugaji wa kondoo.</li>
+    <li>Biashara ya mifugo na bidhaa zake.</li>
+    <li>Utalii wa kitamaduni.</li>
+    <li>Utengenezaji na uuzaji wa mapambo ya shanga.</li>
+    <li>Kilimo katika baadhi ya maeneo.</li>
 </ul>
 
-<!-- VYAKULA VYA ASILI -->
 <h2>Vyakula vya Asili</h2>
 
-<img src="masa.jpg" alt="Vyakula vya Wamaasai">
+<img src="masa.jpg" alt="Vyakula vya jadi vya Wamaasai">
 
 <p>
-Chakula cha Wamaasai hutokana zaidi na mifugo yao na bidhaa zake.
+Vyakula vya jadi vya Wamaasai vimehusishwa kwa kiasi kikubwa na mifugo yao. Maziwa na nyama ni miongoni mwa vyakula vinavyotumika katika jamii hii. Aina za vyakula hutofautiana kulingana na eneo, mazingira na mabadiliko ya maisha.
 </p>
 
 <ul>
-    <li>Maziwa ya ng'ombe</li>
-    <li>Nyama ya ng'ombe</li>
-    <li>Damu ya ng'ombe (katika sherehe maalumu)</li>
-    <li>Mtindi na chai ya maziwa</li>
-    <li>Ugali na maharage</li>
-    <li>Mchele</li>
-    <li>Asali</li>
+    <li>Maziwa ya ng'ombe.</li>
+    <li>Nyama ya ng'ombe.</li>
+    <li>Nyama ya mbuzi na kondoo.</li>
+    <li>Asali.</li>
+    <li>Mchanganyiko wa maziwa na damu ya ng'ombe katika baadhi ya mila za jadi.</li>
+    <li>Ugali na maharage.</li>
+    <li>Mchele na mboga za majani.</li>
 </ul>
 
-<!-- MAVAZI -->
-<h2>Mavazi</h2>
+<p>
+Katika maisha ya sasa, Wamaasai wengi pia hutumia vyakula vinavyopatikana katika jamii nyingine za Tanzania, kutokana na elimu, biashara na mwingiliano wa kijamii.
+</p>
 
-<img src="wa5.jpg" alt="Mavazi ya Wamaasai">
+<h2>Mavazi ya Jadi</h2>
+
+<img src="wa5.jpg" alt="Mavazi ya jadi ya Wamaasai">
 
 <p>
-Wamaasai huvaa mavazi yanayojulikana kama <b>Shuka</b>, ambayo mara nyingi huwa na rangi nyekundu, bluu au michoro mbalimbali.
+Mavazi yanayotambulisha Wamaasai ni shuka. Shuka hizi huonekana katika rangi mbalimbali, hasa nyekundu, bluu na michoro yenye rangi tofauti.
 </p>
 
 <p>
-Wanawake hupamba miili yao kwa shanga za rangi mbalimbali shingoni, mikononi na masikioni, zinazoonyesha utambulisho wa jamii yao.
+Wanawake na wanaume huvaa shuka kwa mitindo mbalimbali. Wanawake pia hujipamba kwa shanga zinazotengenezwa kwa rangi na maumbo tofauti. Mapambo hayo huvaliwa shingoni, mikononi na masikioni.
 </p>
 
-<!-- MILA NA DESTURI -->
 <h2>Mila na Desturi</h2>
 
 <p>
-Watoto wa Wamaasai hufundishwa maadili, heshima na wajibu tangu wakiwa wadogo. Vijana hupitia hatua za malezi zinazowatayarisha kuwa watu wazima wanaolinda jamii na mifugo.
+Wamaasai wana mila na desturi zinazohusisha familia, malezi ya watoto, ndoa, heshima kwa wazee na ushirikiano wa kijamii. Watoto hufundishwa maadili na wajibu wa kuishi kwa kuheshimu familia na jamii.
 </p>
 
 <p>
-Ndoa ni tukio muhimu sana ambapo mahari hutolewa kwa ng'ombe. Sherehe huambatana na nyimbo, ngoma na baraka kutoka kwa wazee wa ukoo.
+Wazee wana nafasi muhimu katika kutoa ushauri na kusimamia masuala mbalimbali ya kijamii. Mila na desturi hutofautiana kati ya jamii na maeneo mbalimbali ya Wamaasai.
 </p>
 
 <p>
-Wamaasai huheshimu sana wazee wao kwa kuwa ni walinzi wa mila na desturi za jamii.
+Ndoa ni tukio muhimu katika jamii ya Wamaasai. Katika baadhi ya jamii, mifugo imekuwa sehemu ya taratibu za mahari na makubaliano ya familia.
 </p>
+
 <h2>Ngoma za Asili</h2>
 
-<img src="wa6.jpg" alt="Ngoma za Wamaasai">
+<img src="wa6.jpg" alt="Ngoma na utamaduni wa Wamaasai">
 
 <p>
-Ngoma maarufu ya Wamaasai inaitwa <b>Adumu</b> ambapo vijana huruka juu kuonyesha nguvu na ujasiri. Ngoma hizi huchezwa wakati wa sherehe, harusi, mapokezi na matukio ya kijamii.
+Wamaasai wana nyimbo na ngoma za jadi zinazotumika katika sherehe na matukio mbalimbali ya kijamii. Moja ya ngoma zinazojulikana ni Adumu, inayohusisha vijana kuruka juu kwa kufuata mdundo wa nyimbo.
 </p>
 
 <ul>
-    <li>Ngoma za harusi</li>
-    <li>Ngoma za tohara</li>
-    <li>Ngoma za ushujaa</li>
-    <li>Ngoma za mapokezi</li>
+    <li>Nyimbo za sherehe.</li>
+    <li>Ngoma za harusi.</li>
+    <li>Nyimbo za mapokezi.</li>
+    <li>Nyimbo za malezi na mafunzo ya kijamii.</li>
 </ul>
 
-<!-- VIONGOZI WA JADI -->
 <h2>Viongozi wa Jadi</h2>
-<img src="wa11.jpg">
+
+<img src="wa11.jpg" alt="Wazee wa jamii ya Wamaasai">
+
 <p>
-Jamii ya Wamaasai huongozwa na wazee wa kimila ambao husimamia sheria, ndoa, ardhi na utatuzi wa migogoro ndani ya jamii.
+Katika jamii ya Wamaasai, wazee wana nafasi kubwa katika uongozi wa kimila. Hutoa ushauri, husaidia kutatua migogoro na kushiriki katika maamuzi yanayohusu familia na jamii.
 </p>
 
-<!-- SIFA ZA WAMAASAI -->
-<h2>Sifa za Wamaasai</h2>
+<p>
+Uongozi wa kimila hutegemea mila, taratibu na mifumo ya kijamii ya eneo husika.
+</p>
+
+<h2>Sifa za Utamaduni wa Wamaasai</h2>
 
 <ul>
-    <li>Ni wafugaji hodari</li>
-    <li>Wanapenda kuhifadhi mila zao</li>
-    <li>Ni jasiri na wapiganaji wa jadi</li>
-    <li>Wanajulikana duniani kwa utamaduni wao</li>
-    <li>Ni wakarimu kwa wageni</li>
-    <li>Wanathamini sana mifugo</li>
+    <li>Utamaduni unaohusishwa na ufugaji.</li>
+    <li>Mavazi ya shuka yenye rangi mbalimbali.</li>
+    <li>Mapambo ya shanga.</li>
+    <li>Lugha ya asili ya Maa.</li>
+    <li>Nyimbo na ngoma za jadi.</li>
+    <li>Heshima kwa wazee na familia.</li>
+    <li>Ushirikiano katika shughuli za kijamii.</li>
 </ul>
 
-<h2>Vyakula vya Wamaasai</h2>
-<img src="wa22.jpg">
-<p>Wamaasai ni jamii ya wafugaji wanaoishi zaidi katika maeneo ya savanna ya Tanzania na Kenya. Chakula chao kihistoria kinategemea sana mifugo (ng’ombe, mbuzi, kondoo), hivyo vyakula vyao vina protini nyingi.
-<p>Vyakula vya ziada (baada ya mabadiliko ya kisasa)
+<h2>Ufugaji na Nafasi ya Mifugo</h2>
 
-Leo hii Wamaasai pia hutumia:
+<img src="wa22.jpg" alt="Mifugo katika jamii ya Wamaasai">
 
-Mahindi (ugali)
-Maharage
-Mchele
-Viazi
-Mboga za majani</p>
-<p>Asali
-Hutumika kama chakula na dawa
-Huchanganywa na maziwa au kunywewa moja kwa moja</p>
-<p><img src="wa21.jpg">Maziwa
-Ni chakula kikuu cha kila siku
-Hunywewa fresh au wakati mwingine kuchanganywa na damu ya ng’ombe
-Hutumika kama chakula cha asubuhi, mchana na jioni</p>
-<p><img src="wa20.jpg">Damu ya ng’ombe (kijadi)
-Huchukuliwa kwa kiasi kidogo kutoka kwa ng’ombe bila kumuua
-Hunywewa peke yake au kuchanganywa na maziwa
-Hutumika hasa wakati wa sherehe au hali ya dharura
-Nyama
-Nyama ya ng’ombe, mbuzi na kondoo
-Huliwa mara chache (hasa kwenye sherehe)
-Mara nyingi huchomwa (nyama choma ya jadi ya Maasai)</p>
-<!-- HITIMISHO -->
+<p>
+Mifugo ina umuhimu mkubwa katika historia na maisha ya Wamaasai. Ng'ombe, mbuzi na kondoo hutoa chakula na bidhaa zinazotumika katika shughuli za kila siku.
+</p>
+
+<p>
+Ng'ombe pia wamekuwa alama ya utajiri na heshima katika baadhi ya taratibu za kijamii. Ufugaji unaendelea kuwa sehemu muhimu ya utambulisho wa jamii hii, ingawa baadhi ya familia zimeongeza shughuli nyingine za kiuchumi.
+</p>
+
+<h2>Mabadiliko ya Maisha ya Kisasa</h2>
+
+<img src="wa21.jpg" alt="Maisha ya kisasa katika jamii ya Wamaasai">
+
+<p>
+Katika kipindi cha sasa, Wamaasai wanashiriki katika elimu, biashara, utalii, ajira na shughuli nyingine za maendeleo. Vijana wengi wanapata fursa za elimu na kutumia teknolojia katika maisha yao.
+</p>
+
+<p>
+Pamoja na mabadiliko hayo, baadhi ya jamii zinaendelea kuhifadhi lugha, mavazi, nyimbo na desturi zao ili utamaduni huo uendelee kujulikana kwa vizazi vijavyo.
+</p>
+
 <h2>Hitimisho</h2>
 
 <p>
-Wamaasai ni jamii yenye utamaduni wa kipekee unaotambulika duniani kote. Licha ya mabadiliko ya maisha ya kisasa, bado wanaendelea kuhifadhi mila na desturi zao na kuzifanya kuwa sehemu muhimu ya utambulisho wao.
+Wamaasai ni jamii yenye historia na utamaduni wenye upekee mkubwa katika Afrika Mashariki. Lugha ya Maa, mavazi ya shuka, mapambo ya shanga, ufugaji na nyimbo za jadi ni sehemu muhimu za utambulisho wao. Kuhifadhi historia na utamaduni wa Wamaasai ni njia mojawapo ya kuthamini urithi wa makabila ya Tanzania.
 </p>
 
+</main>
 </div>
-<!-- MWISHO WA MAIN CONTENT -->
-
-</div>
-<!-- MWISHO WA CONTAINER -->
 
 <!-- BUTTONS -->
 <div class="buttons">
